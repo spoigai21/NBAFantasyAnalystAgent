@@ -22,12 +22,25 @@ MY_TEAM = 6
 BASE = f"https://lm-api-reads.fantasy.espn.com/apis/v3/games/fba/seasons/{SEASON}/segments/0/leagues/{LEAGUE}"
 
 
-def fetch(*views):
-    """Fetch via curl — this Python's urllib has no working CA bundle on macOS."""
+def fetch(*views, scoring_period=None):
+    """Fetch via curl — this Python's urllib has no working CA bundle on macOS.
+
+    ⚠ scoring_period MATTERS AND ITS ABSENCE COST A DAY OF DATA. 2 Dec 2026.
+    Without it, `mRoster` returns per-period stat splits for the CURRENT period
+    ONLY — asking for a `scoringPeriodId == 42` row in a plain fetch() silently
+    returns NOTHING, which is indistinguishable from "nobody played". That is how
+    30 Nov came back as 0 rostered lines against a 7-game NBA slate.
+    Passing scoring_period=N makes ESPN serve that period (plus the current one),
+    so a missed night is recoverable rather than lost. Always pass it when logging
+    any day that is not today.
+    """
     s2, swid = os.environ.get("ESPN_S2"), os.environ.get("ESPN_SWID")
     if not s2 or not swid:
         sys.exit("ESPN_S2 and ESPN_SWID are not set. See the docstring in this file.")
-    url = BASE + "?" + "&".join(f"view={v}" for v in views)
+    qs = [f"view={v}" for v in views]
+    if scoring_period is not None:
+        qs.insert(0, f"scoringPeriodId={scoring_period}")
+    url = BASE + "?" + "&".join(qs)
     out = subprocess.run(
         ["curl", "-s", "-w", "\\n%{http_code}", url,
          "-H", f"cookie: espn_s2={s2}; SWID={swid}",

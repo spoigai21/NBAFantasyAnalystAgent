@@ -562,7 +562,22 @@ def live_roster():
 #     ⚠ Keegan Murray and LaVine were given as one instruction ("move lavine and keegan
 #     murray to 33.5") -- both to the same number, not 33.5 split between them.
 MANUAL_PROJ = {
-    "Victor Wembanyama": 70.0,
+    # user, 29 Nov 2026: "increase wemby projection to 72". Was 70.0.
+    # Sanity check per rule 32 -- this is a CORRECTION, not a thumb on the scale: he is
+    # actually producing 74.1/g over 19 games, so 72 still sits BELOW his own current
+    # value and below every recent sample (last-14 window ~75). It moves the projection
+    # toward the observed level rather than past it, which is the opposite of the failure
+    # mode the rule warns about. He is #1 on both lists either way.
+    "Victor Wembanyama": 72.0,
+    # user, 2 Dec 2026: "increase cedric coward rpojection to 36".
+    # ⚠ NOTE FOR THE RECORD: this is technically a small DECREASE, not an increase --
+    # his blended projection was 37.7 (#58) at the time, because the blend still carries
+    # the five-game Jerome-OUT hot streak (47.4/g) that has since corrected.
+    # It is nonetheless the better number, and it matches what we MEASURED: with Ty Jerome
+    # on the floor, Coward is 36.6/g over 13 games (vs 47.4 over the 5 Jerome missed), on
+    # essentially identical minutes (28.9 vs 28.2). 36.0 is that figure. He is Top G's
+    # player, so this only affects trade valuation, not a lineup.
+    "Cedric Coward": 36.0,
     "Cooper Flagg": 55.0,
     "Shai Gilgeous-Alexander": 55.0,
     "Alperen Sengun": 49.0,
