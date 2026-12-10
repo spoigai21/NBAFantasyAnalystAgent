@@ -624,7 +624,18 @@ MANUAL_PROJ = {
     "Ty Jerome": 38.0,
     "Donovan Clingan": 38.0,
     # 15 Nov 2026, second batch
-    "Dejounte Murray": 42.5,   # user gave "42-43"; midpoint, flagged to him
+    # user, 4 Dec 2026: "update dejounte projection to 43". Was 42.5.
+    # ⚠ This is the TOP of the range he gave on 15 Nov -- "i think hes a 42-43 (depends on
+    # the team he gets traded to...)" -- and the conditional has now RESOLVED: Phoenix sent
+    # Jalen Green to New Orleans for Murray + a 2nd + a swap + $3M (3 Dec), and he is the
+    # starting PG next to Devin Booker. So moving to the top of his own range is the range
+    # collapsing on new information, not a nudge: the 42.5 was only ever a midpoint held
+    # because the destination was unknown. Rule 32's test passes -- it lands inside the
+    # user's own stated band, not outside every source.
+    # ⚠ STILL UNMEASURED: he is OUT and has 9 games all season, none in Phoenix. 43.0 is a
+    # forward CALL on a role we have not yet seen a minute of. Watchlist trigger stands --
+    # read minutes and touches in his first Phoenix game.
+    "Dejounte Murray": 43.0,
     "Kevin Durant": 40.0,
     "Darius Acuff Jr.": 40.0,
     "Cameron Boozer": 38.5,
