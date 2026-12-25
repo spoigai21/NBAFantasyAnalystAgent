@@ -781,6 +781,13 @@ assistant. Read `README.md` for the full league and roster picture before non-tr
    both — while three days earlier naming the real usage mechanism himself: *"the complete
    lack of usage as guys like Boozer, Jerome, and Coward get most of the stuff."* **Lifting a
    minutes cap returns the minutes and does not return the shots.** Price them separately.
+   ⚠⚠ **MEASURED 15 Dec 2026 AND IT CAME BACK EXACTLY AS WRITTEN — this stops being a prediction.**
+   Boozer (ankle) and Jerome (hamstring) are BOTH out, so the possession hierarchy Lloyd named is
+   removed, and Edey's medical cap is visibly lifting: minutes **22, 22, 19, 23, 26**. His **FGA
+   over those same five games: 6, 8, 6, 8, 6.** Flat. **Two bigs out of the rotation bought him
+   zero extra attempts.** So the two clocks are now empirically separate: minutes were medical and
+   are resolving upward, touches are a standing cap and did not move when the hierarchy did.
+   **Do not price a usage recovery into him on the strength of somebody else's absence.**
    ⚠ **The cap itself is a MEDIA estimate, not a team position.** Every direct Iisalo quote I
    could find is preseason. No team statement gives an end date, and the only timeline in
    print is an analyst's *"at least for the first month of the season"* (27 Oct). Lloyd's
@@ -813,6 +820,47 @@ assistant. Read `README.md` for the full league and roster picture before non-tr
    are even his coach's decision this season.** Established star + managed return = no, the
    test is void, do not run it and do not print it. The grader's `min_grade` on such a player
    is noise for the same reason.
+
+   ⚠⚠ **AND I GATED THAT EXCEPTION ON `injuryStatus` AND SO RAN THE VOID TEST ANYWAY —
+   DEJOUNTE MURRAY, 14 Dec 2026.** He debuted for Phoenix on 10 and 12 Dec at **18 and 20
+   minutes off the bench** behind Collin Gillespie, with Jordan Goodwin taking 24 and 22 off
+   the same bench. I reported that as a depth-chart fact and **cross-tabbed his minutes
+   against Gillespie and Goodwin** — the exact correlation hunt the paragraph above forbids.
+   User: *"his minutes are low because hes reconditioning. he will start pelase think before
+   speaking."*
+   **The reusable part is HOW I dismissed the exception.** I wrote that it did not apply
+   because ESPN had *"published no injury on him at any point,"* i.e. I required an
+   `injuryStatus` flag before granting a managed return. **That gate is wrong, and the Edey
+   note four paragraphs above already says why: "the API says `ACTIVE` the whole way."**
+   **The trigger for this exception is a LONG ABSENCE, not a flag.** Murray had not played
+   since **11 Nov — a full month** — and I had that fact in hand, in the same write-up, and
+   treated the missing flag as evidence against the ramp it was actually silent about.
+   **So: before running any rotation test, ask "when did he last play?" first and
+   `injuryStatus` second.** A multi-week gap, a trade, a surgery or an offseason procedure
+   all void the minutes axis on their own. An absent injury flag is never evidence of a
+   healthy, settled role.
+   ⚠ **And the form screen cannot see this either** — Murray prints `FADE (minutes)` on a
+   reconditioning ramp exactly as Edey does. Same hole, now twice.
+   ⚠⚠ **MEASURED 25 Dec 2026 — THE USER'S CALL WAS RIGHT AND THE BOX SCORES SETTLE IT.**
+   He said *"he will start"*; **Murray started all five games from 16 Dec**, after Collin
+   Gillespie sprained an ankle in the 14 Dec Atlanta game, with starter minutes
+   **25 / 27 / 32 / 31 / 17**. The ramp resolved upward on a medical clock exactly as the
+   paragraphs above predict, and the depth-chart cross-tab I ran was void exactly as they say.
+   ⚠ **AND THE 17-MINUTE GAME IS THE OTHER HALF OF THE SAME LESSON — CHECK THE MARGIN BEFORE
+   CALLING IT A BENCHING.** On 23 Dec Phoenix lost **82–111**, a 29-point blowout, and *every*
+   starter was cut — Booker **28** (from 36 and 39), Murray 17, Maluach 17, Dunn 21 — while
+   Bouyea played 31, Ighodaro 27 and Goodwin 24. ESPN's own note says it plainly: *"played
+   only 17 minutes as the game got away from Phoenix."* That is rule 31's *"minutes down,
+   blowout explains it → FINE"* row, and it is the Wembanyama false-flag shape again.
+   ⚠⚠ **WHAT THE MINUTES AXIS WAS HIDING THE WHOLE TIME: THE +4 CATEGORIES.** Minutes and
+   role were never his problem. New Orleans → Phoenix: **steals 1.71 → 0.75 (−3.9/g) and
+   blocks 0.71 → 0.00 (−2.9/g)**, i.e. **−6.7 fantasy points a game** out of the two
+   categories this league pays +4 for, with **zero blocks in all eight Phoenix games**.
+   **And it predates the trade** — his last three New Orleans games were already 16.0/g with
+   0.33 steals and 0.33 blocks, against 49.0/g in the first four. So a buy-low thesis built
+   on "he just moved teams" or "he is still ramping up" is reading the wrong cause. Rule 24
+   in reverse: a generic points ranking **understates** this loss, because it pays STL/BLK
+   far less than we do.
 
    ⚠⚠ **AND THE INJURY GATE MISSED BRANDON MILLER A SECOND TIME — 14 Nov 2026, AND THIS ONE
    IS ON THE CODE, NOT THE READ.** I published the form table with Miller at **FADE
@@ -1012,7 +1060,7 @@ assistant. Read `README.md` for the full league and roster picture before non-tr
 
 | Path | What it is |
 |---|---|
-| `fantasy/game-log.csv` | Per-player game lines with fantasy points |
+| `fantasy/game-log.csv` | Per-player game lines with fantasy points. ⚠ **RESOLVED 25 Dec 2026 — teams 6 (mine) and 7 (Sparsh's) share ESPN `abbrev` `SST`, and the whole history is now disambiguated.** Method worth reusing: of the 17 players ever tagged `SST`, only **Ryan Rollins** was also ever tagged `FreakyAlien`, and his tags split cleanly (mine 4–13 Nov, Sparsh's from 30 Nov) — so every historical `SST` row was Sparsh's. All 112 retagged `SPA`. **The logger now keys the tag on ESPN TEAM ID, never on `abbrev`**, and the 14 Dec raw-abbrev batch (`goat`/`AAT`/`G`) was normalised to `WSS`/`TBC`/`TopG`. Tags are now one canonical set across all 1,637 rows |
 | `fantasy/matchup-log.csv` | Weekly matchup results |
 | `fantasy/lloyd-daily-notes.md` | Lloyd's recap opinions, with caveats |
 | `fantasy/watchlist.md` | Open questions with a dated trigger — check this each session |

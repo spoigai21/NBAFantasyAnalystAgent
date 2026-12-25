@@ -1,3 +1,409 @@
+# 25 DEC — ten-day backfill (15–23 Dec, SP 57–65) + the Dejounte verdict
+
+## 0. FIVE pending trades, and two of them expire TODAY
+
+Only visible on the Chrome tab — `mTransactions2` returned nothing again.
+
+**Mine, proposed 24 Dec, expire 26 Dec:**
+- Receive **Jaren Jackson Jr.** (UTA C) from Why so serious / send **Matas Buzelis**
+- Receive **Darius Garland** (LAC PG) from Top G / send **Zach LaVine**
+- Receive **Brandon Ingram** (LAC SF) from Top G / send **Matas Buzelis**
+  ⚠ The JJJ and Ingram offers BOTH send Buzelis; the Garland offer and Top G's Gafford
+  offer BOTH send LaVine. Only one of each pair can settle.
+
+**Top G's, "Review", EXPIRE 25 DEC:**
+- Receive **Daniel Gafford** (DAL C) / send **Zach LaVine** — expires 09:32 PM
+- Receive **Kawhi Leonard** (TOR SF) / send **ANTHONY DAVIS** — expires 08:34 PM
+
+⚠ I did not accept, decline or cancel any of the five. All the user's call.
+⚠ The Dec 14/15 Garland-for-LaVine and Gafford-for-Nurkic offers both LAPSED unactioned.
+
+## 1. DEJOUNTE — he is STARTING, and the 23 Dec game was a blowout, not a benching
+
+**The user's 14 Dec call was right and my cross-tab was void.** He has started all five
+games from 16 Dec, after Gillespie sprained an ankle in the 14 Dec Atlanta game.
+
+| date | min | FG | fpts | note |
+|---|---|---|---|---|
+| 10 Dec | 18 | 4-8 | 26 | bench |
+| 12 Dec | 20 | 2-8 | 18 | bench |
+| 14 Dec | 18 | 5-9 | 9 | bench |
+| 16 Dec | 25 | 3-9 | 13 | **first start** |
+| 18 Dec | 27 | 3-9 | 13 | start |
+| 20 Dec | 32 | 7-15 | 32 | start |
+| 21 Dec | 31 | 7-17 | 32 | start |
+| 23 Dec | 17 | 1-5 | **−2** | start, 6 TOV, 29-pt blowout |
+
+**23 Dec triage (rule 31).** PHX lost 82–111. Every starter cut: Booker 28 (from 36/39),
+Murray 17, Maluach 17, Dunn 21 — while Bouyea played 31, Ighodaro 27, Goodwin 24.
+**That is the scoreboard, not the coach.** ESPN's spin agrees: *"played only 17 minutes as
+the game got away from Phoenix."* **He was not benched.**
+
+## 2. The real problem is STEALS AND BLOCKS, and it predates Phoenix
+
+New Orleans → Phoenix, decomposed in our scoring:
+**steals 1.71 → 0.75 = −3.9/g, blocks 0.71 → 0.00 = −2.9/g. Combined −6.7 a game**, in the
+two categories we pay +4 for. **Zero blocks in all eight Phoenix games.**
+
+⚠⚠ **And the decline starts BEFORE the trade.** His last three New Orleans games (6/8/9 Nov)
+were already **16.0/g on 27.0 mpg** with 0.33 steals and 0.33 blocks, against 49.0/g in the
+first four. So this is not a Phoenix-fit story and not purely a reconditioning story.
+**Any buy-low thesis that blames the move is reading the wrong cause.**
+
+Outside: Rotoworld 20 Dec — he *"lacks the volume to be an extremely impactful fantasy
+contributor, but he offers some appeal in deeper formats when he gets a chance to start."*
+Raphielle Johnson 23 Dec — he *"may retain that role once Gillespie is cleared to play."*
+ESPN names the shooting: *"struggled from deep, shooting 26.9 percent this season."*
+
+**TRIGGER:** Gillespie's return. If Murray keeps the job through it, the role is real and
+only the steals need to come back. If he loses it, the projection has further to fall.
+
+## 3. Projections moved (user, 25 Dec)
+
+Amen 42 → **39**, Dejounte 42 → **38** (first time off his own 42–43 band), Brandon Miller
+42 → **40**, Paul George → **39** (new override), Coby White 33 → **35**.
+
+⚠ Two of these collide with news that landed the same day:
+- **Coby White left Wednesday's game with a left groin injury** and is DTD — the raise to 35
+  prices a minutes step-up by a player who just exited a game. Flagged, not disputed.
+- **Brandon Miller scored 35** (13-21 FG) the same night and ESPN says he *"will be tasked
+  with carrying a similar offensive load if Allen and/or White have to miss additional
+  time."* The cut to 40 goes against that.
+
+## 4. Roster and league
+
+- **Week 9 WON 1874–1865** over I Finish Quickley — the 48-point deficit was overturned.
+  **7-1, first of 9.** Week 10 vs The Big Chin leading **658–519**.
+- Roster since 14 Dec: **IN** Aaron Gordon, Jeremiah Fears. **OUT** Jusuf Nurkic, Daniss Jenkins.
+- **Anthony Davis OUT (back)**, ruled out vs Cleveland, on IR. **Lillard OUT**, IR.
+- Christmas slate: only **Wembanyama @NY, Paul George vs MIA, Giannis @BOS** play.
+
+## 5. Data defects closed
+
+- **SST tag collision RESOLVED.** Of 17 players ever tagged SST only Ryan Rollins was also
+  ever FreakyAlien, and his tags split cleanly at 30 Nov — so every historical SST row was
+  Sparsh's. All 112 retagged SPA. `logday.py` now keys the tag on **team id**, never abbrev.
+- Game log **1131 → 1638** rows; 507 rows over nine slates, zero unknown opponents.
+
+# 15 DEC — recap of the 14 Dec slate (11 games, SP 56)
+
+**0. ⚠⚠ TWO LIVE TRADES ARE PENDING AND BOTH EXPIRE 16 DEC. Found on the CHROME TAB, nowhere
+else — the API's `mTransactions2` view returned only 8 recent rows and NEITHER trade was in it.**
+  - **I proposed (14 Dec 11:30 PM): get Darius Garland (Top G) for Zach LaVine.** Still open,
+    not accepted. Expires ~16 Dec 11:30 PM. This is the user acting on the 14 Dec Garland work.
+  - **Top G counter-proposed (14 Dec 11:48 PM): send me Daniel Gafford, take Jusuf Nurkic.**
+    Needs Review. Expires ~16 Dec 11:48 PM.
+  - I did NOT accept, decline or cancel either one. Both are the user's call.
+  - ⚠ **GAFFORD IS A LIVELY ABSENCE, NOT A ROLE.** `mRoster` at scoring period 56 does NOT have
+    Gafford on Top G; the CURRENT roster does — Top G acquired him after the 14 Dec games and is
+    flipping him immediately. His minutes went **19/17/24/31/28/27/21/18/33/33/31/29** — the jump
+    is **Dereck Lively II, OUT, foot surgery, now in non-contact work and re-evaluated ~22 DEC.**
+    Last three games (our dates 4/10/14 Dec) are enormous — 12-17, 9-11, 7-10 from the field,
+    11/9/11 rebounds, 3/4/3 steals — roughly 65 fantasy points a game in our scoring against a
+    season average of 34.1 on 23.8 mpg. **That is rule 27's starter-returns risk with a date on
+    it.** Nurkic is the mirror image: 8 GP, 21.0 mpg, 35.9/g, and he is posting 6-13 ASSISTS at
+    centre. Projected they are a dead heat (33.3 vs 33.3). Trading for Gafford is buying the
+    seven days before Lively comes back.
+
+**1. ⚠ DEJOUNTE — THE TOUCHES ANSWERED, AND THE TAB FOUND THE ACCELERANT.**
+   Read touches, never minutes (rule 32, user 14 Dec). Three Phoenix games:
+   `10 Dec 8 FGA / 3 FTA / 1 TO = 10.3` -> `12 Dec 8 / 5 / 1 = 11.2` -> `14 Dec 9 / 2 / 4 = 13.9`.
+   **His New Orleans baseline over 7 games was 14.6.** So by game three he is being given a full
+   starter's touch load inside 18 minutes. The 9.0 fantasy points is 4 turnovers and a blank
+   steal/block line, not a role fact — he shot **5-of-9**.
+   ⚠⚠ **AND THE CHROME TAB CARRIES THE THING NO API DOES.** ESPN's spin, 15 Dec:
+   *"Murray has yet to eclipse 20 minutes in three appearances since joining Phoenix... However,
+   **Collin Gillespie's ankle injury could accelerate Murray's transition into the starting
+   lineup.**"* Confirmed independently on the public injuries feed: **Gillespie, right ankle
+   sprain, suffered IN THE 14 DEC GAME AGAINST ATLANTA, Day-To-Day.** Phoenix also have Luke
+   Kennard (back) out, Koa Peat (ankle) out and Mark Williams out to February. The user's call —
+   *"he will start"* — now has a mechanism and a date on it. Projection stays **42.0**, untouched.
+
+**2. EDEY — THE TEST RAN AND THE SHOTS DID NOT COME. This is the clean answer to the 14 Dec
+   trigger and it is NEGATIVE.** Boozer (ankle, re-eval ~21 Dec) and Jerome (hamstring, ~3 Jan)
+   are both out, i.e. the usage hierarchy Lloyd named is removed. Minutes have finally moved —
+   22, 22, 19, 23, **26** — so the medical cap is lifting. **FGA across the same five games:
+   6, 8, 6, 8, 6.** Flat. 30.0 fantasy points on 14 Dec came from 4-of-6 and 6 boards.
+   **Rule 32 said exactly this would happen** — *"lifting a minutes cap returns the minutes and
+   does not return the shots"* — and it is now measured rather than predicted. Two bigs out of the
+   rotation bought him **zero extra attempts.** Treat his usage as a standing cap, not a clock.
+
+**3. PAUL GEORGE — 25 minutes, and it IS the blowout. Not a concern.** Boston won 134-103, a
+   31-point game. ESPN's own note: *"His workload Monday likely reflected both the lopsided score
+   and Boston's recent schedule... fantasy managers shouldn't worry about his long-term outlook."*
+   Rule 31's "minutes down, blowout explains it -> FINE" row. **But the real line is conversion:
+   19-for-55 (34.5%) over his last four**, which is the half that reverts. Tatum rested (ret 16
+   Dec) and George still could not get going — 3-of-11 with 5 turnovers.
+
+**4. CMB — out again, and the 10 Dec read still holds.** Lower-leg bruise, ruled out for the
+   14 Dec Charlotte game, ESPN return date **16 Dec**. Toronto are also missing Kawhi (knee, 22
+   Dec), Trayce Jackson-Davis (ankle, 2 weeks) and had RJ Barrett out for hamstring management,
+   so the minutes are there when he is back.
+
+**5. LILLARD — the label finally moved, and it moved the wrong way.** For seven straight misses
+   this was an undifferentiated absence; it now reads **Calf / Soreness** and he is **DOUBTFUL for
+   tonight (15 Dec) vs Denver**, which would be an eighth. The 15 Dec estimate is slipping. He is
+   on IR and costs no scoring slot. Projection 40.5 is unchanged and should stay unchanged until
+   he actually plays.
+
+**6. The day itself — 402, and it was not enough.** Week 9 vs I Finish Quickley stands
+   **402 - 450**, down 48 and still open. My ten scoring slots: Giannis 74 (28/13/10 — a
+   double-double plus), Amen Thompson 69 (26 and **17 boards** in 42 minutes), Anthony Davis 48
+   (25/13 on 11-of-11 from the line), Brandon Miller 44, Nurkic 33 (9 reb, 6 ast, 2 stl, **3 blk**
+   in 21 minutes), Edey 30, Jenkins 30 (21 on 5 threes), Buzelis 28, Coby White 28, Paul George 18.
+   **Dejounte's 9 was on the bench and did not count.** Their side was top-heavy and it landed:
+   Coward **80**, Flagg **77**, Kessler **66** (6 blocks), McDaniels 53, Barnes 52.
+   ⚠ **Tonight is a two-game NBA slate and I have exactly ONE player in it — Wembanyama @ CLE.**
+   Read off the tab's OPP column; every other row is "--". That is a bad shape against a deficit.
+
+**7. HOUSEKEEPING — a real defect in `game-log.csv`.** ESPN gives **team 6 (The Freaky Alien) and
+   team 7 (Sparsh's Smart Team) the SAME abbrev, `SST`**, so every historical row tagged `SST` is
+   ambiguous. Caught when Ryan Rollins (Sparsh's) showed up as mine. I retagged the six 14 Dec
+   rows belonging to team 7 to **`SPA`** and left history alone rather than rewrite ownership that
+   has changed over the season. **Resolve any old `SST` row by player, never by the tag.**
+
+**8. Jenkins STILL has no ESPN projection** (`refresh_players` names him with Aday Mara, Cam
+   Spencer and Dominick Barlow). He went 21 points on 8-14 with 5 threes in 35 minutes and is at
+   31.2/g over 25 GP. He passes straight through the projected list with no forward call. **Third
+   time asking for a `MANUAL_PROJ`.**
+
+---
+
+## 14 DEC (c) — **CORRECTION. THE TWO DEJOUNTE ENTRIES BELOW ARE WRONG. READ THIS FIRST.**
+
+**`MANUAL_PROJ` is now 42.0** (was 43.0), on the user's instruction: *"make djeounte projection 42 if not
+already its not changing bud. **his minutes are low because hes reconditioning. he will start** pelase think
+before speaking."* He lands **#34 projected** and **Dunne independently has him #33**.
+⚠ **This is a return to the BOTTOM of his own 15 Nov band** (*"i think hes a 42-43"*), not a discount. The
+band never moved.
+
+**WHAT I GOT WRONG — it is not the number, it is the test I ran.** Entry 1 of *14 DEC* and entry B of
+*14 DEC (b)* both cross-tab his 18 and 20 bench minutes against **Collin Gillespie** and **Jordan Goodwin**.
+**Rule 32 forbids that cross-tab outright** for a player on a managed return — the user's 20 Nov Lillard
+ruling: *"stop u cant say that it plays a role in minutes… your making unnecessary correlations here that
+dont work out."* The test is **void**, not merely confounded, and must not be run or printed.
+
+⚠⚠ **HOW I TALKED MYSELF OUT OF THE EXCEPTION, which is the part worth keeping.** I wrote, in entry 1:
+*"ESPN has published no injury on him at any point, so rule 32's managed-return exception (which is medical)
+does not apply."* **I required an `injuryStatus` flag before granting a ramp — and rule 32's own Edey note
+says "the API says `ACTIVE` the whole way."**
+**THE TRIGGER IS A LONG ABSENCE, NOT A FLAG.** He had not played since **11 Nov — a full month** — and I had
+that fact written in the same entry, two lines away, and treated the missing flag as evidence against the
+thing the flag is silent about.
+**New standing check: before running any rotation test, ask "when did he last play?" FIRST and `injuryStatus`
+second.** A multi-week gap, a trade, a surgery or an offseason procedure each void the minutes axis on their
+own. Written into CLAUDE.md rule 32.
+⚠ **The form screen cannot see this either** — he prints `FADE (minutes)` on a reconditioning ramp exactly as
+Edey does. **Same blind spot, now observed twice. Do not repeat either flag.**
+**Reconditioning minutes resolve UPWARD on a medical clock**, so 42.0 prices the role he returns to, not the
+19 minutes he is on while getting there. **What to actually read instead: TOUCHES.** Crowding acts on touches
+and never on the minutes of a player on a ramp — that is the user's own 20 Nov split, applied correctly.
+
+## 14 DEC (b) — CHROME TAB READ + LEAGUE-WIDE. **THE TAB OVERTURNED ONE OF MY OWN CALLS.**
+
+### A. ⚠⚠ I SKIPPED THE TAB ON THE FIRST PASS AND IT COST ME THE PAUL GEORGE ANSWER.
+CLAUDE.md says the tab is **the second half of the read**, not a fallback, and names *"any DAY_TO_DAY/OUT with
+no published injury type"* as a case that requires it. I had **two** of those this week (Wembanyama's knee,
+Paul George) and used the public injuries API for both. Three findings existed only in the tab:
+1. **PAUL GEORGE'S 13 DEC ABSENCE WAS *REST*, NOT AN INJURY.** News column: *"George (rest) isn't listed on
+   the injury report for Monday's game against the Wizards."* Spin: *"George sat out Sunday's win over the
+   Nets but is set to return to action in the second leg of this back-to-back set. Moreover, the veteran
+   forward will likely see increased usage in **Jayson Tatum's (rest) absence** Monday."*
+   **So he is back tonight AND his usage goes up.** The two-missed-games trigger I set is **retired** — it
+   should never have been set. 38.1 unchanged.
+2. **NURKIC HAD AN ILLNESS THE API NEVER SHOWED.** *"Nurkic (illness) is available for Saturday's game
+   against the Nuggets."* He read `ACTIVE` in the API the whole time. He then went 25 min / 50 fpts.
+3. **WEEK 8 FINISHED 1167 - 847** — a **320-point win**. ESPN's own page lists us **1st of 9**; waiver order 4.
+
+### B. DEJOUNTE — ESPN'S NEWS COLUMN DISAGREES WITH MY BOX-SCORE READ. BOTH GO ON THE RECORD.
+*"Murray saw a slight increase in playing time in his second appearance with Phoenix… his ability to
+contribute across several categories makes him worth holding **as his role expands**. He's in a tight battle
+with Collin Gillespie for playing time, but Murray **should eventually** take over the starting role alongside
+Devin Booker."*
+⚠ **Read the tense.** *"Should eventually"* and *"as his role expands"* are a **forecast**. My two box scores
+are a **measurement**. They are not in conflict about the facts — ESPN agrees he is behind Gillespie right now.
+**The disagreement is only about whether to price the job he has or the job he might get, and 43.0 prices a
+job he has not won.** A number between his 29.9 actual and 43.0 is the defensible place. **Still your call —
+I have not touched it.**
+
+### C. LEAGUE-WIDE: WE ARE 2nd ON ROSTER STRENGTH AND WE PLAY THE 1st THIS WEEK.
+Sum of each team's best ten by current fantasy points per game:
+
+| Team | Best-10 current | Best-10 projected | Record |
+|---|---|---|---|
+| **I Finish Quickley** | **468.1** | **448.4** | 5-2 |
+| **The Freaky Alien** | **434.3** | **441.6** | **6-1** |
+| TanTheMan's TerrifyingTeam | 420.4 | 412.3 | 5-2 |
+| Skywalking Like I'm Luka | 415.4 | 416.6 | 6-2 |
+| Sparsh's Smart Team | 410.5 | 382.4 | 1-6 |
+| Why so serious | 409.9 | 402.9 | 1-6 |
+| Yash's Hearty Team | 408.9 | 393.0 | 3-4 |
+| The Big Chin | 394.4 | 398.1 | 2-5 |
+| Top G | 389.4 | 396.5 | 3-4 |
+
+⚠ **THE WEEK 9 MATCHUP IS DEPTH vs TOP-HEAVY — CLAUDE.md's standing weakness, against the one opponent it
+costs most against.** They have **FIVE players at 45+/g** (Barnes 57.0, Sengun 55.7, Flagg 55.3, SGA 50.6,
+Kessler 45.7). We have **THREE** (Wembanyama 75.8, Giannis 61.3, Davis 54.4) and then fall to Amen at 39.1.
+**Ten slots score every day, so depth compounds and a single superstar cannot.**
+**And they are the healthiest contender in the league: Chet Holmgren (3 GP) is their ONLY non-ACTIVE player**,
+against our Lillard OUT and Murray-Boyles DTD.
+
+### D. SKYWALKING'S 320-POINT COLLAPSE HAS A CAUSE, AND IT IS NOT REPEATABLE.
+**Seven of their roster are hurt, including their top three:** Luka Doncic OUT (#3, 62.6), Franz Wagner OUT
+(#15, 48.5), Jaylen Brown OUT (#41, 40.3), Jalen Duren OUT, Payton Pritchard OUT, Joel Embiid DTD (#30, 42.2),
+Dylan Harper DTD. **Do not read week 8's margin as a measure of the gap** — they are still 6-2 and their
+healthy roster is 4th-strongest. When Luka and Wagner come back they are a contender again.
+
+### E. THE REST OF THE LEAGUE — who is actually hurt, by what they are worth.
+**OUT:** Doncic (62.6), Anthony Edwards (54.3, 4 GP), Cade Cunningham (50.4), Jayson Tatum (49.5 — *rest*
+tonight, not injury), Franz Wagner (48.5), Paolo Banchero (48.0, 2 GP), Jalen Johnson (43.2),
+Chet Holmgren (42.0), Kawhi (42.0, 2 GP), Cameron Boozer (40.6), Jaylen Brown (40.3), Ty Jerome (37.6),
+RJ Barrett (36.2), LaMelo (36.0), Caleb Wilson (35.9), Jalen Duren (35.5), De'Aaron Fox (30.9),
+CJ McCollum (30.5), JJJ (28.3), Pritchard (28.0), Jimmy Butler III (0 GP), Knueppel.
+**DTD:** Haliburton (48.1), Embiid (42.2), Brunson (41.4), Kyrie (39.5), Kyshawn George (38.3),
+Dylan Harper (37.3), Hartenstein (33.4), Barlow (31.0).
+⚠ **Sparsh's Smart Team (1-6) and Why so serious (1-6) are both bottom-two on record and TOP-SIX on roster
+strength** — 410.5 and 409.9. Those two are underperforming their talent badly, which is the shape of a roster
+whose owner may be willing to move someone. **Noted only; the user's rule is that other teams' needs are
+noise, so this is a fact about availability, not a trade suggestion.**
+
+### F. BIGGEST CURRENT-VALUE RISERS AND FALLERS LEAGUE-WIDE SINCE 10 DEC.
+**Up:** Podziemski +18 (#69, 35.9), **Nurkic +18 (#66, 36.3 — ours)**, Lendeborg +15 (#39, 40.5),
+Zubac +14 (#95), Cam Spencer +13 (#86), Durant +11 (#52, 38.6), Aday Mara +10 (#92),
+**Jenkins +10 (#102 — ours)**, Garland +9, **Coby White +8, Brandon Miller +7, LaVine +7 (all ours)**.
+**Down:** Jarrett Allen −17 (#72), Ja Morant −12 (#106), Fears −11 (#91), Barlow −11,
+Markkanen −10, RJ Barrett −10, **Dejounte Murray −9 (#114 — ours)**, Devin Booker −9, Jalen Smith −9,
+Darryn Peterson −9, Evan Mobley −8.
+✅ **Six of the twelve biggest risers are ours and only one of the eleven fallers is.** That is the clean
+summary of the week.
+
+### G. TONIGHT'S LINEUP IS CORRECT — no action needed.
+All ten starting slots hold a player with a game: Coby White (TOR 4:00), Amen (NY 5:30), Miller (TOR 4:00),
+Paul George (WSH 4:30), Edey (GS 5:00), Jenkins (BKN 4:00), Buzelis (MIA 5:00), Davis (@BOS 4:30),
+Giannis (@CHI 5:00), Nurkic (MIN 6:00).
+**Wembanyama and LaVine are benched and it costs nothing — San Antonio and Sacramento have no game today**
+(OPP reads `--`). Dejounte is benched with a 6:00 game, which is the right call over Nurkic on tonight's form.
+Lillard (`O`) and Murray-Boyles (`DTD`) are both parked on IR.
+
+## 14 DEC — four slates logged (10, 11, 12, 13 Dec). **THE DEJOUNTE OVERRIDE IS NOW MEASURED AND IT IS FAILING.**
+
+### 0. ✅ ANSWERED: **THE NBA CUP FINAL DOES NOT SCORE IN THIS LEAGUE.**
+The 10 Dec note flagged this as unverified. It is now settled. **Scoring period 53 (11 Dec) returns ZERO stat
+lines across all 132 rostered players**, while 52 / 54 / 55 all return full slates (95 / 63 / 42 rows, zero
+unknown opponents each, so the period numbering is right). The game was played — **BOS 94, SA 84** — and
+**Wembanyama logged 39 minutes in it** per his NBA gamelog. It is worth **nothing** in fantasy.
+⚠ **Standing consequence: a Cup-final game appears in the NBA gamelog but not in fantasy, so NBA-log GP and
+fantasy GP will differ by one for Wembanyama and Paul George from here on.** Do not reconcile them.
+Also: 11 Dec read as a DNP in the availability table for both of them. **It was not an absence.**
+
+### 1. ⚠⚠ DEJOUNTE MURRAY — **HE IS NOT THE STARTING PG. HE IS THE BACKUP, AND HE IS BEHIND JORDAN GOODWIN.**
+The 43.0 override's own comment in `rankings.py` says he *"is the starting PG next to Devin Booker."*
+**Two box scores say otherwise, and this is the first actual evidence we have ever had:**
+
+| | 10 Dec vs OKC (L 104-123) | 12 Dec vs MIN (L 119-131) |
+|---|---|---|
+| Dejounte | **bench, 18 min**, 4-8, 26 fpts | **bench, 20 min**, 2-8, 18 fpts |
+| Collin Gillespie | **STARTED**, 27 min | **STARTED**, 27 min |
+| Jordan Goodwin (same bench) | **24 min** | **22 min** |
+
+**Both games off the bench. Both behind Gillespie. Both with LESS playing time than the other backup guard.**
+⚠ **The blowout defence only covers the first game** (19-point loss). The 12 Dec game was a **12-point loss** —
+not a blowout — and the minutes were *the same*. Rule 31: minutes down, blowout does NOT explain it →
+**REAL CONCERN**, and it is the only row on that table worth a watchlist item.
+⚠ The one honest counterweight: **he had not played since 11 Nov — a full month** — with no injury ever listed,
+so a re-entry cap is conceivable. But rule 32's managed-return exception covers *medical* ramps, and ESPN has
+published **no injury on him at any point**. A healthy player who comes off the bench twice behind a
+26-year-old journeyman is a depth-chart fact, not a ramp.
+**He is 29.9/g actual against a 43.0 projection — the single largest gap on the board (+13.1).**
+**I HAVE NOT CHANGED IT** (never change a projection unasked). **This needs the user's call.** For reference,
+his own 11-game actual is 29.9 and his two Phoenix games are 22.0/g on 19.0 minutes.
+**TRIGGER: PHX host ATL tonight (15 Dec public / 14 Dec ours). A third bench game at 18-20 min settles it.**
+
+### 2. ✅✅ WEMBANYAMA — **106 FANTASY POINTS**, and the knee was nothing.
+13 Dec vs LAC, W 111-106: **39 min, 46 pts on 18-35, 15 reb (2 OREB), 8 ast, 3 stl, 3 blk**, 2 TOV.
+**The top line of all three slates by 25 points** (next best across 10/12/13 Dec was KAT's 81).
+The 10 Dec `DAY_TO_DAY` / **Knee** / blank-detail flag — which I called the most expensive open item on the
+board — **resolved with no missed fantasy game at all**: he played 39 minutes in the Cup final two days later
+and then this. He is **off the injuries feed entirely**. Now **75.8/g, #1, and the form window has him at
+85.0/g over two games.** 72.0 override unchanged and now clearly conservative.
+
+### 3. ⚠ CORRECTION — **LaVINE'S "FIVE MORE GAMES" NOTE WAS WRONG. HE IS BACK.**
+On 10 Dec I reported ESPN's note verbatim: *"he'll now miss at least five more contests over the next two
+weeks… reevaluated in approximately two weeks,"* and I extrapolated **~10-11 games missed by 21-22 Dec**.
+**He missed TWO more and returned on 13 Dec** — 32 min, 6-12 FG, 20 pts, **40 fpts** vs NOP. He is **off the
+injuries feed**. Back to **34.1/g over 17 GP at 32.9 mpg**; 33.5 override unchanged.
+**The lesson is about the source, not the arithmetic:** the five-games claim was ESPN's editorial note, not a
+team statement, and the *dated* fields next to it (est. return 16 Dec) were closer to the truth than the prose.
+**Weight the structured return date over the narrative sentence when they disagree** — the narrative is the
+part that gets written once and not revised.
+
+### 4. ✅ CMB — **THE 7 DEC TRIGGER RESOLVED IN HIS FAVOUR, and the 13 Dec blank is an INJURY.**
+**10 Dec @ MIL: 25 minutes, 5-8 FG, 15 pts, 4-4 FT, 31 fpts.** That is the trigger from the 7 Dec entry
+answered directly — *"14-18 minutes again with no absence behind it and the role is gone"* — and it came back
+**25**, in line with the 24/25/27/25 run that preceded the 14. **The role is not gone.** So the 14 was the
+one-off, and the "first game back from the 2 Dec absence" explanation was right after all, not the
+Barrett/Graves squeeze I promoted over it on 10 Dec.
+**13 Dec @ OKC was a DNP and it is medical:** ESPN has him `DAY_TO_DAY`, **Lower Leg / Bruise**, est. return
+**14 Dec** — *"listed as questionable. However, he has since been ruled out… Nate Bittle and Kyle Anderson
+could each see some action."* **Rule 31's top row: injury, triage stops, not a minutes read.**
+26.9 projection unchanged. **Trigger retired.**
+
+### 5. DAMIAN LILLARD — **seventh straight miss, label STILL "soreness", est. return 15 DEC.**
+`OUT`, calf **soreness**, seven consecutive. ESPN: *"With Jrue Holiday (shoulder) also sidelined Saturday, Ja
+Morant and Sidy Cissoko should remain in the starting unit while Scoot Henderson sees additional minutes off
+the bench."* **Seven games and the diagnosis has not escalated once** — that is the whole signal, and combined
+with the 10 Dec *"playing the long game with the 36-year-old"* note it is a managed return, full stop.
+**40.5 unchanged. Revisit 15 Dec.** He is now 18 GP against Portland's 25.
+
+### 6. ⚠ PAUL GEORGE — one missed game, `DAY_TO_DAY`, **NO INJURY TYPE PUBLISHED.** Watch, do not escalate.
+13 Dec BOS @ BKN: not on the sheet. ESPN's game injury block lists him `Day-To-Day` with type **None**, next to
+Payton Pritchard (Personal) and a rested Tatum, on Boston's first game after the Cup final. **That is one game
+off, which CLAUDE.md explicitly says is an ordinary rest-or-DTD night and NOT an absence** — voiding him on one
+game is the exact mistake the first injury gate made on 12 Nov. He is **38.4/g over 20 GP**, projection 38.1.
+**TRIGGER: Boston's next game (WAS @ BOS). Two missed games is when this becomes a real absence.**
+⚠ A published DTD with no injury type is the AD case — this is a Chrome news-column question, not an API one.
+
+### 7. ⚠ EDEY — **the usage test is RUNNING and the first answer is ambiguous.**
+Boozer (ankle, to ~21 Dec) and Jerome (hamstring, to ~3 Jan) are both still out, so the hierarchy Lloyd named
+is still removed. **12 Dec vs MIL: 23 min, 7-for-8 from the field, 5-5 FT, 19 pts, 8 reb (2 OREB), 39 fpts.**
+**87.5% shooting on EIGHT attempts.** That is rule 31's *third* row — minutes fine for his cap, shooting
+excellent, **attempts flat** — which the rule calls *"a role he is not using"* and explicitly NOT a shooting read.
+⚠ **But the margin voids half of it: Memphis won by 33 (136-103).** A blowout caps minutes and suppresses
+fourth-quarter attempts, so 8 FGA in that game is not clean evidence either way.
+**One usable game out of two. TRIGGER stands: his next 3 Memphis games, watch FGA, not points.** Ignore the
+`FADE (minutes)` label — that is the ~24-minute post-surgery ramp, which rule 32 says the gate cannot see.
+36.0 unchanged. He is 25.7/g.
+
+### 8. ⚠ DANISS JENKINS — **ESPN NOW NAMES HIM BY NAME, and he still has no projection.**
+Cade Cunningham `OUT` to **27 Dec**, and the note is no longer generic: *"The superstar point guard's continued
+absence should keep more backcourt playmaking responsibilities available **particularly for Daniss Jenkins** and
+Ausar Thompson."* Duren, Reed, Green and Prince are all out too.
+**10 Dec: 28 min, 8-17, 4 threes, 6 ast, 20 pts, 40 fpts. 13 Dec: 33 min, 6-13, FIVE threes, 6-6 FT, 23 pts,
+39 fpts.** Minutes run **36/39/38/35/28/34/33/35/37/28/33**; season now **31.2/g over 24 GP**.
+Still **no ESPN projection at all** (`proj_base`/`proj_full`/`proj_adj` NULL), so he is #109 projected purely as
+a pass-through of his own average and carries **no forward call**. **ASK THE USER FOR A MANUAL_PROJ** — second
+session running. His actuals say ~31; Cade out another 13 days and a named role argue higher. Dunne has #188.
+
+### 9. GIANNIS back, AD rolling, and the two Charlotte flags both resolve as noise.
+**Giannis** returned 10 Dec: **27 min / 54** (a 50-POINT blowout win, so the minutes are the scoreboard) then
+**33 min / 61** on 12 Dec with **17 reb including NINE offensive**. Off the feed. 60.4 unchanged.
+**AD: 33 min / 64 on 10 Dec with FIVE BLOCKS** and 14 reb, then **32 min / 56 on 12 Dec with 6 OREB and 3 blk**.
+**22 GP of Washington's 24 at 34.6 mpg.** The blocks-and-OREB worry from October is now comprehensively dead —
+those are the two categories our bonuses pay most for. 54.4/g, #8.
+**Brandon Miller** `BUY LOW` at 34.3/g over 3 games on **32.3 mpg** — minutes dead-on his 31.7 season figure, so
+conversion only (18 fpts on 4-13, then **56 on 9-17 with 4 threes and 25 pts**). Ignorable. 42.0 unchanged.
+**Coby White** `BUY LOW` at 34.0/g on **32.3 mpg** against a 25.2 season average — **minutes UP**, mechanism is
+**Knueppel OUT, now pushed to 18 Dec** and *"not yet close to appearing in a game."* 48 fpts on 10 Dec with
+9 ast. Rising-minutes buy-low, the real version. 33.0 unchanged.
+**Buzelis** `FADE (usage)` again — and again it is the blowout hole: the window holds the **27-point loss** on
+7 Dec. His two games since are **26 min / 33** and **37 min / 36** (7-15, 8 reb, 2 blk). **Caleb Wilson still
+OUT to 21 Dec, still not cleared for contact.** 34.0 unchanged.
+
+### 10. ✅ **WEEK 8 WON. WE ARE 6-1 — THE BEST RECORD IN THE LEAGUE.**
+Skywalking fell to 6-2, so we hold the top record outright on the tiebreak of games played.
+**Week 9 is live vs I Finish Quickley (5-2)**, currently 0-0, 11 games tonight.
+Standings: **Freaky Alien 6-1**, Skywalking 6-2, I Finish Quickley 5-2, TanTheMan 5-2.
+
 ## 10 DEC — 8 Dec logged (2 games), 9 Dec was a ZERO-GAME day. **TWO NEW CONCERNS: WEMBANYAMA'S KNEE, LaVINE'S KNEE.**
 
 ### 1. ⚠⚠ VICTOR WEMBANYAMA — DAY-TO-DAY, **KNEE**, and ESPN publishes NO detail.

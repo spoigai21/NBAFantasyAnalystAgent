@@ -616,9 +616,16 @@ MANUAL_PROJ = {
     # ⚠ Note the shape the 43.0 was fitted to has not changed: minutes bounce 29-41 with
     # MINS-DOWN in three of the last five, and the scoring swings 17/48/28/50/35/62/35 --
     # touches are USG+ in four of seven, so this is volatility, not a role loss.
-    "Amen Thompson": 42.0,
+    # ⚠⚠ 25 Dec 2026 -- 42.0 -> 39.0. User: "Drop Amen to 39".
+    # Third cut to the same number (43 -> 42 -> 39) and the direction is now confirmed by
+    # the games rather than just asserted: over 15-23 Dec he is 37.4/g, and the ceiling
+    # nights the 43.0 was fitted to have stopped appearing.
+    "Amen Thompson": 39.0,
     "Domantas Sabonis": 43.0,
-    "Brandon Miller": 42.0,
+    # ⚠ 25 Dec 2026 -- 42.0 -> 40.0. User: "brandon miller drop to 40".
+    # Returns him to the 14 Nov figure (the #35 midpoint of the then #30-#40 band) after
+    # the 19 Nov raise to 42. Still above his season current.
+    "Brandon Miller": 40.0,
     "Dyson Daniels": 42.0,
     "LaMelo Ball": 41.0,
     "Ty Jerome": 38.0,
@@ -632,10 +639,37 @@ MANUAL_PROJ = {
     # collapsing on new information, not a nudge: the 42.5 was only ever a midpoint held
     # because the destination was unknown. Rule 32's test passes -- it lands inside the
     # user's own stated band, not outside every source.
-    # ⚠ STILL UNMEASURED: he is OUT and has 9 games all season, none in Phoenix. 43.0 is a
-    # forward CALL on a role we have not yet seen a minute of. Watchlist trigger stands --
-    # read minutes and touches in his first Phoenix game.
-    "Dejounte Murray": 43.0,
+    # ⚠⚠ 14 Dec 2026 -- 43.0 -> 42.0. User: "make djeounte projection 42 if not already its
+    # not changing bud. his minutes are low because hes reconditioning. he will start."
+    # This is a RETURN TO THE BOTTOM OF HIS OWN 15 Nov BAND ("i think hes a 42-43"), not a
+    # discount: the band never moved, the 43 was the top of it and 42 is the bottom.
+    # ⚠⚠ AND IT IS A CORRECTION OF MY READ, NOT OF THE NUMBER. He debuted for Phoenix on
+    # 10 and 12 Dec at 18 and 20 minutes off the bench behind Collin Gillespie, with Jordan
+    # Goodwin taking 24 and 22 off the same bench. I reported that as a depth-chart fact and
+    # cross-tabbed his minutes against Gillespie and Goodwin.
+    # **THAT TEST IS VOID AND RULE 32 ALREADY SAID SO.** The user's 20 Nov Lillard ruling --
+    # "stop u cant say that it plays a role in minutes. the reaosn his minutes are low is cuz
+    # of the ramp up your making unnecessary correlations here that dont work out" -- means a
+    # player on a managed return has NO rotation signal in his minutes, so the cross-tab must
+    # not be run, not merely flagged as confounded.
+    # ⚠ HOW I TALKED MYSELF OUT OF IT, because this is the reusable part: I wrote that the
+    # exception did not apply because ESPN had "published no injury on him at any point."
+    # That gate is wrong, and rule 32's OWN Edey note says why -- "the API says ACTIVE the
+    # whole way." A managed ramp does not require an injury flag, and HE HAD NOT PLAYED SINCE
+    # 11 NOV, A FULL MONTH. The month-long absence IS the signal; the missing flag is not
+    # evidence against it. Never gate the managed-return exception on injuryStatus again.
+    # Reconditioning minutes resolve UPWARD on a medical clock (rule 32), so 42.0 prices the
+    # role he returns to, not the 19 minutes he is on while getting there.
+    # Read TOUCHES, not minutes, for anything that is actually a role question -- crowding
+    # acts on touches and never on the minutes of a player on a ramp.
+    # ⚠⚠ 25 Dec 2026 -- 42.0 -> 38.0. User: "dejoiunte murray drop to 38".
+    # THIS IS THE FIRST TIME THE USER HAS MOVED HIM OFF HIS OWN 42-43 BAND, and the band
+    # was the standing instruction ("its not changing bud", 14 Dec). It is a real change of
+    # view, not a nudge, and it follows eight Phoenix games: minutes 18/20/18/25/27/32/31/17
+    # and fantasy points 26/18/9/13/13/32/32/-2 = 17.9/g. The ramp DID resolve upward as he
+    # said it would (two 30+ minute games on 20 and 21 Dec), so the minutes call was right;
+    # what has not arrived is the production inside those minutes.
+    "Dejounte Murray": 38.0,
     "Kevin Durant": 40.0,
     "Darius Acuff Jr.": 40.0,
     "Cameron Boozer": 38.5,
@@ -686,11 +720,31 @@ MANUAL_PROJ = {
     # ⚠⚠ DATA GAP that makes the old 23.7 worse than it looks: game_grades holds only
     # 5 of his 7 games (10 Nov and 13 Nov predate him joining the roster -- rule 27's
     # backfill hole), so the form window is missing a 20 and a 25.
-    "Coby White": 33.0,
+    # ⚠ 25 Dec 2026 -- 33.0 -> 35.0. User: "increase coby white projection to 35".
+    # The further minutes step the 33.0 was pricing has now actually landed, so this is the
+    # same correction continued rather than a new bet.
+    "Coby White": 35.0,
     # GARLAND 36.0 -> 38.0. Mechanism is Lloyd, 17 Nov, naming the suppressor and saying
     # it cleared: "The turnovers have been a problem. What were they here? Only one...
     # we're getting back to business with old mate Darius Garland." Turnovers are -2 each
     # here. Blend had him 36.0 on 33.9 current; 38.0 lands him ~#58.
+    # ⚠⚠ 25 Dec 2026 -- NEW override, 30.0. User: "i think we can increase cmb projection
+    # to 30.0". FOR THE RECORD THIS IS A DECREASE, NOT AN INCREASE, and a sizeable one --
+    # the same shape as the Coward 36.0 note above, so it is logged the same way.
+    # His computed blend was 31.7 (#103) and his ESPN current is 33.1 (#88). 30.0 is below
+    # BOTH, and far below every recent window: last 5 games 48.2/g, last 3 = 70 / 75 / 40.
+    # He is the single biggest riser on the whole board over 15-23 Dec, +36 spots of current
+    # value (124 -> 88), on minutes that went 25 / 31 / 35 / 25 and a steal-and-block line
+    # (3-4 steals a game, 5 blocks on 20 Dec) that this league pays +4 apiece for.
+    # Applied as instructed -- it is the manager's forward call and rule 32 says that call
+    # replaces the blend -- but FLAGGED, because it lands outside the range of every source
+    # including our own two lists, which is rule 32's own test for a thumb on the scale.
+    # Worth re-confirming the user meant 30.0 and not a number above the current 31.7.
+    "Collin Murray-Boyles": 30.0,
+    # ⚠ 25 Dec 2026 -- NEW override, 39.0. User: "drop paul george projection to 39",
+    # so the blend was above it. Consistent with rule 32's standing warning that anything
+    # argued off his SELL HIGH flag is about half as strong as it was first stated.
+    "Paul George": 39.0,
     "Darius Garland": 38.0,
     "De'Aaron Fox": 36.0,
     "Trey Murphy III": 36.0,
