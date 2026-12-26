@@ -292,6 +292,27 @@ h1 {
   color: var(--bone);
 }
 
+/* The window control on the projected list. A projection has no window, so the buttons
+   are dead rather than hidden — a control that vanishes reads as a layout bug, one that
+   dims and keeps its tooltip explains itself. The pressed button keeps its fill at
+   reduced opacity so the remembered choice is still legible while it is unavailable. */
+.toggle.is-disabled {
+  opacity: 0.4;
+}
+
+.toggle.is-disabled button {
+  cursor: not-allowed;
+}
+
+.toggle.is-disabled button:hover {
+  color: var(--bone-dim);
+}
+
+.toggle.is-disabled button[aria-pressed="true"] {
+  box-shadow: none;
+  transform: none;
+}
+
 .toggle button[aria-pressed="true"] {
   background: var(--holo);
   color: #022027;

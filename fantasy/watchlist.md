@@ -1,3 +1,161 @@
+# 25 DEC — Christmas slate logged, rankings rebuilt, and two injuries that outrank every projection
+
+## 1. The slate (SP 67, 5 games, all final)
+37 player-game rows appended, 0 unknown opponents, 7 lineup DNPs (Doncic, Embiid,
+Holmgren, Hachimura, Edwards, Kuminga, Butler). game-log.csv 1638 -> 1675 lines.
+Mine: **Wembanyama 65** (35 min, 41 pts, 13 reb, 2 stl, 2 blk, 10-24),
+**Giannis 34** (28 min, 21/7, in an 85-131 loss), **Paul George 11** (25 min, 2-10,
+in a 131-85 win). Both low minutes are the same 46-point blowout from the two sides.
+League-wide best: **Jokic 86** (22/14/14, 3 stl), **SGA 82**, **Tatum 78**,
+VJ Edgecombe 56, LeBron 55, Jamal Murray 55, Maxey 53, Jared McCain 51.
+Week 10 vs The Big Chin: **leading 768-609** (totalPointsLive; totalPoints still says
+658-519 and must not be quoted — rule 20).
+
+## 2. TRIGGER — Damian Lillard is under a fitness-to-play panel review
+ESPN feed 25 Dec: OUT, right calf, return date **2 Jan**. Shams via the feed — he
+"is under review by the NBA's fitness-to-play panel over the possibility of a new
+blood clot in the same calf he dealt with in 2025." Panel is three doctors, two must
+agree, and the restriction extends to practice. He has not played since 14 Dec.
+Lillard says he has no clot and wants clearance; The Athletic reports a clot that
+cleared on its own; the panel is deciding whether there was one at all.
+**TRIGGER: a panel ruling.** Until then the 37.0 projection is not a rate question —
+it is an availability question, and a projection cannot answer it.
+
+## 3. TRIGGER — Coby White left the 23 Dec game with a left groin injury
+OUT, return date 27 Dec, ruled out 26 Dec vs Atlanta, Christian Anderson starting.
+**This is why he played 13 minutes on 23 Dec after nine straight games of 25-36.**
+Filing that as a benching would have been the Brandon Miller error from 8 Nov
+exactly — rule 31's injury row, triage stops there, the minutes are unreadable.
+His 14-day average of 31.2 contains the exit game, so it is understated too.
+**TRIGGER: his first game back — if it is 25+ minutes nothing here changed.**
+
+## 4. Collin Murray-Boyles is the biggest mover on the board, and it is a vacancy
+Missed 13-18 Dec with a shin contusion. Three games back: **70, 75, 40** on 31/35/25
+minutes and 15/19/9 attempts — **61.7 a game, 3rd on the entire 14-day window**
+against #88 on the season. Before the injury: 14-25 minutes on 5-8 attempts. Minutes
+and attempts both up, which is the non-reverting half of rule 31.
+**But the cause is who is missing, not a promotion.** Toronto are without Poeltl
+(oblique, **questionable for 26 Dec** — could be back tomorrow), Scottie Barnes
+(knee, "at least one more week", 28 Dec), Trayce Jackson-Davis (ankle, 28 Dec) and
+Kawhi Leonard (knee, out to 26 Feb). Rule 27's Paul Reed case: the risk to a player
+on borrowed minutes is the starter's return, not his rate.
+**TRIGGER: Poeltl's and Barnes's first games back — CMB's minutes in those games
+settle whether 30.0 is wrong by 10 or by 25.**
+
+## 5. Paul George — the form screen says FADE (washed) and the mechanism says otherwise
+Minutes track the MARGIN, not a role cut. Games decided by 3 or fewer: **37, 32 and
+43 minutes** (43 on 23 Dec is his season high) for 46, 48, 30. Blowouts: 25-29
+minutes (margin 31 -> 25 min; margin 46 -> 25 min, 11 fpts). Attempts are 10-22 a
+game, so "washed" is not what is happening — this is the blowout hole the form screen
+has had since 14 Nov (the Wembanyama false flag), now firing on a 36-year-old where
+the age label makes it look plausible.
+**The cost is still real, because Boston are 21-8 and the environment does not
+revert.** 39.0 projected against 31.2 over the window and 37.0 for the season.
+
+## 6. Projections flagged, by size of gap (none changed — the manager's call)
+| Player | Set | Last 14d | Gap | Why |
+|---|---|---|---|---|
+| Dejounte Murray | 38.0 | 16.4 (7g) | **-21.6** | widest on the board; Gillespie due back 26 Dec |
+| Paul George | 39.0 | 31.2 (5g) | -7.8 | blowout minutes, not role; Boston 21-8 |
+| Zach Edey | 36.0 | 28.3 (7g) | -7.7 | 22.3 mpg, attempts flat at 3-8 |
+| Coby White | 35.0 | 31.2 (6g) | -3.8 | window contains the groin exit — HOLD, do not act |
+| Anthony Davis | 48.5 | 58.4 (5g) | **+9.9** | re-raise; he said hold on 25 Dec |
+| Collin Murray-Boyles | 30.0 | 61.7 (3g) | **+31.7** | 3 games, all on vacancy minutes |
+| Cooper Flagg (IQ) | 55.0 | 77.0 (6g) | **+22.0** | not mine; do not price him off 55.0 in a trade |
+| Hartenstein / Ausar Thompson / Coward / Harden | 30-37 | 42-47 | +10 to +13 | all set too low, none mine |
+| Trae Young / Brunson / Davion Mitchell | 42-44.5 | 33-36 | -8 | all set too high, none mine |
+
+## 7. Jeremiah Fears is quietly now a 35-40 minute lead guard
+Public gamelog minutes: 24, 23, 30, 29, 34, 37, 36, **39**. Attempts 8 -> 16. Floor
+fantasy points (no OREB, no DD bonus): 5, 25, 25, 26, 16, 10, **52, 51** = 26.2/g.
+The shortfall is conversion (1-10, 1-8, 5-16, 3-14) — the ignorable half. New Orleans
+sent Dejounte Murray to Phoenix for Jalen Green and reporting has Fears running the
+team. 32.0 looks right or light. ⚠ game-log.csv has no rows for him 15-23 Dec because
+he was not rostered here then, NOT because he did not play — do not read that as an
+absence.
+
+## 8. Data and site
+- `grade.py --final` exit 0: 3230 graded lines, 166 players, distribution
+  ELITE 7.2 / GOOD 20.8 / NORMAL 39.5 / POOR 26.0 / AWFUL 6.5 against an ideal
+  6.7/24.2/38.3/24.2/6.7.
+- rankings.md and site/rankings.json rebuilt: 133 players, 61 manual projections,
+  asof 2026-12-25. 117 of 133 have a readable 14-day average.
+- **Site: added a Season / Last 14 days window toggle on the CURRENT list.** Not a
+  third value — rule 32's second window on current value. It re-ranks current,
+  carries games/minutes/over-expected with it, and is locked off on the projected
+  list because a projection has no window.
+- ⚠ `MANUAL_PROJ` has three duplicate keys (Tatum 49.0/49.5, Ty Jerome 38.0/39.0,
+  Josh Giddey 36.0/34.5). Python keeps the later one, so the first of each pair is
+  dead code. Nothing is mis-valued today; left alone because which value was intended
+  is the manager's call.
+- Five pending trades from 24 Dec still unactioned. The two Top G offers
+  (Kawhi Leonard for Anthony Davis; Daniel Gafford for Zach LaVine) **expire today**.
+  Kawhi is out until at least 26 Feb after arthroscopic knee surgery.
+
+# 25 DEC — ANTHONY DAVIS: the usage read is right, the conclusion inverts
+
+**User:** *"his usage is very clearly dropping although he is still producing very well.
+I think the projection for him is right if the usage is still low. otherwise w higher
+usage hes easily a 52+. for now keep him wher he is tho"* + *"there are heavy trade
+rumors surrounding him of course."* **Projection left at 48.5 as instructed.**
+
+## The usage drop is real and measured
+
+| window | g | mpg | touches | usage | fpts/g |
+|---|---|---|---|---|---|
+| through 14 Nov | 11 | 34.3 | 23.5 | 29.5% | 49.5 |
+| 15 Nov – 4 Dec | 8 | 34.9 | 21.8 | 27.4% | 53.3 |
+| **since 5 Dec** | 7 | **34.9** | **20.4** | **25.1%** | **62.6** |
+
+**Minutes are flat at 34–35 the whole way.** Pure touches story, no role cut.
+
+## ⚠ But production went UP, not down — the conditional is backwards
+
+**He is 62.6/g over the seven low-usage games. The WORST game in that run is 48** — his
+floor now sits at his projection. The swap, per game:
+
+| lost | gained |
+|---|---|
+| points 25.5 → 22.6 (−2.9) | blocks 1.33 → 2.29 (**+3.8**) |
+| FGM bundle (−2.8) | rebounds 10.7 → 14.0 (**+3.3**) |
+| FGA 18.2 → 16.1 (+2.1 back) | OREB 2.50 → 4.86 (**+2.4**) |
+| | steals +1.1, turnovers +1.5 |
+
+Net **~+7.5 before the double-double bonus.** In a format paying **BLK +4** and **OREB +1
+on top of REB +1**, trading two jumpers for a block and three rebounds is a large win.
+**22 Dec is the thesis in one line: 8 attempts, 13.6% usage, 15 points — 55 fantasy points**
+on 16 rebounds and 3 blocks.
+
+Durability of the stretch: rebounds **16/14/11/13/19/9/16** (median 14) are steady; blocks
+**1/5/3/0/1/3/3** are the variable half and the likeliest thing to give back.
+
+## Why the usage fell, and whether it reverts — it does NOT
+
+The shots did not move to another star. Washington spread them to youth.
+FGA/g, 16 Nov–3 Dec → 6–22 Dec: **Alex Sarr 5.3 → 9.0**, **Will Riley 2.9 → 6.3** on minutes
+**9.9 → 21.6**. Everyone established lost volume — Kyshawn George −4.0, **Dybantsa −2.3**,
+Davis −1.7, Middleton −1.7. Development-mode rotation shift = rule 27 coach-controlled =
+**non-reverting**, and the trade reporting corroborates it (Washington want *"high-character
+veterans who can help develop AJ Dybantsa"*).
+
+**So: do not price in a usage recovery while he is a Wizard — and we do not need one.**
+
+## The trade is the real variable
+
+Washington want multiple firsts; Mannix: *"right now, those offers aren't there."* Suitors
+reported: **Golden State, Toronto, Atlanta**. Cleveland and Minnesota looked and passed on
+price. Haynes: if not moved by the **11 Feb deadline** he declines a **$62M+ player option**.
+
+⚠ **The risk to re-frame: it is NOT usage.** The last seven games prove he survives a touch
+cut. What would actually hurt is a **minutes cut or a load-management programme** on a
+contender — that is the thing to watch if he moves, not his shot count.
+
+## TRIGGERS
+- **Blocks.** If they settle back toward 1.3 the +3.8 goes and the stretch was half real.
+- **A trade.** Check MINUTES first, not usage. Reassess the 48.5 then.
+- **If the last 7 games hold through January, 48.5 is light** — he is beating it by 14/g.
+- Back: mid-back soreness, sat the second leg of a back-to-back, **due back 26 Dec vs POR**.
+
 # 25 DEC — ten-day backfill (15–23 Dec, SP 57–65) + the Dejounte verdict
 
 ## 0. FIVE pending trades, and two of them expire TODAY

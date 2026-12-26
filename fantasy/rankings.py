@@ -867,7 +867,14 @@ MANUAL_PROJ = {
     #   objection in (b) is NOT relitigated -- it stays on record and the number stands.
     #   40.5 lands ~#43. Still not top 40: that needs 41.1+ (Paul George is #40 at 41.1).
     #   Outside range is unchanged, Lloyd top-30 to Dunne #77, so 40.5 is still inside it.
-    "Damian Lillard": 40.5,
+    # ⚠⚠ 25 Dec 2026 -- 40.5 -> 37.0. User: "damian lillard u can drop projection for him
+    #   down to 37." This REVERSES the 18 Nov raise (38.2 -> 39.5 -> 40.5) and lands him
+    #   below the conservative figure he started from, so it is a genuine change of view
+    #   rather than a trim. Still inside the outside range (Lloyd top-30 to Dunne #77).
+    #   Context supporting it: he is OUT and on IR, 18 games played at 33.1/g current
+    #   (#89), i.e. the projection has been running ~7 points above what he has produced
+    #   all season, and the managed-return ramp (rule 32) has not converted into a step up.
+    "Damian Lillard": 37.0,
     # 15 Nov 2026 -- "why is haliburton not on these rankings? put him in as injured w/
     # hamstring and coming off achilles his projected 47 fantasy points." He was missing
     # because he is on 4 GP, under MIN_GP. A hand-set projection now clears that floor.

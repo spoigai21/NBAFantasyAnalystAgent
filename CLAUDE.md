@@ -910,6 +910,25 @@ assistant. Read `README.md` for the full league and roster picture before non-tr
    margin is joined in, **read every minutes-based flag on a winning team against the margin
    before repeating it** — and note the asymmetry that makes this urgent: he is the #1 player
    on the board, so this is the single most expensive false flag the screen can produce.
+   ⚠⚠ **AND THE BLOWOUT HOLE NOW WEARS AN AGE LABEL — PAUL GEORGE, 25 Dec 2026. This is
+   the version that will get believed.** The screen printed **`FADE (washed)`**: 35+, under
+   projection, touches unchanged. On Wembanyama the same hole produced a flag the user
+   rejected on sight (*"wemby is not a sell high"*) because nobody believes the #1 player is
+   fading. On a 36-year-old the label is *plausible*, so there is nothing to catch it.
+   **The mechanism says the opposite.** His minutes track the MARGIN: in his three games
+   decided by 3 points or fewer he played **37, 32 and 43** (the 43 on 23 Dec is his season
+   high) for 46, 48 and 30 fpts; in blowouts he played **25-29** — 25 minutes at a margin of
+   31 on 14 Dec, 25 minutes at a margin of **46** on Christmas for 11 fpts. And his attempts
+   are **10 to 22 a game**, i.e. the one axis `FADE (washed)` requires to be *unchanged* is
+   unchanged because the role is fine, not because he is declining inside it.
+   **So: `FADE (washed)` on a winning team is the blowout hole, not an age read, until the
+   margin has been checked.** Boston are 21-8.
+   ⚠ **But do not then wave the player through, which is the opposite error.** The minutes
+   loss is real and it is **recurring**, because a 21-8 team keeps winning big — so unlike a
+   one-off blowout this *does* belong in the forward number. Rule 31's *"blowout explains it
+   -> FINE"* clears the COACH, not the projection: fine means "his role is intact", never
+   "he will score what the projection says". Two separate questions, and for a player on a
+   contender the second one can still answer no.
 
    **MANUAL PROJECTION OVERRIDES — `MANUAL_PROJ` in `rankings.py`. The manager's forward call
    replaces the blend outright, and that is legitimate rather than a thumb on the scale.**
@@ -1060,7 +1079,7 @@ assistant. Read `README.md` for the full league and roster picture before non-tr
 
 | Path | What it is |
 |---|---|
-| `fantasy/game-log.csv` | Per-player game lines with fantasy points. ⚠ **RESOLVED 25 Dec 2026 — teams 6 (mine) and 7 (Sparsh's) share ESPN `abbrev` `SST`, and the whole history is now disambiguated.** Method worth reusing: of the 17 players ever tagged `SST`, only **Ryan Rollins** was also ever tagged `FreakyAlien`, and his tags split cleanly (mine 4–13 Nov, Sparsh's from 30 Nov) — so every historical `SST` row was Sparsh's. All 112 retagged `SPA`. **The logger now keys the tag on ESPN TEAM ID, never on `abbrev`**, and the 14 Dec raw-abbrev batch (`goat`/`AAT`/`G`) was normalised to `WSS`/`TBC`/`TopG`. Tags are now one canonical set across all 1,637 rows |
+| `fantasy/game-log.csv` | Per-player game lines with fantasy points. ⚠ **RESOLVED 25 Dec 2026 — teams 6 (mine) and 7 (Sparsh's) share ESPN `abbrev` `SST`, and the whole history is now disambiguated.** Method worth reusing: of the 17 players ever tagged `SST`, only **Ryan Rollins** was also ever tagged `FreakyAlien`, and his tags split cleanly (mine 4–13 Nov, Sparsh's from 30 Nov) — so every historical `SST` row was Sparsh's. All 112 retagged `SPA`. **The logger now keys the tag on ESPN TEAM ID, never on `abbrev`**, and the 14 Dec raw-abbrev batch (`goat`/`AAT`/`G`) was normalised to `WSS`/`TBC`/`TopG`. Tags are now one canonical set across all 1,674 rows (through the 25 Dec Christmas slate) |
 | `fantasy/matchup-log.csv` | Weekly matchup results |
 | `fantasy/lloyd-daily-notes.md` | Lloyd's recap opinions, with caveats |
 | `fantasy/watchlist.md` | Open questions with a dated trigger — check this each session |

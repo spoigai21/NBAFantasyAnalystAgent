@@ -10,6 +10,9 @@ const qEl = el("q");
 const mineEl = el("mine");
 const btnProj = el("btn-proj");
 const btnCur = el("btn-cur");
+const btnSeason = el("btn-season");
+const btn14 = el("btn-14d");
+const winToggle = el("window-toggle");
 
 let DATA = null;
 // "current" | "projected" — two LISTS, and only two.
@@ -18,6 +21,16 @@ let DATA = null;
 // same row rather than becoming a ranking of its own. A third toggle quietly invited the
 // mixing the rule forbids — "he is 12th" meaning two different things on two screens.
 let mode = "current";
+/* THE WINDOW on current value. false = season to date, true = last 14 days.
+   ⚠ This is deliberately NOT a third mode. CLAUDE.md rule 32: "Current value has two
+   WINDOWS - season-to-date and last 14 days - and both answer 'what has he done'. Projected
+   value stays the one forward number." So the window re-ranks the CURRENT list only, and is
+   locked off on the projected list rather than silently ignored there - a greyed control
+   says "a projection has no window", a live one that does nothing says the code is broken.
+   The comment above about a third toggle still stands: what was refused was a third VALUE
+   sharing the same selector as current and projected. A window switch inside current is the
+   thing rule 32 actually asks for. */
+let win14 = false;
 let selected = null;    // name of the clicked player
 
 const fmt1 = (n) => (n === null || n === undefined ? "—" : n.toFixed(1));
@@ -61,20 +74,44 @@ function render() {
   const mineOnly = mineEl.checked;
   const isProj = mode === "projected";
 
-  const rankOf  = (p) => p[isProj ? "projectedRank" : "currentRank"];
-  const mainOf  = (p) => p[isProj ? "projected" : "current"];
-  const otherOf = (p) => p[isProj ? "current" : "projected"];
-  // ⚠ Over expected stays the SEASON gap in both views, because the row around it is the
-  // season row — games and minutes beside it are season numbers. The 14-day column carries
-  // its own window and does not leak into the columns either side of it.
-  const overOf  = (p) => p.current - p.projected;
+  // The window applies to the current list only; on the projected list it is forced off.
+  const w14on = !isProj && win14;
+  const f14 = (p) => p.form14 || null;
+
+  const rankOf = (p) => isProj ? p.projectedRank
+    : w14on ? ((f14(p) || {}).rank ?? null) : p.currentRank;
+  const mainOf = (p) => isProj ? p.projected
+    : w14on ? ((f14(p) || {}).avg ?? null) : p.current;
+  const otherOf = (p) => isProj ? p.current : p.projected;
+  // ⚠ Over expected is the gap on the WINDOW THAT IS SHOWING, and the whole row moves with
+  // it — games and minutes become the window's games and minutes too. The alternative, a
+  // 14-day average sitting in a row of season numbers, is the mixing rule 32 forbids: the
+  // reader has no way to tell which number the column beside it belongs to.
+  const overOf = (p) => w14on ? ((f14(p) || {}).vsProj ?? null) : (p.current - p.projected);
+  // The spare window column always shows the window you are NOT ranked on, so both are
+  // on screen at once and switching never hides a number.
+  const spareOf = (p) => w14on ? p.current : ((f14(p) || {}).avg ?? null);
+  const spareGames = (p) => w14on ? p.gp : ((f14(p) || {}).games ?? 0);
+  const gamesOf = (p) => w14on ? ((f14(p) || {}).games ?? null) : p.gp;
+  const minsOf  = (p) => w14on ? ((f14(p) || {}).mpg ?? null) : p.mpg;
 
   // Plain words, not abbreviations: the main column is whichever list is showing.
-  el("th-main").textContent = isProj ? "Projected" : "Average";
+  el("th-main").textContent = isProj ? "Projected" : w14on ? "Last 14 days" : "Average";
   el("th-other").textContent = isProj ? "Average" : "Projected";
+  el("th-form14").textContent = w14on ? "Season" : "14 days";
+  el("th-form14").title = w14on
+    ? "Season-to-date average — the other window on current value. Hover a number for the games behind it."
+    : "Fantasy points per game over the last 14 days — the other window on current value. Hover a number for the games behind it.";
+  el("th-over").title = w14on
+    ? "Fantasy points over expected — the last-14-days average minus the projection. Positive means he is outperforming it right now."
+    : "Fantasy points over expected — season average minus projection. Positive means he is outperforming the projection.";
+  el("th-games").textContent = w14on ? "Games (14d)" : "Games";
+  el("th-mins").textContent = w14on ? "Minutes (14d)" : "Minutes";
 
   capEl.innerHTML = isProj
     ? `Projected value<span>Rest of season, fantasy points per game. Ranked best to worst.</span>`
+    : w14on
+    ? `Current value &middot; last 14 days<span>Fantasy points per game over the last 14 days, re-ranked on that window. Still what he HAS done — the shorter window, not a forecast.</span>`
     : `Current value<span>Season to date, actual fantasy points per game. Ranked best to worst.</span>`;
 
   // A player with fewer than 2 games in the window has no readable average, so he is
@@ -97,15 +134,16 @@ function render() {
       // above expectation, or the label lies about the sign.
       const move = overOf(p);
       const moveCls = move > 0.05 ? "up" : move < -0.05 ? "down" : "";
-      // The 14-day column. Too few games in the window means there is no readable average,
-      // and a dash is the honest answer there — not a zero, and not his season number
-      // wearing a 14-day label. The games behind it ride along in the tooltip, because an
-      // average over two games and one over six are not the same claim.
-      const w14 = p.form14;
-      const has14 = w14 && w14.avg !== null && w14.avg !== undefined;
-      const f14 = has14 ? fmt1(w14.avg) : "—";
-      const f14t = has14
-        ? `${w14.games} game${w14.games === 1 ? "" : "s"} in the last 14 days`
+      // The spare-window column. Too few games in the window means there is no readable
+      // average, and a dash is the honest answer there — not a zero, and not his season
+      // number wearing a 14-day label. The games behind it ride along in the tooltip,
+      // because an average over two games and one over six are not the same claim.
+      const spare = spareOf(p);
+      const hasSpare = spare !== null && spare !== undefined;
+      const spareTxt = hasSpare ? fmt1(spare) : "—";
+      const sg = spareGames(p);
+      const spareTip = hasSpare
+        ? `${sg} game${sg === 1 ? "" : "s"}` + (w14on ? " this season" : " in the last 14 days")
         : "Not enough games in the last 14 days to read an average";
       const sel = p.name === selected ? ' class="is-selected"' : "";
       return `<tr${sel} data-id="${p.id}" data-name="${p.name}">
@@ -114,10 +152,10 @@ function render() {
         <td class="l owner hide-sm" title="${p.team}"><span>${p.team}</span></td>
         <td class="val">${fmt1(mainOf(p))}</td>
         <td class="sub">${fmt1(otherOf(p))}</td>
-        <td class="sub hide-sm" title="${f14t}">${f14}</td>
+        <td class="sub hide-sm" title="${spareTip}">${spareTxt}</td>
         <td class="sub hide-sm ${moveCls}">${signed(move)}</td>
-        <td class="sub hide-sm">${p.gp}</td>
-        <td class="sub hide-sm">${fmt1(p.mpg)}</td>
+        <td class="sub hide-sm">${gamesOf(p) ?? "—"}</td>
+        <td class="sub hide-sm">${fmt1(minsOf(p))}</td>
       </tr>`;
     })
     .join("");
@@ -138,11 +176,40 @@ function setMode(next) {
   }
   btnProj.setAttribute("aria-pressed", String(next === "projected"));
   btnCur.setAttribute("aria-pressed", String(next === "current"));
+  syncWindow();
+  render();
+}
+
+/* The window control is live on the current list and dead on the projected one. The
+   pressed state still reflects win14 so the choice is remembered across a trip to the
+   projected list and back. */
+function syncWindow() {
+  const off = mode === "projected";
+  winToggle.classList.toggle("is-disabled", off);
+  winToggle.title = off
+    ? "A projection has no window — it is the one forward number for the rest of the season."
+    : "Which window the current list is averaged over";
+  for (const b of [btnSeason, btn14]) b.disabled = off;
+  btnSeason.setAttribute("aria-pressed", String(!win14));
+  btn14.setAttribute("aria-pressed", String(win14));
+}
+
+function setWindow(next) {
+  if (mode === "projected") return;
+  win14 = next;
+  if (selected && DATA) {
+    const p = DATA.players.find((x) => x.name === selected);
+    if (p) setTimeout(() => showPlayer(p), 0);
+  }
+  syncWindow();
   render();
 }
 
 btnProj.addEventListener("click", () => setMode("projected"));
 btnCur.addEventListener("click", () => setMode("current"));
+btnSeason.addEventListener("click", () => setWindow(false));
+btn14.addEventListener("click", () => setWindow(true));
+syncWindow();
 qEl.addEventListener("input", render);
 mineEl.addEventListener("change", render);
 
@@ -196,19 +263,27 @@ const SIGNALS = {
 
 function showPlayer(p) {
   const isProj = mode === "projected";
+  const w14on = !isProj && win14;
   const w = win(p);
-  // Rank comes from whichever list is on screen, so the panel never contradicts the table.
-  el("d-rank-label").textContent = isProj ? "Projected rank" : "Current rank";
-  const rk = isProj ? p.projectedRank : p.currentRank;
+  const pf14 = p.form14 || {};
+  // Rank comes from whichever list AND whichever window is on screen, so the panel never
+  // contradicts the table.
+  el("d-rank-label").textContent = isProj ? "Projected rank"
+    : w14on ? "Current rank · 14 days" : "Current rank";
+  const rk = isProj ? p.projectedRank : w14on ? pf14.rank : p.currentRank;
   el("d-rank").textContent = rk ? "#" + rk : "—";
 
-  // Over/under is the season gap, the same number the table's Over Expected column shows.
-  const over = p.current - p.projected;
-  const word = over >= 0 ? "Overperforming by" : "Underperforming by";
-  el("d-perf-word").textContent = word;
+  // Over/under matches the table's Over Expected column, window for window.
+  const over = w14on
+    ? (pf14.vsProj === null || pf14.vsProj === undefined ? null : pf14.vsProj)
+    : (p.current - p.projected);
+  const word = (over === null ? "" : over >= 0 ? "Overperforming by" : "Underperforming by")
+    + (w14on && over !== null ? " · 14d" : "");
+  el("d-perf-word").textContent = over === null ? "No reading over" : word;
   el("d-perf-num").textContent = over === null || over === undefined
     ? "—" : Math.abs(over).toFixed(1);
-  el("d-perf").className = "detail-perf " + (over >= 0 ? "is-over" : "is-under");
+  el("d-perf").className = "detail-perf "
+    + (over === null ? "is-under" : over >= 0 ? "is-over" : "is-under");
 
   el("d-name").textContent = p.name;
   el("d-team").textContent = p.team + (!p.rested && p.injury && p.injury !== "ACTIVE"
@@ -237,10 +312,12 @@ function showPlayer(p) {
   el("d-mpg").textContent = fmt1(p.mpg);
   // The 14-day window on its own line, with the games behind it stated rather than
   // implied — same reason the table's tooltip carries them.
-  const f = p.form14;
-  el("d-form14").textContent = f && f.avg !== null && f.avg !== undefined
-    ? `${fmt1(f.avg)} over ${f.games}`
-    : "—";
+  // The line flips to whichever window is NOT the one being ranked on, so both are always
+  // visible and switching the toggle never makes a number disappear.
+  el("d-other-win-label").textContent = w14on ? "Season" : "Last 14 days";
+  el("d-form14").textContent = w14on
+    ? `${fmt1(p.current)} over ${p.gp}`
+    : (pf14.avg !== null && pf14.avg !== undefined ? `${fmt1(pf14.avg)} over ${pf14.games}` : "—");
   el("d-age").textContent = p.age ?? "—";
   el("d-missed").textContent = p.missed ?? "—";
 

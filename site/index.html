@@ -48,6 +48,15 @@
       <button type="button" id="btn-cur" aria-pressed="true">Current</button>
       <button type="button" id="btn-proj" aria-pressed="false">Projected</button>
     </div>
+    <!-- THE WINDOW, not a third list. Current value has two windows - season to date and
+         the last 14 days - and both answer "what has he done" (CLAUDE.md rule 32). It is
+         disabled on the projected list because a projection has no window: it is the one
+         forward number and re-ranking it by a fortnight would be the mixing the rule
+         forbids. -->
+    <div class="toggle" role="group" aria-label="Which window the current list is averaged over" id="window-toggle">
+      <button type="button" id="btn-season" aria-pressed="true">Season</button>
+      <button type="button" id="btn-14d" aria-pressed="false">Last 14 days</button>
+    </div>
     <button type="button" class="trade-btn" id="trade-toggle" aria-pressed="false">Trade</button>
     <input type="search" id="q" placeholder="Search player or team&hellip;" aria-label="Search player or fantasy team" autocomplete="off" />
     <label class="chk"><input type="checkbox" id="mine" /> My team only</label>
@@ -110,7 +119,7 @@
         <div><dt>Average</dt><dd id="d-avg"></dd></div>
         <div><dt>Games</dt><dd id="d-gp"></dd></div>
         <div><dt>Minutes</dt><dd id="d-mpg"></dd></div>
-        <div><dt>Last 14 days</dt><dd id="d-form14"></dd></div>
+        <div><dt id="d-other-win-label">Last 14 days</dt><dd id="d-form14"></dd></div>
         <div><dt>Age</dt><dd id="d-age"></dd></div>
         <div><dt>Games missed</dt><dd id="d-missed"></dd></div>
       </dl>
@@ -128,8 +137,8 @@
           <th class="l hide-sm">Fantasy team</th>
           <th id="th-main"></th>
           <th id="th-other"></th>
-          <th class="hide-sm" id="th-form14" title="Fantasy points per game over the last 14 days — a window on current value, never a separate ranking. Hover a number for the games behind it.">14 days</th>
-          <th class="hide-sm" id="th-over" title="Fantasy points over expected — season average minus projection. Positive means he is outperforming the projection.">Over Expected</th>
+          <th class="hide-sm" id="th-form14" title="">14 days</th>
+          <th class="hide-sm" id="th-over" title="">Over Expected</th>
           <th class="hide-sm" id="th-games">Games</th>
           <th class="hide-sm" id="th-mins">Minutes</th>
         </tr>
