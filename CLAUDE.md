@@ -1079,7 +1079,7 @@ assistant. Read `README.md` for the full league and roster picture before non-tr
 
 | Path | What it is |
 |---|---|
-| `fantasy/game-log.csv` | Per-player game lines with fantasy points. ⚠ **RESOLVED 25 Dec 2026 — teams 6 (mine) and 7 (Sparsh's) share ESPN `abbrev` `SST`, and the whole history is now disambiguated.** Method worth reusing: of the 17 players ever tagged `SST`, only **Ryan Rollins** was also ever tagged `FreakyAlien`, and his tags split cleanly (mine 4–13 Nov, Sparsh's from 30 Nov) — so every historical `SST` row was Sparsh's. All 112 retagged `SPA`. **The logger now keys the tag on ESPN TEAM ID, never on `abbrev`**, and the 14 Dec raw-abbrev batch (`goat`/`AAT`/`G`) was normalised to `WSS`/`TBC`/`TopG`. Tags are now one canonical set across all 1,674 rows (through the 25 Dec Christmas slate) |
+| `fantasy/game-log.csv` | Per-player game lines with fantasy points. ⚠ **RESOLVED 25 Dec 2026 — teams 6 (mine) and 7 (Sparsh's) share ESPN `abbrev` `SST`, and the whole history is now disambiguated.** Method worth reusing: of the 17 players ever tagged `SST`, only **Ryan Rollins** was also ever tagged `FreakyAlien`, and his tags split cleanly (mine 4–13 Nov, Sparsh's from 30 Nov) — so every historical `SST` row was Sparsh's. All 112 retagged `SPA`. **The logger now keys the tag on ESPN TEAM ID, never on `abbrev`**, and the 14 Dec raw-abbrev batch (`goat`/`AAT`/`G`) was normalised to `WSS`/`TBC`/`TopG`. Tags are now one canonical set across all 1,808 rows (through 27 Dec) |
 | `fantasy/matchup-log.csv` | Weekly matchup results |
 | `fantasy/lloyd-daily-notes.md` | Lloyd's recap opinions, with caveats |
 | `fantasy/watchlist.md` | Open questions with a dated trigger — check this each session |
@@ -1095,7 +1095,7 @@ assistant. Read `README.md` for the full league and roster picture before non-tr
 | `fantasy/grade.py` → `game_grades`, `player_form` | **Per-game ELITE/GOOD/NORMAL/POOR/AWFUL vs the player's own level, on three separate axes — rate, minutes, usage — plus a SELL HIGH / BUY LOW / FADE / HOLD / AVOID signal.** Uses ESPN `appliedTotal` |
 | `fantasy/rankings.py` -> `fantasy/rankings.md`, `rankings` | **THE TWO VALUE LISTS — start here for any worth question.** CURRENT (actual fpts/g) and PROJECTED (`(GP*actual + 6*0.905*proj)/(GP+6)`), never mixed. `--trade` adds the injury discount to CURRENT only, `--player` for one man, `--mine`, `--validate` refits the constants. Re-run nightly after `refresh_players.py` |
 | `fantasy/analysts.md` | **Who to read and who not to.** Tiers, the STL/BLK calibration trap, ESPN exclusion |
-| `fantasy/transcripts/` | **Raw Lloyd transcripts — grep HERE first.** 1.8MB, 22 team previews |
+| `fantasy/transcripts/` | **Raw Lloyd transcripts — grep HERE first.** 3.4MB, 45 files, 22 team previews + recaps/mailbags **through 27 Dec 2026**. Rebuild after adding one: `index_lloyd.py` → `aliases.py` (288) → `split_players.py`. ⚠ Pasted transcripts interleave timestamp text mid-sentence, so some real sentences do not grep as contiguous strings — a 0-hit `verify.py` on an obviously-real line means paraphrase, not quote |
 | `~/Desktop/lloyd_team_preview_notes.md` | Summaries of 22 teams, written 30 Sep. Lossy and stale |
 | `~/Desktop/lloyd_positional_tiers.md` | Tiers, variance bands, corrections |
 | `BETTING.md` | The archived betting project. Not current work. |

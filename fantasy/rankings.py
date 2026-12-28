@@ -620,7 +620,13 @@ MANUAL_PROJ = {
     # Third cut to the same number (43 -> 42 -> 39) and the direction is now confirmed by
     # the games rather than just asserted: over 15-23 Dec he is 37.4/g, and the ceiling
     # nights the 43.0 was fitted to have stopped appearing.
-    "Amen Thompson": 39.0,
+    # ⚠ 28 Dec 2026 -- 39.0 -> 38.0. User: "reduce amen projection to 38".
+    # FOURTH cut to the same player (43 -> 42 -> 39 -> 38) and it now sits BELOW the
+    # blend's own answer, which is the first time that has been true for him -- so this
+    # is no longer "the projection has not caught up", it is the manager pricing in
+    # something the blend still will not. It tracks the games either way: his 14-day
+    # window has been within a point of 38 for two straight rebuilds.
+    "Amen Thompson": 38.0,
     "Domantas Sabonis": 43.0,
     # ⚠ 25 Dec 2026 -- 42.0 -> 40.0. User: "brandon miller drop to 40".
     # Returns him to the 14 Nov figure (the #35 midpoint of the then #30-#40 band) after
@@ -669,7 +675,28 @@ MANUAL_PROJ = {
     # and fantasy points 26/18/9/13/13/32/32/-2 = 17.9/g. The ramp DID resolve upward as he
     # said it would (two 30+ minute games on 20 and 21 Dec), so the minutes call was right;
     # what has not arrived is the production inside those minutes.
-    "Dejounte Murray": 38.0,
+    # ⚠⚠ 28 Dec 2026 -- 38.0 -> 32.0, and this one comes with a STATED HOLDING PERIOD.
+    # User, asked whether to drop him: "honestly i would liike to give it time. it was the
+    # same with edey it took a while but its getting better if its not better by play offs i
+    # kNOW i can drop him... I think we should drop dejounte projection pretty low maybe a
+    # 32 here." So the number is a markdown WITH a deadline attached, not a sell.
+    # **The Edey analogy is better than I gave it credit for, and the reason is the two
+    # coach-controlled axes, which are the only ones that do not revert on their own:**
+    #   minutes  18/20/18/25/27/32/31/17/22   (18-20 band -> mid-20s and low-30s)
+    #   FGA       8/ 8/ 9/ 9/ 9/15/17/ 5/11   (flat 8-9 band -> 15/17/11)
+    # Both are UP. The 17 and the 5 are the 29-point Indiana blowout, which rule 31 clears.
+    # That is the same shape as Edey's turn -- the medical/absence cause resolving and the
+    # role widening underneath it -- and it is nine games into a team he joined after a
+    # MONTH out (11 Nov -> 10 Dec). Nine games is not a verdict. What has NOT moved is the
+    # one thing this format pays most for: ZERO blocks in all nine Phoenix games, and
+    # steals 1.71 -> 0.89, i.e. -6.2 fpts/g from the +4 categories alone.
+    # **Where 32.0 sits:** the blend's own answer on him is ~27.6, so unlike the last three
+    # cuts this one still prices a RECOVERY (+4 or so above the computed number) rather than
+    # ratifying the collapse. That is exactly what "give it time" should look like in a
+    # projection -- above the data, below the old thesis.
+    # Review date is the user's: the playoffs. Do not re-litigate it before then on anything
+    # short of a minutes or attempts REVERSAL; a cold shooting stretch is not evidence here.
+    "Dejounte Murray": 32.0,
     "Kevin Durant": 40.0,
     "Darius Acuff Jr.": 40.0,
     "Cameron Boozer": 38.5,

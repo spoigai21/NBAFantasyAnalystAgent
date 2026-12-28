@@ -1,3 +1,448 @@
+# 28 DEC (late) — Dejounte held with a playoff deadline, cut to 32, and the Edey analogy was better than my drop case
+
+User's ruling: *"honestly i would liike to give it time. it was the same with edey it took a
+while but its getting better if its not better by play offs i kNOW i can drop him. i can also
+just wait until he misses a game and leave him on ir for a while thats one way to handle it.
+I think we should drop dejounte projection pretty low maybe a 32 here."*
+
+## The cut
+
+**38.0 -> 32.0. #54 -> #101 of 133 — a 47-spot move, the biggest single override change on
+the board this season.** He now sits between Anthony Black (32.0) and Fears (32.0).
+⚠ The number that matters: **the blend's own answer on him is ~27.6**, so 32.0 is still about
+**+4 ABOVE the computed figure**. The last three cuts (43 -> 42 -> 39 -> 38) all tracked the
+collapse downward; this is the first one that still prices a **recovery**. That is what "give
+it time" should look like in a projection — above the data, below the old thesis — and it is
+the right shape for a hold-with-a-deadline rather than a sell.
+
+## ⚠ I UNDERWEIGHTED THE USER'S OWN ANALOGY, AND THE AXES SAY HE IS RIGHT
+
+I argued the drop off a Phoenix-wide average (17.2/g) over a sample that **contains a visible
+inflection**. Rule 27 says the two coach-controlled axes are the ones that do not revert on
+their own. Both are UP:
+
+| | Phoenix game log |
+|---|---|
+| **minutes** | 18 / 20 / 18 / 25 / 27 / **32 / 31** / 17 / 22 |
+| **FGA** | 8 / 8 / 9 / 9 / 9 / **15 / 17** / 5 / **11** |
+
+An 18-20 minute band became mid-20s and low-30s; a flat 8-9 attempt band became 15 / 17 / 11.
+The 17-minute, 5-attempt game is the **29-point Indiana blowout** rule 31 already clears.
+That is structurally the Edey turn: an absence cause resolving while the role widens
+underneath it — **nine games into a team he joined after a full month out (11 Nov -> 10 Dec).**
+**Nine games is not a verdict.** Quoting a collapse average across an inflection is the same
+error class as rule 27's mid-season-pickup hole: a single number describing two states.
+
+**What has NOT moved, and it is the format-critical half:** **zero blocks in all nine Phoenix
+games**, steals 1.71 -> 0.89 = **-6.2 fpts/g out of the +4 categories alone.** So the split is
+**volume recovering, defensive counting stats not** — and in THIS scoring the second half is
+where the money is.
+
+**TRIGGER (user's deadline, playoffs):** he clears this hold if he posts **a block in any
+game** plus **two more games at 11+ attempts**. He fails it if minutes fall back under 20 on a
+non-blowout night, or attempts return to the 8-9 band. Do not re-open it on shooting.
+
+## The IR plan — ✅ works, but the trigger is the FLAG, not a missed game
+
+Swept all 16 IR slots in the league: **16 of 16 are `OUT`. Zero `DAY_TO_DAY`.** So this
+league's IR requires an **OUT designation** — a rest night, a DNP-CD or a DTD tag will not
+open the slot, and Phoenix are not managing him. **The plan is sound but unschedulable:** it
+depends on an injury that may never come, so it cannot be the answer to a dated crunch.
+⚠ Second finding from the same sweep: **8 of 9 teams sit at exactly 15 with both IR spots
+full** (The Big Chin is 13 with none). **The whole league is at the roster ceiling** — which
+is part of why Gillespie, Goodwin, Grayson Allen, Schröder and Grant Williams are all sitting
+free.
+
+## Still live, and it arrives before any of this
+
+**Coby White is re-evaluated 29 Dec.** If he is cleared he loses IR eligibility and it is 14
+bodies in 13 spots. **Holding Dejounte means someone else is the drop**, and the board's own
+answer is **Aaron Gordon — #128 of 133 projected, 22.8 over 14 days, the worst row on my
+roster** — with Lloyd saying on the 27 Dec recap that he is *"probably in a slightly better
+spot than he was in Denver… I just I don't think that it's making or breaking what you're
+doing with your team."* Lillard's panel is 2 Jan and would force a second one.
+
+**And the free lineup move is unchanged and unrelated to all of it:** Miller -> SG, Edey or
+Buzelis -> the vacated UTIL. Dejounte at 15.9 over 14 days should not be starting ahead of
+Edey at 29.0 and Buzelis at 31.6 while the override argues about his future. **A projection
+is a forward claim; a lineup is a tonight claim.** Holding him does not mean starting him.
+
+# 28 DEC (evening) — Dejounte is a drop in THIS format, the 27 Dec slate is fully ranked, and the transcripts are current again
+
+User asked two things: "is dejounrte murray a drop in my format?" and "just look at all the
+games that happened from all players in the rankings", pasting Lloyd's 27 Dec (Sunday)
+12-game recap.
+
+## 1. The transcript gap is closed — 45 files, newest is 27 Dec
+
+`fantasy/transcripts/2026-12-27_recap-sunday.txt` written, then the rebuild in the
+documented order: `index_lloyd.py` -> `aliases.py` (288 aliases, up from 215) ->
+`split_players.py`. Verified live: `verify.py quote "the minutes are up and the usage is
+coming up as well"` returns 1 hit dated **2026-12-27**. The "transcripts stale since
+25 Nov" pending item is RESOLVED — the corpus had been 33 days behind.
+⚠ One artefact to remember: the pasted transcript interleaves timestamp text mid-sentence
+("Or a Suns player, / 1:02:57... / Jordan Goodwin, Colin Gillespie"), so some real
+sentences **do not grep as contiguous strings**. The Suns schedule-max line is a genuine
+Lloyd statement that returns 0 hits for that reason. Paraphrase it; never quote it.
+
+## 2. DEJOUNTE — yes, a drop, and the format is most of the argument
+
+| Window | g | mpg | stl | blk | fpts/g |
+|---|---|---|---|---|---|
+| New Orleans | 7 | 32.1 | 1.71 | 0.71 | **34.9** |
+| Phoenix | 9 | 23.3 | 0.89 | **0.00** | **17.2** |
+
+**Zero blocks in all nine Phoenix games.** At STL/BLK +4 the two defensive categories alone
+are **-6.2/g = 35% of the whole -17.7/g collapse**. In a points league paying 2s that is
+-3.1, so FantasyPros' ROS ECR **#37** (3 experts, 25-50, category-flavoured) *understates*
+it for us. Rule 24 in reverse, with a number on it.
+He is **15.9 over 14 days — worst of my ten scorers by 10 points** (Fears 25.5 is next).
+
+**The trap is that the ROLE is fine.** 26 Dec he started with Booker / Miles Bridges /
+Ryan Dunn / Maluach — Arizona Sports called it Phoenix finally rolling out a real starting
+five — with **Gillespie back on the bench (27 min)**, Dillon Brooks out week-to-week and
+Mark Williams out to 3 Feb. He played **22 while Booker and Bridges played 38 each in an
+8-point loss**, so rule 31's blowout row does not apply. This is not a role awaiting
+restoration; this IS the role. The **14 Dec reconditioning exception resolved exactly as the
+user called it** ("he will start") — six straight starts — and the production did not follow.
+**A ramp that has resolved stops being an excuse.**
+
+**Lloyd was asked this exact question**, 19 Nov mailbag, subject named in the question so
+rule 19 passes: *"What do you do with Dejonte Murray in a shallow points league, Kingy?"* ->
+*"I'm pretty sure I dropped him... How shallow is shallow? 10 team in a 10 team points
+league. Maybe I'd actually be okay with moving on."* **Ours is nine teams.** His mechanism
+in the same answer was right: *"he still will be number two behind Deon Booker and he'd have
+to fight Dylan Brooks for shots."* The "top 70ish" in the same breath is a rank — not ingested.
+
+## 3. ⚠⚠ THE QUESTION HAS A DEADLINE — A DROP IS FORCED, NOT OPTIONAL
+
+`mSettings`: 10 scoring + 3 bench = **13 roster spots, plus 2 IR = 15 max.** I am at
+**exactly 15**, with both IR spots filled by **Coby White (return 29 Dec)** and **Lillard
+(panel 2 Jan)**. The moment either stops being OUT he loses IR eligibility and it is 14
+bodies in 13 spots. **Two drops are due inside six days and Dejounte is the first one.**
+This should have been in the answer before the user asked — check roster-size headroom
+against IR return dates every time an injured player has a date.
+
+## 4. ⚠ AND THE FREE MOVE WAS SITTING THERE: EDEY IS BENCHED BEHIND HIM
+
+Dejounte is in **slot 1 (SG)** while **Edey (48 on 27 Dec, 29.0 over 14 days)** and
+**Buzelis (31.6)** sit on the **bench** — positionally blocked, Edey C-only behind
+Wembanyama, Buzelis SF/PF behind George and Murray-Boyles. But `eligibleSlots` settles it:
+Edey `[4,9,10,11,12,13]` and Buzelis `[2,3,6,7,8,9,10,11,12,13]` both carry **UTIL (11)**,
+and Miller `[1,2,5,6,7,8,10,11,12,13]` carries **SG (1)**. So **Miller -> SG, Edey or
+Buzelis -> UTIL is +13 to +16 a night and costs nothing.** Separate decision from the drop;
+do it either way. Positional blocking is not a reason a 15.9 scorer outranks a 29.0 one —
+check the UTIL path before accepting that a bench player cannot play.
+
+## 5. Honest counterweight: the schedule argues for him
+
+Phoenix play **four in the next six nights (28, 30, 31 Dec, 2 Jan)** — the heaviest on my
+roster — and Lloyd's schedule-max segment names **Goodwin and Gillespie** as the buys for
+exactly that reason (paraphrase, see §1). But four games at 17.2 is ~69; four of anything
+near 30 is ~120. And **Gillespie, Goodwin, Grayson Allen, Schroder and Grant Williams are
+all free agents** in this 9-team league — replacement level here is a starter, which is the
+second format-specific half of the answer.
+
+## 6. The 27 Dec slate — all 81 rows are ranked players, a first
+
+Zero unranked. Top of the night in our scoring: **Maxey 87, Sengun 79, Sabonis 75, Jokic 68,
+Reaves 66, Lendeborg 65, Harper 62, Adebayo 61, Jamal Murray 60, Trae Young 60.**
+Mine (290): Giannis 56, Miller 52, Edey 48, Davis 40, LaVine 35, Amen 34, Gordon 25.
+**Rule-24 calibration from the same night:** Lloyd prices Edey's line at **34** and
+Sabonis's at **54**; ours are **48** and **75**. Same box scores, **+14 and +21** in our
+format, from BLK/STL +4, FGM +2, OREB +1, DD +3, GP +1.
+
+## 7. Lloyd items from the recap worth keeping
+
+- **EDEY — explicit hold, tier 1 mechanism:** *"I do believe that we are rounding into a
+  situation where the minutes are up and the usage is coming up as well and that's
+  incredibly useful. So I'm just not going to drop him."* Directly against our
+  `FADE (minutes)`. Our minutes still oscillate (25/15/22/17/23 = 20.4, 14-day 21.6), so the
+  honest read is **uncapped, not yet rising, with Lloyd on the other side of it.**
+  ⚠ **Ty Jerome is now out to at least 3 Jan** (moderate hamstring, three weeks) — another
+  body out of the possession hierarchy. Trigger stands: a **third game at 9+ attempts**.
+- **MILLER:** *"a top 40 player over the last two weeks"* and *"I think it will be continue
+  to be better or at least similar to what we were seeing when when Canipple is back"* —
+  i.e. he expects the shooting to hold through Knueppel's return. That is the same call the
+  user relayed this morning, now on disk and grepping clean.
+- **AMEN:** *"a man Thompson's been a disappointment... He played only 32 minutes... Usage
+  way down... his defensive stats haven't pushed up either."* Lloyd independently names
+  usage, not minutes, which matches our board and the 38.0 override.
+- **WEMBANYAMA:** *"sprained his ankle Christmas day, played through it. I don't know that
+  it's going to cost him any more games. It might, maybe a couple more."* First dated
+  mechanism for the injury; consistent with the 29 Dec return.
+- **AARON GORDON:** *"I still don't think that he's a clear must... more at risk of getting
+  blown out, so more at risk at limited minutes."* Matches our 22.8 over 14 days.
+- **DAVION MITCHELL** (not mine): the cleanest statement of our own usage axis he has given —
+  *"The minutes are fine. They're not being taken. The assists are still good... It's just
+  the usage is gone."* Worth keeping as an outside confirmation of rule 27's table.
+
+# 28 DEC (later) — user corrects the Miller read, and the 12 Nov forecast landed within 0.3
+
+Three corrections/additions from the user, all of which hold up against the data.
+
+## 1. BRANDON MILLER IS NOT "HOT" — HIS SHOOTING IS MERELY NO LONGER ABNORMAL
+User: *"brandon miller is hot but also maybe not hot just his shooting is better not as
+terrible or abnormal as he was then."* **Right, and the two halves must be priced separately.**
+
+| Half | Figure | Reverts? | Borrowed? |
+|---|---|---|---|
+| **Conversion** | season **36.7%** (144-392, 23g) -> last five **48.8%** (42-86); last season **43.5%** | this IS the reversion | no — durable |
+| **Attempts** | **17.0 -> 17.2** — flat | n/a | no |
+| **Minutes** | **30.0 -> 36.0** | no | **YES** |
+
+So he is not taking more shots; he is making the ones he always took. **It is the SEASON
+that is the anomaly, not the last five.**
+⚠⚠ **AND RULE 32 FORECAST THE EXACT NUMBER ON 12 Nov:** *"at last season's conversion on
+this season's volume he makes 8.9 instead of 7.3, worth about +7/g -> ~38.9."*
+**His 14-day average today is 39.2. The forecast landed within 0.3 points.** That is the
+strongest out-of-sample confirmation any method in this repo has produced, and it vindicates
+the `W_PRIOR = 6` shrinkage being *overridden* upward rather than trusted.
+**The vacancy caveat attaches to the MINUTES ONLY.** Charlotte are missing Naz Reid,
+Knueppel, Coby White and Diabate, **all back 29 Dec**. When they restock, expect minutes
+back toward 32 and the shooting to **hold** -> roughly **38-40**, which is the 40.0 override.
+**So 40.0 is correctly placed and its FLOOR is firmer than the "vacancy-boosted hot streak"
+framing I gave it earlier today.** That framing was not wrong about the minutes and was
+wrong about what the minutes were carrying.
+
+## 2. THE LLOYD TAKE — recorded, but NOT as a quote, and here is why
+User: *"josh lloyd which u didnt record said it should conitnue like this if not better
+unless he gets in that terrible slump again."*
+⚠ **`fantasy/transcripts/` ENDS AT `2026-11-25_recap-wednesday.txt` — over a month stale.**
+That newer episode is not on disk, so `verify.py quote` cannot check it and rule 19 forbids
+attributing it as a verbatim Lloyd quote. **It is recorded on the user's authority as a
+paraphrase** — which is legitimate input, just not a citation.
+**But the 25 Nov recap carries the identical mechanism and it GREPS CLEAN (1 hit, subject
+named in the same passage, so rule 19's subject check passes):**
+> *"Yeah, the shooting numbers have been horrific. They were always going to improve and
+> they were probably going to improve well above expectation like this game. I remain
+> pretty steadfast in my thoughts on Miller and he will have another bad game coming up,
+> I'm sure."*
+**BOTH halves of that call have now landed:** the improvement above expectation (48.8% vs a
+43.5% norm) **and** the bad game he warned about (**18 Dec: 2-9, 22%, 17 minutes, 19 fpts**).
+So the user's newer paraphrase is consistent with a dated, verified read rather than
+replacing it. ⚠ Lloyd's *"32nd over the last two weeks"* in the same passage is a **RANK**
+and is **not ingested** (rule 3).
+**ACTION: paste new transcripts if Lloyd is to keep feeding the notes**, then rebuild in
+order `index_lloyd.py` -> `aliases.py` -> `split_players.py`.
+
+## 3. EDEY — the back-to-back point is real and it is the best datapoint in weeks
+User: *"edey mins are going up but had a good game and on the brighside this is the 2nd day
+of a back to back set."* **Confirmed: 26 Dec @LAC and 27 Dec @LAL are consecutive days, and
+his minutes went UP on the second night — 17 -> 23 — for 48 fantasy points** (12 pts,
+11 reb, 3 blk). For a player managed back from **two left ankle surgeries**, the second leg
+of a back-to-back is exactly the game a cap sits or limits him. The previous back-to-back,
+**20-21 Dec, went the other way: 25 -> 15.**
+⚠ **AND THE ATTEMPT CAP MAY HAVE BROKEN: 9 FGA on 27 Dec is his SEASON HIGH** (previous high
+8), against the flat **3-8 band** rule 32 measured on 15 Dec and called immovable — the band
+that did not move when Boozer and Jerome were both out.
+⚠ **Be honest about the minutes, though.** Last five are **25 / 15 / 22 / 17 / 23 = 20.4**
+and the 14-day mpg is **21.6**, so they are **not yet rising** — they oscillate, and the
+variation tracks game margin (the 15 and the 17 are both blowouts). Against the cap era they
+are clearly **uncapped** (26 and 26 on 14 and 16 Dec). `FADE (minutes)` and the -7.0 gap
+against a 36.0 projection both still stand.
+**TRIGGER: a THIRD game at 9+ attempts turns this from colour into evidence.** Two games is
+not a trend (rule 12).
+
+## 4. Murray-Boyles — user agrees he is hot; nothing to revise
+Clock unchanged from this morning: **Barnes (knee) and Jackson-Davis (ankle) return 30 Dec**,
+Poeltl already back and costing attempts only. Still the largest understatement on the board.
+
+# 28 DEC — Week 10 won 1266-917, board rebuilt, Amen cut to 38, and one of my own streak flags was a data artifact
+
+Pipeline: `verify.py slate 20261227` 12/12 final -> `logday.py 69` (**81 rows**, 28 DNP,
+0 unknown opp, 1728 -> 1809) -> `refresh_players.py` -> `grade.py` (again **without
+`--final`**: `latestScoringPeriod` is 70 = today, 4 games, not tipped) -> **3364 graded
+lines**, ELITE 7.2 / GOOD 20.8 / NORMAL 39.5 / POOR 26.2 / AWFUL 6.3 -> `rankings.py` +
+`build_site_data.py`, **asof 2026-12-28**, 133 players, 61 manual projections. Not committed.
+
+## 1. WEEK 10 CLOSED AS A WIN — 1266.0 to 917.0 over The Big Chin, +349
+**Record 8-1, first in the league.** Week 11 opened today against **Why so serious (1-8,
+last)**. 27 Dec was a 12-game slate; my seven who played totalled **290**: Giannis 56
+(35 min, 27/10/5), **Brandon Miller 52** (36 min, 33 pts on 20 FGA), **Zach Edey 48**
+(23 min, 12/11, **3 blk**), **Anthony Davis 40** (34 min — he RETURNED), LaVine 35,
+Amen 34 (32 min on **6 attempts**), Aaron Gordon 25. League best: Maxey 87, Sengun 79,
+Sabonis 75, Jokic 68.
+
+## 2. ⚠⚠ MY OWN STREAK SCAN CALLED FEARS THE 2nd-COLDEST MAN ON MY ROSTER. IT WAS A HOLE.
+The scan read `game-log.csv`, which has **no rows for him on 16 / 18 / 20 / 21 / 23 Dec** —
+he was off this league's rosters then and was re-added about 24-25 Dec. That produced a
+fake **-13.3** collapse: "last-5 minutes 26.8 vs 35.0 prior, attempts 10.0 vs 16.7".
+**The public gamelog says the exact opposite.** Athlete 5144091, dates UTC+1 so shift back
+one day: minutes **24 / 23 / 30 / 29 / 34 / 37 / 36 / 39 / 32** and attempts
+**8 / 9 / 9 / 10 / 10 / 16 / 16 / 13 / 11** — both rising, last five averaging **35.6 mpg**.
+CBS independently reports *"at least 32 minutes in five consecutive appearances"* and 24
+points in 39 minutes vs OKC on 23 Dec. He is the opposite of cold.
+**This is rule 27's pre-roster hole biting the SCAN rather than the grader, and it is a new
+failure surface.** `p.sh` already refuses the axes when graded games are thin; a hand-rolled
+form scan has no such guard. **Any form scan over `game-log.csv` must check for DATE GAPS on
+recently-added players before reporting a decline — a hole and a benching produce the
+identical row.** `rankings.json` shows him with **2 games** in the 14-day window against a
+real ~7, so the board understates him too and his `HOLD` is on near-zero evidence.
+
+## 3. AMEN THOMPSON -> 38.0 (user), and the mechanism is a role change, not decline
+`MANUAL_PROJ` **39.0 -> 38.0**. Fourth cut to the same player (43 -> 42 -> 39 -> 38) and
+the **first that sits below the blend's own answer** — his season current is 38.1 and the
+projection is now 38.0, so they finally agree. Lands **#53** (was #45).
+**Houston have NOBODY on the injury report**, so this is neither a vacancy nor a ramp.
+Outside reporting: assists **5.3 -> 3.4** because he is no longer the nominal lead guard,
+minutes down ~5.2/g on last season, and **per-36 scoring at a career high** — the rate is
+fine, the opportunity is not. Our own log agrees on the half that matters (rule 31):
+**attempts 11 / 6 / 12 / 6 / 11 / 7 / 6** against 11-19 earlier. On 20 Dec he played
+**31 minutes for 6 attempts and 5 fantasy points**; on 27 Dec, 32 minutes for 6 attempts.
+Minutes last five 29.2 vs 34.1. **Both coach-controlled axes down, neither reverts.**
+Sengun put up 79 in that same 27 Dec game.
+
+## 4. HOT — and both of mine come with a vacancy clock
+| Player | L5 | prior | min | FGA | What it is |
+|---|---|---|---|---|---|
+| **Murray-Boyles** (mine) | **53.0** | 31.2 | 25.1 -> **28.6** | 7.7 -> **11.8** | both non-reverting axes up — strongest shape there is |
+| **Brandon Miller** (mine) | **39.8** | 27.1 | 30.0 -> **36.0** | 17.0 -> 17.2 | minutes up, attempts FLAT = conversion returning |
+| Naz Reid | 49.0 | 28.4 | 34.5 -> 37.2 | 14.4 -> 16.4 | ⚠ **now OUT, knee** |
+| Ja Morant | 45.2 | 29.1 | 31.6 -> 33.4 | flat | |
+| Sabonis | 50.8 | 35.3 | 27.8 -> 32.0 | 8.8 -> 11.2 | |
+| **Cooper Flagg** | **75.6** | 64.6 | flat 37 | 19.3 -> 20.4 | already elite, still climbing. 55.0 set vs **78** last-14 |
+
+⚠ **BOTH OF MINE ARE VACANCY PLAYS AND BOTH CLOCKS EXPIRE THIS WEEK.**
+- **Charlotte are missing FOUR**: Naz Reid (knee), Kon Knueppel (hamstring), Coby White
+  (groin), Moussa Diabate (concussion) — **all four carry a 29 Dec return date.** The beat
+  calls them "short-handed" in the headlines. Miller's 35 (13-21 at Orlando, 23 Dec) and 33
+  (27 Dec at Miami) are partly borrowed minutes. 40.0 is about where the window is — leave it.
+- **Toronto**: Barnes (knee) and Jackson-Davis (ankle) now return **30 Dec, not 28** — two
+  days longer than yesterday's note said. Poeltl is already back and cost CMB **attempts
+  only** (15/19/9/8) while both started. **Barnes is the one who can cost minutes.**
+
+## 5. COLD — and only three of the five survive triage
+| Player | L5 | prior | min | FGA | Verdict |
+|---|---|---|---|---|---|
+| Tyler Herro | 21.2 | 49.1 | 35.1 -> 31.0 | 17.7 -> 15.8 | biggest fall in the league; not mine |
+| OG Anunoby | 23.4 | 43.7 | flat 32 | 13.3 -> 11.0 | conversion + touches |
+| **Amen Thompson** (mine) | 27.0 | 42.8 | 34.1 -> **29.2** | 11.8 -> **8.4** | **REAL — see §3** |
+| **Dejounte Murray** (mine) | 17.8 | 28.2 | 27.8 -> 25.8 | flat | **REAL — Gillespie back** |
+| ~~Jeremiah Fears~~ (mine) | ~~24.0~~ | ~~37.3~~ | — | — | **VOID — data hole, §2** |
+| Zion Williamson | 34.2 | 51.6 | flat 36 | flat | pure conversion -> **ignore** |
+| Joel Embiid | 38.2 | 54.0 | 33.0 -> 30.6 | flat | watch |
+
+## 6. WEMBANYAMA — one game, not a problem, but the screen says `INJURED (void)`
+Sprained left ankle from the Christmas win over New York (landed on Towns's foot, Flagrant
+1). **Ruled out 27 Dec, which is his FOURTH missed game of the season; next chance is
+Tuesday 29 Dec at Memphis.** San Antonio did not play today.
+⚠ **The `OUT` flag refers to a game ALREADY PLAYED, and the form screen voids his whole
+window off it.** His 14-day reads 66.8 over 6 games — second on the board — and that is a
+perfectly readable number. **A one-game sit and a Lillard-type absence produce the same
+`INJURED (void)` label**, which is the same shape of blind spot as the 14 Nov Coby White
+`THIN DATA` case. Do not treat Wemby's void as information.
+
+## 7. Zach Edey — the label stands, the SOURCE of his points is moving
+Minutes flat ~21.5 over ten games, attempts flat in the **3-9 band** exactly as rule 32
+predicted — two bigs out bought him nothing and still haven't. But **blocks are climbing:
+0/0/0/1/1/4/1/1/3/3**, and on 27 Dec he turned 23 minutes and 9 attempts into **48** on
+12 pts, 11 reb, 3 blk. At +4 a block this league pays for that profile far more than a
+generic points list does (rule 24), so his FLOOR is better than the minutes imply — while
+36.0 stays too high (14-day 29.0, gap -7.0).
+
+# 27 DEC — 26 Dec logged, both 25 Dec triggers fired, and Wembanyama is doubtful tonight
+
+**Nothing from today yet — the 12-game slate tips 3:30 PM EST.** What follows is the
+26 Dec slate (SP 68, 8 games, all final, 53 rows) plus tonight's availability.
+
+## 1. ⚠ CORRECTION — COBY WHITE IS A HORNET, NOT A BULL
+On 25 Dec I reported his groin injury under **Chicago** and wrote that "with Coby White
+out, Buzelis could gain touches." **They are not on the same team.** `mRoster` says
+proTeamId 30 = **CHA**, the ESPN injuries feed files him under the **Charlotte Hornets**
+block, and `game-log.csv` has had him on CHA for every one of his 12 logged games. The
+DATA was right the whole time; the write-up was wrong, and it invented a Buzelis
+mechanism that cannot exist. Charlotte's beneficiaries are **Christian Anderson and
+Dennis Schroder** (ESPN long comment), which is what the watchlist entry already said —
+I attached the wrong city to a correct note.
+**Lesson: `p.sh`/`mRoster` gives the pro team. Do not supply it from memory when
+narrating an injury, because the team is what selects the whole surrounding rotation.**
+
+## 2. TRIGGER FIRED — Gillespie is back, and Dejounte kept the start but lost the minutes
+26 Dec vs Dallas (L 109-117, an 8-point loss, **so no blowout excuse this time**):
+**Murray started and played 22 minutes** — his lowest of six starts — while
+**Collin Gillespie returned for 27 minutes off the bench** (14 pts, 5 ast) and Jordan
+Goodwin took 26. Starter minutes to date: **25 / 27 / 32 / 31 / 17(blowout) / 22**.
+Gillespie's pre-injury role was 25.2 mpg off the bench, so his return did not take the
+start — it took the minutes back to their normal split, which is worse news, because it
+is the settled state rather than a one-night cut.
+**And the +4 categories are still the real story (25 Dec entry):** 2 steals, **0 blocks —
+now zero blocks in all nine Phoenix games.** 14 fpts. Last six: 13, 13, 32, 32, **-2**, 14.
+Projected 38.0 vs **15.9 over the 14-day window (#113)**, gap **-22.1, still the widest
+on the board in either direction.** `FADE (minutes)` persists.
+
+## 3. TRIGGER FIRED THE OTHER WAY — Poeltl is back and CMB did NOT go to the bench
+**Both started.** Poeltl 24 min, CMB **27 min, 49 fpts** (12 pts, 9 reb, 2 ast,
+**4 stl, 2 blk**) in an 84-94 loss. Historical pattern from 2025-26 coverage was that
+Poeltl's return sent Murray-Boyles to the second unit — **that did not repeat, and the
+box score outranks the stale article** (rule 26: data first).
+**What Poeltl's return DID cost is attempts, not minutes:** FGA 15 / 19 / 9 / **8**.
+And it barely dented the fantasy total, because **24 of his 49 points came from 4 steals
+and 2 blocks** — the categories this league pays +4 for and a generic points league pays
+2. Rule 24 running in our favour for once.
+Four games back: **70, 75, 40, 49 = 58.5/g, now #6 on the 14-day list** against #87 on
+the season. He has crossed the 4-game cutoff, so he is now on the gap table — at
+**+28.5 he is the single largest understatement on the entire board**, ahead of Flagg.
+**TRIGGER: Barnes (knee, 28 Dec) and Jackson-Davis (ankle, 28 Dec) are the next two
+back. Poeltl cost him attempts and nothing else; Barnes is the one who can cost minutes.**
+
+## 4. TONIGHT — Wembanyama is DOUBTFUL, and it happened on Christmas
+**Left ankle sprain, suffered in the 93-91 win over the Knicks**, landing on **Karl-Anthony
+Towns's foot** on a contested jumper — Towns took a **Flagrant 1**. He went to the locker
+room, came back re-taped and in different shoes, and finished with 41 points, which is
+why nothing showed up in the 25 Dec write-up. San Antonio also have **De'Aaron Fox and
+Keldon Johnson out (both right hamstring)** for tonight vs Atlanta.
+He is **#1 on all three of our lists** (72.0 projected / 74.0 season / 72.1 last-14), so
+this is the most expensive single availability question on the roster.
+
+## 5. TONIGHT'S AVAILABILITY — 8 playable bodies for 10 scoring slots
+⚠ **`SA` vs `SAS` nearly cost me this**: the public scoreboard writes San Antonio as
+**SA**, so a naive abbrev match said Wembanyama had no game tonight. Rule 20, again.
+
+| Status | Who |
+|---|---|
+| **Plays** | Amen Thompson (HOU), Brandon Miller (CHA), Giannis (MIA), LaVine (SAC), Edey (MEM), Aaron Gordon (LAC) |
+| **Doubtful** | **Wembanyama** (ankle) |
+| **Questionable** | **Anthony Davis** (mid-back, ESPN return date = today, at Cleveland) |
+| **Out** | Lillard (panel), **Coby White** (groin — ESPN says he misses BOTH halves of this back-to-back, so tonight at Miami too) |
+| **No game** | Paul George (BOS), Dejounte (PHX), Buzelis (CHI), Murray-Boyles (TOR), Fears (NOP) |
+
+Giannis and Brandon Miller are in the **same game** (CHA @ MIA) — both score for me, no conflict.
+Matchup is **975-651 (+324) and still UNDECIDED**, so tonight's shortfall costs nothing this week.
+
+## 6. ANTHONY DAVIS — the window now says raise it, and the gate says do not read the window
+Last played **22 Dec**. Missed 23 Dec (CLE), and 26 Dec (POR). The eight games before
+that: **55, 82, 64, 56, 48, 69, 64, 55 = 61.6/g on 35.1 mpg.** The 14-day window reads
+**59.0 (#5)** against a 48.5 projection = **+10.5** — but the screen now prints
+**`MISSING GAMES (void)`**, which is the 14 Nov gate working exactly as designed: two or
+more team games missed means there is no role to read.
+**So the two readings are not in conflict — they answer different questions.** The window
+says his RATE is well above 48.5 and the user's own 25 Dec instinct ("easily a 52+") was
+right on production. The void says do not price availability off it. Mid-back soreness on
+a 33-year-old with his history is the GP risk the standing-weaknesses note is built around.
+
+## 7. 26 Dec slate — mine and the league
+Mine (**207 total**): Murray-Boyles 49, Brandon Miller 38 (36 min, 19/5/7), Buzelis 36
+(27 min, 15/7/6 but **5 turnovers**), Fears 25 (32 min), Edey 25 (**17 min in a 22-point
+win — margin-explained**, 3 blocks), Aaron Gordon 20 (**22 min in a 22-point loss — also
+margin-explained**), Dejounte 14. DNP: AD, Coby White, Lillard.
+Opponent (The Big Chin) **225**: Alex Sarr 75 (32 min, 24/10, 4 stl, 4 blk), Naz Reid 58,
+Trae Young 50, Keyonte George 27, Derik Queen 15. **They outscored me 225-207 on the day
+and it moved the margin by 18 of 324.**
+League best: **Cooper Flagg 81** (40 min) — his seventh straight huge game, now **77.6/g
+over 7 on a 55.0 projection**. Alex Sarr 75, Donovan Clingan 72 (**24 min, 14 reb, 4 blk**),
+Dyson Daniels 69, Cam Spencer 68.
+
+## 8. Pipeline
+`verify.py slate 20261226` all final -> `logday.py 68` (53 rows, 20 DNP, 0 unknown opp,
+1675 -> 1728 rows) -> `refresh_players.py` (133 rostered, **1 new: Donte DiVincenzo**) ->
+`grade.py` **without `--final`** (correct here: `latestScoringPeriod` is 69 = today, which
+has not tipped, so the default cutoff grades through 68 and leaves 69 alone — `--final`
+would have graded an empty day as complete) -> 3283 graded lines, distribution
+ELITE 7.2 / GOOD 20.8 / NORMAL 39.5 / POOR 26.2 / AWFUL 6.4 -> `rankings.py` +
+`build_site_data.py`, asof **2026-12-27**, 133 players, 61 manual projections.
+6 games skipped for usage ("left blank rather than wrong") = tonight's slate. Not committed.
+
 # 25 DEC — Christmas slate logged, rankings rebuilt, and two injuries that outrank every projection
 
 ## 1. The slate (SP 67, 5 games, all final)
