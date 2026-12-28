@@ -318,6 +318,17 @@ function showPlayer(p) {
   el("d-form14").textContent = w14on
     ? `${fmt1(p.current)} over ${p.gp}`
     : (pf14.avg !== null && pf14.avg !== undefined ? `${fmt1(pf14.avg)} over ${pf14.games}` : "—");
+  // ⚠ USAGE IS ALWAYS THE 14-DAY LEVEL, on both windows, and that is deliberate.
+  // Asked for 28 Dec 2026. There is no season-long usage figure stored -- `usg` is
+  // averaged out of game_grades over the form window -- so the season view shows the
+  // same 14-day number rather than a blank or, worse, a differently-defined one.
+  // 20.0 is league average BY DEFINITION (CLAUDE.md rule 27), so read it as a level:
+  // how big a slice of his team he is. It is NOT the usage RATIO the FADE (usage)
+  // signal bands on, which asks whether that slice has moved against his own baseline.
+  // A low level with an intact ratio is a small role he has always had; a normal level
+  // on a collapsed ratio is a big role shrinking. Do not conflate them.
+  const usg = pf14.usg;
+  el("d-usg").textContent = (usg !== null && usg !== undefined) ? `${fmt1(usg)}%` : "—";
   el("d-age").textContent = p.age ?? "—";
   el("d-missed").textContent = p.missed ?? "—";
 

@@ -1,3 +1,90 @@
+# 28 DEC (batch) — 25 projections set, usage added to the card, and a usage-first screen built
+
+## 1. All 25 applied, board rebuilt (68 manual of 133)
+
+Seven were NEW keys: Caleb Wilson 35, Castle 38.5, Cade 52, Scottie Barnes 53, Jarrett
+Allen 36, Day'Ron Sharpe 36.5, Jamal Murray 50.5. ⚠ **Both Jayson Tatum duplicate keys set
+to 50.5**, so the shadowing defect cannot change his answer. **Ty Jerome (38.0/39.0) and
+Josh Giddey (36.0/34.5) are still duplicated** — next time one of them is touched, fix both.
+
+## 2. Where I disagree — three, and one of them is about the REASON not the number
+
+- **Stephon Castle 38.5 — DISAGREE.** Season 40.4 over 33 games, last-14 **40.1**, usage
+  ratio **0.99**, 32.4 mpg. Both windows agree at ~40 and the role has not moved an inch.
+  The only thing wrong lately is free throws (9-13, 69%), which is **conversion — rule 31's
+  ignorable half.** 38.5 prices him below everything he has actually done. **40 is the
+  defensible number.**
+- **Anthony Davis 49.5 — DISAGREE, and the rule is explicit.** Season 54.5, last-14 **55.2**,
+  usage ratio 0.99, 34.6 mpg, RIDE. 49.5 is **5.0 below his season.** If the haircut is
+  durability, **rule 32 forbids it on this list** — "dont look at injuries at all just what
+  are the values projected to be"; the discount belongs in trade mode on the CURRENT list.
+  **~53 is the number the data gives.**
+- **Caleb Wilson 35.0 — not wrong, but know what it rests on.** `game_grades` jumps from
+  **11 Nov straight to 26 Dec** — a 45-day hole, rule 27's pickup gap. His 34.45 season
+  average is real ESPN data but it is built on **31-34 minute games in late October**; his
+  one recent game was **22 minutes for 20**. 35.0 is pricing the October role.
+- **Jarrett Allen 36 — I withdraw the objection.** Last-14 is 40.6, which looked like a
+  reason to hold higher, but his **usage ratio is 0.87** — touches below his own baseline.
+  Rule 32 says that is the 90% signal. The cut is right.
+
+Everything else agrees with the data, and four are arguably still too LOW: **Sengun 54**
+(season 56.4, 14d 59.8), **Flagg 59** (60.7 / 77.6), **Dyson Daniels 43.5** (44.6 / 50.1),
+**KAT 52** (53.4 / 51.1).
+⚠ **Ausar Thompson** — the user said 38 "could go even lower". Read the direction: **38 is
+already 5.0 below his season (43.0) and 6.6 below his 14-day (44.6)**, so the Cade/Duren
+discount is ALREADY inside it. Lower would be a second helping of the same adjustment.
+⚠ **Clingan 40** — live news: he **sprained an ankle on 27 Dec**, went to the locker room,
+returned, then was done for the day. Now DAY_TO_DAY.
+
+## 3. ⚠⚠ DAVION MITCHELL — RIGHT NUMBER, SHAKIER MECHANISM, AND THE DIFFERENCE DECIDES REVERSION
+
+Both the user and Lloyd (27 Dec, independently) called it a usage collapse. The monthly
+trace says otherwise:
+
+| | Oct (3g) | Nov (13g) | Dec (12g) |
+|---|---|---|---|
+| USG% | 20.9 | 17.9 | **17.3** |
+| minutes | 34.0 | 36.5 | **33.0** |
+| fpts | 39.7 | 45.3 | **33.5** |
+
+The usage fall is real but **gradual, and it mostly happened Oct→Nov — not in the two weeks
+being described.** Inside the last 14 days raw usage moved **−0.6**, and his usage **ratio is
+1.22** — he is still using MORE than his own projection assumed. The December fpts collapse
+is far bigger than usage explains; minutes are −3.5 and the rest is **conversion**.
+**So 32.0 is well placed** (December 33.5, last-14 31.7) **but hold it as a
+minutes-and-conversion read with mild usage drift, not as a usage collapse.** A usage
+collapse persists 90% of the time; a conversion slump does not.
+**TRIGGER:** the 27 Dec game was **12.6 USG%, his season low** and the one point that fits
+the claim. **Two more games under 15% turns the drift into the collapse.**
+
+## 4. NEW TOOL — `fantasy/usage_watch.py`
+
+User: *"can u find a way to monitor players whos usage has been really low in the past 2
+weeks when deciding which players i got wrong or missed."*
+**Why it had to be separate:** `rankings.py` bands on FANTASY POINTS and consults usage only
+to LABEL a gap it already found — so a player whose touches have gone but whose scoring has
+not yet fallen 3.5 points **is invisible on the board**, while rule 32 measured FADE (usage)
+at **90% persistence, the strongest signal in the file.** The screen inverts the order:
+start from touches, then ask what the projection says.
+Prints **GOT WRONG** (ratio <0.90 and projection still above his scoring), **MISSED** (ratio
+>1.10 and already outscoring it), **CONTEXT** (lowest raw USG%). Also prints **Δ14, the change
+in raw USG% against the PREVIOUS 14 days** — which is what caught the Davion drift the ratio
+hides. Flags `--days --min-games --mine --all`.
+⚠ **The tool's own warning, and it is the point of it: a low LEVEL is not a signal.**
+Walker Kessler sits at **11.8%** and is a top-20 player, because blocks and boards do not
+need the ball. **Level says how big a slice he is; ratio says whether the slice moved.**
+
+## 5. Usage box on the site card
+
+`AVG USAGE` now sits immediately after `LAST 14 DAYS`, Age and Games missed shifted along.
+Pipeline: `add_form()` selects `AVG(usg)` and carries `form_usg` through all four
+`r.update()` sites → `build_site_data.py` adds it to `CARRY` and the snapshot → `index.html`
+box → `app.js` fills from `form14.usg`. On **111 of 133**; the 22 blanks have no games in
+the window.
+⚠ It shows the **14-day level on BOTH windows deliberately** — no season-long usage figure
+is stored anywhere, so a "season usage" would be a differently-defined number, which is
+worse than honestly repeating the one we have.
+
 # 28 DEC (late 3) — DAME: the question was the clock, and the answer is that there isn't one
 
 ⚠ **I answered the wrong question first.** User: *"ok thats not why i asked bruh i was asking

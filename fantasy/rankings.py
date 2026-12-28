@@ -578,10 +578,10 @@ MANUAL_PROJ = {
     # essentially identical minutes (28.9 vs 28.2). 36.0 is that figure. He is Top G's
     # player, so this only affects trade valuation, not a lineup.
     "Cedric Coward": 36.0,
-    "Cooper Flagg": 55.0,
-    "Shai Gilgeous-Alexander": 55.0,
-    "Alperen Sengun": 49.0,
-    "Jayson Tatum": 49.0,
+    "Cooper Flagg": 59.0,
+    "Shai Gilgeous-Alexander": 52.0,
+    "Alperen Sengun": 54.0,
+    "Jayson Tatum": 50.5,
     # user, 16 Nov 2026: "jalen joshnson should actually be projected around 48 fantasy
     # points so put him there." Blend had him 46.2 (#16). Lands him #13.
     # ⚠ The reason this is a correction and not a thumb on the scale is that the blend
@@ -593,7 +593,7 @@ MANUAL_PROJ = {
     # he's a 45 minimum fantasy point player". The user reports Lloyd drafted him top 10
     # in an ESPN points league, which I could NOT verify in the transcripts on disk — but
     # the quotes above are on disk and already carry the argument.
-    "Jalen Johnson": 48.0,
+    "Jalen Johnson": 44.0,
     # 15 Nov 2026 -- "update ad projected value to 46.5". RAISED 19 Nov 2026 to 48.5:
     # "update anthony davis projection to 48.5". The 46.5 had fallen BELOW his own current
     # production (50.6, #12), which is the clearest case for an override there is -- the
@@ -603,7 +603,7 @@ MANUAL_PROJ = {
     # last season." 48.5 still sits UNDER his current, so it is not a bet on improvement.
     # ⚠ The standing risk is unchanged and is availability, not level (README): he is 14 of
     # 15 team games this season, which is the whole thesis holding so far.
-    "Anthony Davis": 48.5,
+    "Anthony Davis": 49.5,
     # 14 Nov 2026 set to 43.0 ("move the amen projection so he averages 43 fantasy
     # points"); LOWERED to 42.0 on 19 Nov 2026 -- "lower amen projection to 42 fantasy
     # points". Lands ~#28, still well above his 38.6 current (#52).
@@ -632,10 +632,10 @@ MANUAL_PROJ = {
     # Returns him to the 14 Nov figure (the #35 midpoint of the then #30-#40 band) after
     # the 19 Nov raise to 42. Still above his season current.
     "Brandon Miller": 40.0,
-    "Dyson Daniels": 42.0,
+    "Dyson Daniels": 43.5,
     "LaMelo Ball": 41.0,
     "Ty Jerome": 38.0,
-    "Donovan Clingan": 38.0,
+    "Donovan Clingan": 40.0,
     # 15 Nov 2026, second batch
     # user, 4 Dec 2026: "update dejounte projection to 43". Was 42.5.
     # ⚠ This is the TOP of the range he gave on 15 Nov -- "i think hes a 42-43 (depends on
@@ -705,7 +705,7 @@ MANUAL_PROJ = {
     # At 35.0 he lands ~#81, still -3.0 on the 38.0 he came in at and +7.4 over the blend's
     # own ~27.6, so it keeps the recovery priced in without ratifying the collapse.
     "Dejounte Murray": 35.0,
-    "Kevin Durant": 40.0,
+    "Kevin Durant": 38.0,
     "Darius Acuff Jr.": 40.0,
     "Cameron Boozer": 38.5,
     # 18 Nov 2026: "siakam u can act low his projection to 39. apparently hes a sell hgh
@@ -734,7 +734,7 @@ MANUAL_PROJ = {
     "Julius Randle": 37.5,
     "Nickeil Alexander-Walker": 36.5,
     "Josh Giddey": 36.0,
-    "Yaxel Lendeborg": 36.0,
+    "Yaxel Lendeborg": 37.0,
     # 18 Nov 2026: "move copy white to 33. move darius to 38 projections fantasy points"
     # ⚠ "copy white" is COBY White (typo), not Derrick White -- unambiguous this time
     # because the instruction follows my own flag on Coby. See the line-551 warning for
@@ -780,7 +780,7 @@ MANUAL_PROJ = {
     # so the blend was above it. Consistent with rule 32's standing warning that anything
     # argued off his SELL HIGH flag is about half as strong as it was first stated.
     "Paul George": 39.0,
-    "Darius Garland": 38.0,
+    "Darius Garland": 36.0,
     "De'Aaron Fox": 36.0,
     "Trey Murphy III": 36.0,
     "Derrick White": 36.0,
@@ -809,7 +809,7 @@ MANUAL_PROJ = {
     # ⚠ What would settle it is whether the 26 and 22 are the cap or the new normal --
     # if minutes stay in the low 20s with Zubac healthy, this is too high.
     "Ivica Zubac": 33.5,
-    "Ausar Thompson": 30.0,
+    "Ausar Thompson": 38.0,
     # 15 Nov 2026 -- "move quickleu projections so hes now set at 36"
     "Immanuel Quickley": 36.0,
     # 15 Nov 2026, after the Lloyd recap -- "brunson projected at 44.5 fantasy points.
@@ -818,15 +818,15 @@ MANUAL_PROJ = {
     # over the last two weeks"; Trae "buy low on Trae Young if you dare... it will not be
     # worse than this. He cannot be this bad"; Shai "22nd ranked player for the season.
     # That's not what you signed up for. So, there is a bit of a buy low there."
-    "Jalen Brunson": 44.5,
+    "Jalen Brunson": 41.5,
     "Trae Young": 42.0,
     # 16 Nov 2026 -- "lower kat projection to 48.5". Lloyd 15 Nov was the other way:
     # "their best player this year has been Karl-Anthony Towns... he's been much better
     # than I anticipated... he's so far proving me wrong on that." The user is marking
     # him down against that; the instruction wins, the disagreement is recorded here.
-    "Karl-Anthony Towns": 48.5,
+    "Karl-Anthony Towns": 52.0,
     # 16 Nov 2026, batch of fourteen. Direction against the previous value in brackets.
-    "Jayson Tatum": 49.5,        # up from 49.0
+    "Jayson Tatum": 50.5,        # up from 49.0
     "Anthony Edwards": 49.0,     # up from 48.6 — was below the GP floor until a hand-set
                                  # projection cleared it; he is on 4 games played
     "Franz Wagner": 43.0,        # down from 44.6
@@ -850,19 +850,19 @@ MANUAL_PROJ = {
     # "decrease miles bridges to 30 as his role is decreasing" — matches Lloyd, 15 Nov:
     # "they are sick of Miles Bridges... four straight games of under 29 minutes... they
     # just go away from him very easily... it is fading."
-    "Miles Bridges": 30.0,       # down from 35.7
+    "Miles Bridges": 33.5,       # down from 35.7
     # 16 Nov 2026
-    "Davion Mitchell": 42.0,     # up
+    "Davion Mitchell": 32.0,     # up
     "Ty Jerome": 39.0,           # up from 38.0
     "Deni Avdija": 44.0,         # up from a computed 43.0
     # "drop kessler to 45" — note this runs against Lloyd, 15 Nov: "Walker Kessler...
     # he has been much better than I anticipated this season. He has been very very good.
     # The steals for him have been consistent and I didn't know that was going to be real."
-    "Walker Kessler": 44.5,
+    "Walker Kessler": 45.0,
     "Bam Adebayo": 45.0,
     # 15 Nov 2026 -- "for matas update his projection to 34 and say its a lowering role
     # and mark as Fade"
-    "Matas Buzelis": 34.0,
+    "Matas Buzelis": 32.0,
     # 15 Nov 2026 -- "put damian lillard projected to 37", raised to 38.2 on 16 Nov 2026:
     # "i think we should bump dame up to 38.2".
     # Context for the raise: outside boards all sit BELOW this, not above -- RotoWire/NBA.com
@@ -920,6 +920,32 @@ MANUAL_PROJ = {
     "Rudy Gobert": 33.0,
     "Jeremiah Fears": 32.0,
     "Payton Pritchard": 29.0,
+    # ════════════════════════════════════════════════════════════════════════════
+    # 28 Dec 2026 -- 25-PLAYER BATCH, verbatim from the user. Seven of these are NEW
+    # keys (below); the other eighteen were edits in place. Both Jayson Tatum keys were
+    # set to 50.5, so the duplicate-key defect CANNOT change his answer -- ⚠ Ty Jerome
+    # (38.0/39.0) and Josh Giddey (36.0/34.5) are still duplicated and still resolve to
+    # whichever comes last.
+    # Reasons the user gave, kept verbatim because they are the record of intent:
+    #   Ausar Thompson 38 -- "because of cade and duren still out. could go even lower
+    #     than that". ⚠ Read the direction carefully: 38 is already 5.0 BELOW his season
+    #     (43.0) and 6.6 below his 14-day (44.6), so the discount for the returns is
+    #     ALREADY in the number -- "even lower" would be a second helping of the same
+    #     adjustment. If Cade and Duren stay out he is a 44-point player.
+    #   Davion Mitchell 32 -- "this might be slightly better possible but so far I see a
+    #     usage decrease". Best-corroborated change in the batch: Lloyd independently
+    #     named the identical mechanism on the 27 Dec recap -- "The minutes are fine.
+    #     They're not being taken. The assists are still good... It's just the usage is
+    #     gone" -- and rule 32 makes FADE (usage) the strongest signal in this file at
+    #     90% persistence. Two sources, same axis, arrived at separately.
+    # ════════════════════════════════════════════════════════════════════════════
+    "Caleb Wilson": 35.0,
+    "Stephon Castle": 38.5,
+    "Cade Cunningham": 52.0,
+    "Scottie Barnes": 53.0,
+    "Jarrett Allen": 36.0,
+    "Day'Ron Sharpe": 36.5,
+    "Jamal Murray": 50.5,
 }
 
 
@@ -1013,9 +1039,18 @@ def add_form(rows, days=FORM_DAYS):
     lo = (datetime.date.fromisoformat(last) - datetime.timedelta(days=days - 1)).isoformat()
     agg = {r["player"]: r for r in db.execute(
         """SELECT player, COUNT(*) n, AVG(fpts) fpts, AVG(min_ratio) mr, AVG(min) mins,
-                  AVG(usg_ratio) ur, MAX(date) last_game
+                  AVG(usg_ratio) ur, AVG(usg) ug, MAX(date) last_game
            FROM game_grades WHERE date >= ? AND fpts IS NOT NULL
            GROUP BY player""", (lo,))}
+    # ⚠ `ug` is the player's ACTUAL USG% in the window, which is NOT the same thing as
+    # `ur`, the ratio of actual to his own projected usage. The screen has always banded
+    # on the RATIO, because "has his own role shrunk" is the question that predicts.
+    # The user asked for the raw level on the card (28 Dec 2026), and it answers a
+    # different and complementary question: 20.0 is league average BY DEFINITION
+    # (rule 27), so the level says how big a share of his team he is, while the ratio
+    # says whether that share moved. A low level on an intact ratio is a small role the
+    # player has always had; a normal level on a collapsed ratio is a big role shrinking.
+    # Report the level, keep banding on the ratio, and never swap one for the other.
     # ⚠ "IS HE CURRENTLY MISSING GAMES" -- the question the OUT/DTD flag cannot answer.
     # 14 Nov 2026: Brandon Miller printed FADE (minutes) for the SECOND time, because
     # ESPN had flipped him back to ACTIVE while he had not played since 6 Nov, when he
@@ -1099,7 +1134,7 @@ def add_form(rows, days=FORM_DAYS):
                     sig = "HOLD"
                 r["signal_thin"] = True
             r.update(form=None, form_n=(a["n"] if a else 0), form_gap=None,
-                     form_mr=None, form_ur=None, signal=sig)
+                     form_mr=None, form_ur=None, form_usg=None, signal=sig)
             continue
         # ⚠ THE BAND IS APPLIED TO SEASON AVERAGE MINUS PROJECTION -- the "over expected"
         # number the site already shows -- NOT to the 7-day average. Corrected 15 Nov 2026
@@ -1114,6 +1149,7 @@ def add_form(rows, days=FORM_DAYS):
         rel = gap / r["projected"] if r["projected"] else 0.0
         mr = a["mr"] or 0.0
         ur = a["ur"]
+        ug = a["ug"]
         # ⚠ INJURY GATE -- rule 27's confounder, which this screen did not consult at all
         # until 12 Nov 2026. Rule 27 has said since 26 Oct that injury "is not a fourth
         # axis, it is the confounder" and that it "INVALIDATES the other three", and the
@@ -1144,7 +1180,7 @@ def add_form(rows, days=FORM_DAYS):
         # fix it properly; until then the gate is coarse and errs toward withholding.
         if r["injury"] in OUT_FLAGS and not r.get("rested"):
             r.update(form=a["fpts"], form_n=a["n"], form_gap=gap, form_rel=rel,
-                     form_mr=mr, form_ur=ur, form_mins=a["mins"],
+                     form_mr=mr, form_ur=ur, form_usg=ug, form_mins=a["mins"],
                      signal="INJURED (void)")
             continue
         # he is ACTIVE/DTD on the flag, but is he actually playing?
@@ -1157,7 +1193,7 @@ def add_form(rows, days=FORM_DAYS):
         # signal. Gate on staleness first, then ask whether to trust the date.
         if missed >= 2:
             r.update(form=a["fpts"], form_n=a["n"], form_gap=gap, form_rel=rel,
-                     form_mr=mr, form_ur=ur, form_mins=a["mins"],
+                     form_mr=mr, form_ur=ur, form_usg=ug, form_mins=a["mins"],
                      form_last=a["last_game"], form_missed=missed,
                      signal="MISSING GAMES (void)" if complete else "THIN DATA (void)")
             continue
@@ -1201,7 +1237,7 @@ def add_form(rows, days=FORM_DAYS):
         if ov:
             sig, r["sig_override_why"] = ov[0], ov[1]
         r.update(form=a["fpts"], form_n=a["n"], form_gap=gap, form_rel=rel, form_mr=mr,
-                 form_ur=ur, form_mins=a["mins"], signal=sig, form_dtd=dtd)
+                 form_ur=ur, form_usg=ug, form_mins=a["mins"], signal=sig, form_dtd=dtd)
     pool = [r for r in rows if r.get("form") is not None]
     for i, r in enumerate(sorted(pool, key=lambda x: -x["form"]), 1):
         r["form_rank"] = i

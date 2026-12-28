@@ -41,7 +41,7 @@ def main():
     # INHERIT the first pass's leftovers for anyone who drops out of the new window.
     # Hence the explicit wipe between passes.
     CARRY = ("form", "form_n", "form_rank", "form_gap", "form_rel", "form_mr",
-             "form_ur", "form_mins", "form_last", "form_missed", "form_dtd",
+             "form_ur", "form_usg", "form_mins", "form_last", "form_missed", "form_dtd",
              "signal", "signal_thin", "sig_override_why")
 
     def _snap(rs):
@@ -55,6 +55,9 @@ def main():
                 # vs projection, the same column rankings.md's FORM table prints.
                 "vsProj": round(avg - r["projected"], 1) if avg is not None else None,
                 "mpg": round(r["form_mins"], 1) if r.get("form_mins") is not None else None,
+                # Actual USG% in the window. 20.0 is league average by definition
+                # (CLAUDE.md rule 27), so this is a LEVEL, not the ratio the screen bands on.
+                "usg": round(r["form_usg"], 1) if r.get("form_usg") is not None else None,
                 "signal": r.get("signal") or "—",
                 "sigWhy": r.get("sig_override_why"),
                 "thin": bool(r.get("signal_thin")),
