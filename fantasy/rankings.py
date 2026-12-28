@@ -633,7 +633,14 @@ MANUAL_PROJ = {
     # the 19 Nov raise to 42. Still above his season current.
     "Brandon Miller": 40.0,
     "Dyson Daniels": 43.5,
-    "LaMelo Ball": 41.0,
+    # ⚠ 28 Dec 2026 -- 41.0 -> 39.0. User: "lower lamelo to 39".
+    # Direction check per rule 32: this is a CORRECTION toward the observed level, not a
+    # thumb on the scale. The 41.0 came from the 15 Nov batch, which had raised him from a
+    # 40.6 blend. He has not matched it since: season current 38.5 (#47) over 26 games, and
+    # the last-7 window has him at 38.8 with vsProj -2.2 and a HOLD signal. 39.0 sits just
+    # above both, so this moves the forward number DOWN toward what he is actually
+    # producing rather than past it.
+    "LaMelo Ball": 39.0,
     "Ty Jerome": 38.0,
     "Donovan Clingan": 40.0,
     # 15 Nov 2026, second batch
