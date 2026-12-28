@@ -1,3 +1,79 @@
+# 28 DEC (late 2) — Dejounte settles at 35, Gordon's Garland bet is literally untested, and Dame is a panel ruling not an injury
+
+User: *"actually move dejounte to 35. aaron gordon might be a drop but i like the role he has
+im waiting for garland to come back hoping he feeds him just experimenting with him. wewil see
+how it goes. can you look at the status on dame as well"*
+
+## Dejounte — 35.0, #82
+
+32.0 had him **below Fears (32.0) and Buzelis (34.0)** — last man on the roster, which is a
+**sell's price, not a hold's**. 35.0 is the consistent number for a hold-with-a-deadline:
+−3.0 on the 38.0 he came in at, **+7.4 over the blend's own ~27.6**. Treat 32 and 35 as a
+**range** the user moved through, not a sequence. Trigger and playoff review date unchanged.
+
+## ⚠⚠ AARON GORDON — THE GARLAND THESIS HAS ZERO GAMES BEHIND IT, AND THAT IS THE ANSWER
+
+Public gamelog (athlete **3064290**, dates shifted back one day): **23 games in DENVER, only
+4 as a Clipper**, starting 21 Dec. Of those four, **Garland played exactly ONE — 23 Dec — and
+played 8 minutes in it** before the ankle that has kept him out since.
+
+**So Gordon has never played one full game next to a healthy Garland.** Any split is n=1 vs
+n=3. ⚠ And note the trap: that single Garland game is **also Gordon's best Clipper line**
+(32 min, 19 pts, 5 ast, 27 fpts) — precisely the coincidence rule 12 exists to stop me
+reporting as a mechanism. Said plainly: **the experiment is legitimate because it is
+untested, and it cannot start until Garland plays.** Garland's ESPN return date is **29 Dec**.
+⚠ **Confound to cross-tab before crediting anything to Garland: Brandon Ingram (heel) and
+Baba Miller (foot) also carry 29 Dec return dates.** Three returns at once is the Fears/Murphy
+error waiting to happen (rule 12) — if Gordon's line improves next week, it is three variables
+moving, not one.
+
+## Gordon — the role IS real, and this format takes it straight back
+
+| | Denver 23g | Clippers 4g |
+|---|---|---|
+| mpg | 28.2 | 26.8 |
+| **FGA** | **8.1** | **12.5 (+54%)** |
+| pts / reb / ast | 10.0 / 4.9 / 2.4 | 13.8 / 6.0 / 4.0 |
+| **STL / BLK / TOV** | **0.83 / 0.52 / 0.96** | **0.00 / 0.25 / 3.00** |
+| ~fpts (ex-OREB) | **23.3** | **20.5** |
+
+Attempts up by half is a genuine coach-controlled role change and rule 17 says every attempt
+is +EV here — **the user's read is right on the axis that doesn't revert.** But at +4/+4/−2 the
+three cheap categories are **about −8.5/g**, which more than eats the volume gain. **Rule 24 in
+reverse for the third time today:** a generic points league pays STL/BLK 2 and TOV −1, so there
+this trade is a clean upgrade; here it is a small downgrade so far.
+**Watch the cheap categories, not the shooting.** Four games, so the 3.00 TOV and the exact
+0.00 STL are both small-sample; **the volume is the durable half.**
+
+## DAME — this is a clearance decision, not a recovery curve
+
+- **Last played 25 Nov — 33 days, 14 straight Portland games missed.** That last game was his
+  **best of the season: 51 fpts**, 29 pts on 20 FGA, 7 ast. 18 GP, season 33.1, projected 37.0 (#60).
+- ESPN: **OUT, calf, return date 2 Jan 2027.**
+- **NBA Fitness to Play panel reviewing a possible NEW blood clot in the right calf** — the same
+  calf in which he was diagnosed with **deep vein thrombosis in March 2025** with Milwaukee.
+  Awaiting clearance (Shams Charania/ESPN).
+- ⚠ **He disputes it:** *"we found out that it wasn't, I don't have a clot"*, and a source told
+  The Athletic the clot cleared on its own while the panel asks for more imaging. The coach
+  called it *"day-to-day... it changes constantly."*
+- **Portland signed Gary Trent Jr. on Christmas Day** — adding guard depth rather than waiting.
+- Lloyd, 27 Dec, greps clean: *"We had Dame Lillard posting cryptic I'm back sort of type
+  Instagram stories, meaning maybe he's returning soon. I don't know."*
+
+**READ: binary, not graded.** Cleared = a 33–37/g player back immediately, with no ramp
+argument available because the hold is administrative rather than physical. Not cleared =
+season over. **The 2 Jan date is ESPN's placeholder, not a medical commitment — do not plan
+around it**, and do not treat "day-to-day" from a coach as a timeline on a panel review.
+
+## ⚠ CORRECTION TO THIS MORNING'S ROSTER-CRUNCH FRAMING
+
+I wrote "two drops due inside six days." **It is one, probably tomorrow.** A player under
+panel review **stays flagged OUT**, and OUT is exactly what this league's IR requires (16 of 16
+IR slots league-wide are OUT, zero DTD). So **Lillard protects his own roster spot for as long
+as he is unresolved** — he is the safer of the two IR bodies. **The 29 Dec Coby White
+re-evaluation is the only live trigger.** And with Gordon now explicitly kept as an experiment,
+the next-cheapest body on the board has to be identified before tomorrow rather than during it.
+
 # 28 DEC (late) — Dejounte held with a playoff deadline, cut to 32, and the Edey analogy was better than my drop case
 
 User's ruling: *"honestly i would liike to give it time. it was the same with edey it took a

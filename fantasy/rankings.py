@@ -696,7 +696,15 @@ MANUAL_PROJ = {
     # projection -- above the data, below the old thesis.
     # Review date is the user's: the playoffs. Do not re-litigate it before then on anything
     # short of a minutes or attempts REVERSAL; a cold shooting stretch is not evidence here.
-    "Dejounte Murray": 32.0,
+    # ⚠ 28 Dec 2026 (same session) -- 32.0 -> 35.0. User: "actually move dejounte to 35."
+    # Walked back within the hour, which makes the two numbers a RANGE rather than a
+    # sequence: he floated 32 while asking the drop question and settled at 35 once the
+    # hold was the decision. 35.0 is the consistent one -- a hold with a playoff deadline
+    # should not be priced at the bottom of the band, and 32 had him BELOW Fears (32.0) and
+    # Buzelis (34.0), i.e. last man on the roster, which is a sell's price, not a hold's.
+    # At 35.0 he lands ~#81, still -3.0 on the 38.0 he came in at and +7.4 over the blend's
+    # own ~27.6, so it keeps the recovery priced in without ratifying the collapse.
+    "Dejounte Murray": 35.0,
     "Kevin Durant": 40.0,
     "Darius Acuff Jr.": 40.0,
     "Cameron Boozer": 38.5,
