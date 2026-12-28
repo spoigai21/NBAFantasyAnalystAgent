@@ -1,3 +1,155 @@
+# 28 DEC (follow-up 2) — Rollins 34, the AD stocks thesis inverts, and the trade deadline is the argument that survives
+
+Applied: **Ryan Rollins NEW at 34.0** (#89). User said 35 then "actually only increase
+rollins to 34." Booker **unchanged at 41.2**, Suggs **unchanged at 31.1** — both on the
+user's instruction, triggers below.
+
+## ⚠⚠ AD — THE STOCKS SPLIT RUNS THE OPPOSITE WAY
+
+User broadened from blocks to **stocks**: "hes gotten 3 stocks multiple times which will lead
+to it." Tested on the 20 games with both logged:
+
+| | g | fpts | min |
+|---|---|---|---|
+| **3+ stocks** | 12 (60%) | **54.7** | 33.8 |
+| **0-2 stocks** | 8 | **58.6** | 36.0 |
+
+**His high-stock games are his WORSE games.** Distribution 0:2 · 1:4 · 2:2 · **3:8** · 4:1 ·
+6:3 — **three is his MODAL outcome**, so "multiple times" is right but it describes his
+normal, not an outlier cluster. His two biggest games of the season — **82 on 6 Dec and 78 on
+9 Nov** — came with **2 and 1 stocks**.
+Stocks are 2.70/g = **10.8 fpts/g = 19.2%** of his average, which IS real variance exposure.
+But regress them to 2.00/g and he is **53.5**, still above 49.5. And blocks are **1.56 this
+season against a 1.65 LAST-SEASON rate** — at or below his own baseline.
+
+## AD usage consistency — direction right, magnitude modest
+
+Coefficient of variation on game-by-game USG% (higher = choppier):
+Tatum **0.112** · Flagg 0.155 · Wembanyama 0.173 · Giannis 0.175 · Jokic 0.185 · Barnes 0.193
+· Sengun 0.194 · **DAVIS 0.205** · Booker 0.232 · Towns **0.251**.
+So he is **8th of 10** — genuinely choppier than Jokic/Giannis/Tatum, but **less volatile than
+Towns and Booker**, priced at 52.0 and 41.2 in the same batch. Range 13.6% to 41.4%.
+⚠ **The decisive number: his LOW-USAGE third still averages 51.0 fpts against a 49.5
+projection.** High-usage third is 59.6, so touches do matter to him (+8.6) — but even his
+worst third by usage outscores the board. Usage choppiness argues his CEILING is lumpy, which
+a projection already excludes; it does not argue 49.5 is too high.
+
+## ⚠ THE TRADE DEADLINE IS THE ARGUMENT THAT SURVIVES — and I stop pushing
+
+Deadline **11 Feb 2027**. Haynes: likely traded, driven by a **$62.8M player option for
+2027-28** he would opt out of if not dealt. Fischer: **"an influx of new trade calls" this
+week**, preliminary. Linked: Warriors, Hawks, Raptors, Pistons, Blazers; Mannix has the
+Celtics calling. Washington want multiple firsts and "right now, those offers aren't there";
+Windhorst expects nothing before the deadline.
+⚠⚠ **And this roster has a worked example from TODAY: Dejounte went New Orleans → Phoenix and
+fell 34.9 → 17.2, with steals and blocks alone costing 6.2 of it.** A trade haircut on a big
+man is not speculative here.
+⚠ **Classify it correctly:** rule 32 bars an INJURY discount on the projected list. This is
+not one — it is a forecast about **role**, which is what a projection is for. But label it as
+trade risk, because **what resolves it is a DATE (11 Feb) passing, not a regression.**
+**VERDICT: on production grounds 52-53; with the deadline priced in, 49.5 is defensible.
+Left at 49.5 and I stop arguing it.**
+
+## ⚠⚠ "RIGHT NUMBER, WRONG REASON" IS NOW A PATTERN — SECOND TIME TODAY
+
+Davion Mitchell 32.0 was set on a usage collapse the 14-day data does not show (ratio 1.22,
+raw usage −0.6; real drivers are minutes −3.5 and conversion). AD 49.5 was argued on blocks
+then stocks, and the stock split inverts; the argument that holds is the deadline.
+**Both numbers are fine. The reasons are not interchangeable, because the reason decides what
+resolves the position** — a usage collapse persists 90% of the time and a conversion slump
+does not; a deadline is settled on a date and a stock regression is settled by games.
+**RULE: when taking an override, record the mechanism I can verify alongside the manager's
+stated one, and attach the trigger belonging to the VERIFIED mechanism.** The number is the
+manager's call; the trigger has to come from the evidence or it never fires.
+
+## Triggers set
+
+- **AD** — 11 Feb deadline. If he is still a Wizard on 12 Feb, 49.5 becomes too low by the
+  trade-risk amount and should go to 52-53 immediately. If he is traded, re-read the new
+  team's bigs before touching the number.
+- **Booker** — held at 41.2 on the user's "his usage is always high but hes still at a cap."
+  Supported: 35.1 mpg season, usage ratio **1.02**, i.e. exactly the role projected. ⚠ But his
+  **14-day is 48.0 and his raw usage jumped +9.9 points** on the fortnight. If the next two
+  weeks hold above 45, the cap read is wrong and he is a 44-45.
+- **Suggs** — held at 31.1 pending Paolo and Franz. ESPN has **both OUT (ankle) with 29 Dec
+  dates**, and the Franz note says "expected to be back on the court some time next week." So
+  the read arrives early next week. He is 41.9 over 14 days on 1.24 touches and **+7.4 raw
+  usage** — the biggest unpriced gap on the board after Murray-Boyles.
+
+## ⚠ DATA BUG FOUND IN PASSING — `stat_lines` IS ~6 WEEKS STALE
+
+`p.sh`'s SPLIT reports AD at **1.00 blocks and 25.67 points** this season. The real figures
+over 27 games are **1.56 and 24.2**. SPLIT reads `stat_lines` (built by `build_stats.py`) and
+the numbers match a mid-November snapshot. **The LAST-SEASON half is fine; every "this season"
+figure in SPLIT is stale.** I nearly quoted 1.00 as current. Rerun `build_stats.py`; until
+then take season rates from `game_grades` or the public gamelog, never from SPLIT.
+
+# 28 DEC (follow-up) — Castle 39.5 taken, the AD block thesis does not survive, and K_PROJ should move
+
+## CASTLE — mechanism real, wrong window. Set to 39.5 anyway.
+
+| all 17 logged Spurs games | mpg | FGA | fpts |
+|---|---|---|---|
+| **Wembanyama PLAYED (13g)** | 33.5 | 13.1 | **42.2** |
+| **Wembanyama OUT (4g)** | 33.0 | **20.0** | **49.5** |
+
+Minutes **identical**, attempts **+6.9** — a pure touches effect, rule 31's third axis.
+⚠ **But it does not apply to the window he is worried about.** Only **2 of the 8** games in
+Castle's last-14 are Wemby-out — **21 Dec (38)** and **27 Dec (33)** — and **both are BELOW
+his 40.1 window average.** The absences dragged the recent number DOWN.
+And Wemby merely being *quiet* does nothing: in the 13 games Wemby played, Castle is **43.0
+when Wemby scores 80+** and **41.8 when he scores under 70.**
+⚠ Honest limit: the log holds **17 of his 33 games**, so the unlogged first half averages
+~**36.7**. He has genuinely improved, 36.7 → 43.9. **39.5 is conservative, not a correction;
+40-41 is what the data gives.** Taken anyway — one point, manager's forward call.
+
+## ⚠⚠ ANTHONY DAVIS — RIGHT SHAPE, WRONG CAUSE, AND THE ANSWER IS ALREADY IN CLAUDE.md
+
+The **51 → 55 rise is real and correctly spotted**: running average 51.1 on 20 Nov → 55.1 on
+20 Dec. But blocks are not most of it.
+
+- Season **1.65 blk/g**; in the rise stretch (12 games from 22 Nov) **2.08** — elevated, worth
+  about **+1.7 of a ~+4 rise, roughly 40%.**
+- The two games that actually moved it: **82 on 6 Dec (37 pts, 16 reb, ONE block)** and
+  **69 on 16 Dec (31 pts, 19 reb, ONE block).** Scoring and rebounding.
+- **One** five-block game all season (10 Dec) and it scored 64. Distribution 0:7 · 1:7 · 2:6
+  · 3:6 · 5:1 — **no cluster of huge nights.**
+- **Last 14 days: 1.60 blk/g against a 1.65 season rate. No recent spike at all.**
+- ⚠⚠ **The decisive fact was already in this file:** his **LAST SEASON rate was 1.65** and he
+  **opened this season at 0.86**. He is not above baseline, he has **returned** to it. The
+  0.86 was the anomaly.
+- Blocks are **12.1% of his average (6.6 fpts/g)**. Regress them to **1.0/g** — far below his
+  own history — and he is still **51.9**.
+
+**So 49.5 sits below even the pessimistic case. 52-53 is defensible; 52.0 prices block
+regression explicitly.** Left at 49.5 — not instructed to change it.
+
+## VALIDATE RERUN — K_PROJ should move 0.905 → ~0.928. NOT APPLIED.
+
+47 days since the last fit. **Two holdouts now AGREE:** fit≤63 gives **K=0.930** (n=109), fit≤65
+gives **K=0.927** (n=104), against the stored 0.905.
+⚠ **This is rule 28's prediction landing and rule 32's non-replication resolving.** Rule 28
+said the gap shrinks as the season goes on; rule 32 measured 0.903 on 11 Nov and rightly
+rejected a one-off 0.939. At 27-33 GP two independent windows agree, so it replicates now.
+**Not applied** — it silently raises all 65 computed projections and the standing rule is
+never to change projections unasked.
+**W_PRIOR stays 6.** The two windows disagree in direction (window 1 prefers W=14, window 2
+prefers W=3-4) and every gap is under 0.3%. ⚠ **Rule 32's claim that the optimal weight keeps
+FALLING as GP grows is contradicted by one window — record as not replicated.** Bias flips
+sign between windows (−0.834 / +1.164), consistent with K being about right.
+
+## ⚠ STRUCTURAL: THE OVERRIDES ARE NOW THE MAJORITY OF THE BOARD
+
+**68 manual of 133 — 51%.** More than half the projected list is hand-set. That is legitimate
+(rule 32: ESPN's projections are frozen at preseason, so an override is the only way new
+information enters) but two things follow:
+1. **Refitting K and W matters less**, because the constants only touch the 65 computed rows.
+2. **The overrides need their own review cadence**, because a hand-set number never drifts
+   back toward the data the way a blended one does.
+**Proposed rule: review any override more than 8 fantasy points from its 14-day window for
+two consecutive rebuilds.** Today's standout remains **Murray-Boyles 30.0 vs a 58.5 window,
++28.5, flagged four times and still unanswered.**
+
 # 28 DEC (batch) — 25 projections set, usage added to the card, and a usage-first screen built
 
 ## 1. All 25 applied, board rebuilt (68 manual of 133)

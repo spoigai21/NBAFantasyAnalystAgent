@@ -940,12 +940,57 @@ MANUAL_PROJ = {
     #     90% persistence. Two sources, same axis, arrived at separately.
     # ════════════════════════════════════════════════════════════════════════════
     "Caleb Wilson": 35.0,
-    "Stephon Castle": 38.5,
+    # ⚠ 28 Dec 2026 (same session) -- 38.5 -> 39.5. User: "for castle I think 39.5 part of
+    # what he has been doing came from recent games wherre wemby has not done so much in."
+    # The mechanism is REAL and it is pure TOUCHES: across all 17 logged Spurs games,
+    # Wembanyama PLAYED -> Castle 33.5 mpg / 13.1 FGA / 42.2 fpts (13g); Wembanyama OUT ->
+    # 33.0 mpg / 20.0 FGA / 49.5 fpts (4g). Minutes identical, attempts +6.9.
+    # ⚠ BUT IT DOES NOT APPLY TO THE RECENT WINDOW. Only 2 of the 8 games in his last-14
+    # are Wemby-out -- 21 Dec (38) and 27 Dec (33) -- and BOTH are BELOW his 40.1 window
+    # average, so the absences dragged it DOWN. And Wemby merely being quiet does nothing:
+    # in the 13 games Wemby played, Castle is 43.0 when Wemby scores 80+ and 41.8 when he
+    # scores under 70. So 39.5 is CONSERVATIVE rather than a correction -- his
+    # Wembanyama-healthy level over 13 logged games is 42.2 and the data says 40-41.
+    # Taking it anyway: it is one point, it is the manager's forward call, and the
+    # direction of travel (Wemby back 29 Dec) is at least the right one.
+    "Stephon Castle": 39.5,
     "Cade Cunningham": 52.0,
     "Scottie Barnes": 53.0,
     "Jarrett Allen": 36.0,
     "Day'Ron Sharpe": 36.5,
     "Jamal Murray": 50.5,
+    # ⚠ 28 Dec 2026 -- NEW, computed 29.0 -> 34.0. User: "I think rollins can be increased
+    # to 35", revised in the same breath to "actually only increase rollins to 34."
+    # Surfaced by the new usage_watch.py MISSED list: touches 1.12, minutes 1.08, raw
+    # USG% 25.6 and UP 3.6 points on the previous fortnight, 38.6 fpts against the 29.0
+    # computed projection = +9.5. 34.0 deliberately does NOT chase the 38.6, and Lloyd
+    # says why on the 27 Dec recap: "the confusion reigns for Ryan Rollins who'd been very
+    # good. The minutes have been up. He looked like last year's Ryan Rollins and then he
+    # has six points and plays under 25 minutes." Milwaukee will not start Hero, Burries
+    # and Rollins together. The role is real; the week-to-week allocation is not stable.
+    # 34 prices the touches without pricing the nights Jenkins benches him.
+    "Ryan Rollins": 34.0,
+    # ⚠ 28 Dec 2026 -- NEW, computed 31.1 -> 33.0. User: "raise suggs to 33", taken a few
+    # minutes after "jalen suggs wait til paolo and franz are back". So this is a PARTIAL
+    # move, not a reversal: the full read still waits on Orlando's wings, and 33.0 banks
+    # part of the gap rather than all of it.
+    # He was the largest MISSED row on usage_watch.py after Murray-Boyles: 41.9 fpts over
+    # the last 14 days against a 31.1 projection (+10.8), touches 1.24, minutes 1.18, and
+    # raw USG% 28.9 -- UP 7.4 POINTS on the previous fortnight, the biggest usage jump on
+    # the board bar Devin Booker.
+    # ⚠ WHY 33.0 AND NOT 38: essentially all of that 14-day window is Paolo Banchero AND
+    # Franz Wagner being out (both OUT, ankle, ESPN return dates 29 Dec; the Franz note
+    # says "expected to be back on the court some time next week"). So the touches are
+    # BORROWED, and rule 31's Brandon Miller lesson applies -- separate the durable half
+    # from the vacancy half before pricing it. His season average is 31.7, so 33.0 sits
+    # just above what he has done across the whole year and well below the vacancy spike.
+    # Lloyd, 27 Dec, independently flags the same wobble: "Jaylen Suggs lower on the usage
+    # here for Suggsy but he added the three steals... He's been pretty good but this is
+    # not as high as some of those other games that he's been having."
+    # ⚠ TRIGGER: once Paolo and Franz have both played two games, re-read him. If he holds
+    # 35+ WITH them on the floor the role is real and this goes to 36-38; if he falls back
+    # toward 31 it was the vacancy and 33.0 was already generous.
+    "Jalen Suggs": 33.0,
 }
 
 
