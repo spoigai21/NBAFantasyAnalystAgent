@@ -1,3 +1,43 @@
+# 28 DEC (late 3) — DAME: the question was the clock, and the answer is that there isn't one
+
+⚠ **I answered the wrong question first.** User: *"ok thats not why i asked bruh i was asking
+how long until he ends up getting cleared and when is he able to return to the court."* I had
+given mechanism and status for a question that was purely **when**. Status was already known to
+him; the clock was the ask. **When a question starts with "how long" or "when", lead with the
+date or with the explicit statement that no date exists — never with the diagnosis.**
+
+## The clearance clock — there is no deadline, and that is structural
+
+- **He cannot play OR PRACTICE** "until the panel rules that he is medically fit" (ESPN,
+  15 Dec 2026). So there is no ramp, no rehab milestones, no intermediate signal.
+- **The panel "does not factor in speed when making its call, and will gather as much data as a
+  case requires before issuing a ruling."** No deadline exists by design.
+- Review opened **~15-16 Dec** → **13 days old** as of 28 Dec. The Athletic: the panel
+  **requested more imaging**, which lengthened it.
+- *"A ruling is expected soon"* has been the line **since 15 Dec** and is now two weeks stale.
+- **ESPN's 2 Jan return date is a placeholder, not a medical commitment.**
+
+**So the only event that moves this is the ruling headline itself.** Coach language
+("day-to-day… it changes constantly") and Lillard's own Instagram are **not** signals — do not
+report either as progress.
+
+## The two branches, with their real clocks
+
+| | Clock |
+|---|---|
+| **(A) No clot / resolved** | **Days, not weeks.** 33 days out, specialists already clearing him, must **sign a consent agreement** assuming the risk. Hasn't practiced, so some reconditioning is owed — but established star on a managed return (rule 32), which resolves upward on a medical clock. The 2 Jan placeholder is a plausible floor. |
+| **(B) New clot confirmed** | Blood thinners **"typically have to be used for six months"**, a course that **"often results in a season-ending prognosis."** His own March 2025 DVT was the unusual escape — **"a return-to-play timetable of less than a month"**, back **16 games** after the bout. |
+
+⚠ **The case-specific risk is that this is a SECOND bout in the same calf, and the precedent for
+a second bout is Chris Bosh — February 2016, diagnosed as chronic clotting, NEVER CLEARED
+AGAIN.** Wembanyama (shoulder) and Brandon Ingram (arm, 2019) were both cleared after a
+procedure, but those were different vessels and first episodes — do not quote them as comparable.
+
+## Roster consequence (unchanged)
+
+Flagged **OUT**, so he holds an IR spot at zero cost and **there is no decision to make before
+the ruling.** He does not threaten the 29 Dec Coby White crunch.
+
 # 28 DEC (late 2) — Dejounte settles at 35, Gordon's Garland bet is literally untested, and Dame is a panel ruling not an injury
 
 User: *"actually move dejounte to 35. aaron gordon might be a drop but i like the role he has
