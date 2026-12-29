@@ -74,6 +74,39 @@ assistant. Read `README.md` for the full league and roster picture before non-tr
    It does **not** touch rules 14 and 19: a Lloyd quote still has to grep clean and still
    has to be checked for subject before attribution, because quoting him for mechanism is
    still quoting him.
+   ⚠⚠ **HIS UNSTATED DEFAULT IS A 12-TEAM 9-CAT LEAGUE. ASSUME IT EVERY TIME HE DOES NOT SAY
+   OTHERWISE. User has now said this THREE times and it was never written down — 28 Dec 2026:
+   *"also remember most of what he says points to a 12 team 9cat league standard format."*
+   Only a narrow "assume category" clause existed, buried in rule 32 and scoped to one player.
+   That is the whole reason rule 3 had to be written: a format he states once and then drops.**
+   Two consequences, and the second is the one I keep missing:
+
+   **(1) POOL SIZE — HIS ROSTER BAR IS LOWER THAN OURS, SO TRANSLATE DOWNWARD, NOT ACROSS.**
+   12 teams x 15 = **180 roster spots**; our 9-team league has 9 x 15 = **135**. Ours is the
+   SHALLOWER pool, so a player who is marginal for him is off our board entirely:
+   *"not a 12 team must roster player"* → **not ours, full stop**; *"more of a 14 team league
+   guy"* → **nowhere near ours**; *"a stream look in twelves"* → irrelevant to us. All four of
+   those phrases are verbatim from the 28 Dec recap (Jordan Goodwin, Sadiq Bey, Sam Merrill).
+   This is also why rule 6's no-waiver-chatter rule and his show are structurally misaligned —
+   most of what a 12-team wire show discusses cannot matter in a 9-team league.
+
+   **(2) THE 9-CAT CATEGORY LIST IS NOT OUR CATEGORY LIST, AND TWO OF HIS NINE DO NOT EXIST
+   FOR US AT ALL.** 9-cat pays **FG% and FT% as ratio categories**. We pay neither: rule 17's
+   table has **FGM +2 / FGA −1** and **FTM +1 / FTA −1**, so a free throw is +1 made and −1
+   missed and the *percentage* is nothing. **So every percentage complaint he makes is noise
+   to us.** Worked example from the 28 Dec recap, where he spends real airtime on it:
+   *"Having Murray Boils Barrett and Quickly all shoot below 55% from the line in a game is uh
+   pretty diabolical."* In 9-cat that is a category lost three times over. **For us
+   Murray-Boyles scored 46.0 and Quickley 55.0 on those same lines** — among the best nights on
+   the board. Conversely our **DD +3, TD +5, OREB +1, GP +1, TW +1** are in none of his nine,
+   and **TOV is one of nine equal categories for him but only −2 a turnover for us.**
+   **So: a line he calls ugly can be one of our best, and the direction of that error is
+   systematic, not random.** Before repeating any verdict of his on a *line*, re-price the line
+   in rule 17's weights.
+   ⚠ **His spoken "fantasy points" figures are a THIRD thing** — not 9-cat and not ours. Measured
+   28 Dec: where a line has no steals or blocks he and we agree almost exactly (Harden 38 vs our
+   38, Derik Queen 25 vs our 24), and where it does the gap is large (**Dejounte 41 vs our 52.0,
+   +27%, on 3 steals**). That is rule 24's STL/BLK premium, now measured on same-night lines.
 4. **Never use the draft board's FP column to compare teams.** It is a CBS projection in
    ESPN *default* scoring with no DD/TD/OREB/GP bonus in it. Ask for real ESPN numbers.
 5. **Log what you read.** Nothing survives a session otherwise — append to

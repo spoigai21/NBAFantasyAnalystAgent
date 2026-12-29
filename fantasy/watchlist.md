@@ -1,3 +1,70 @@
+## 2026-12-28 — Lloyd Monday recap indexed (46 files, 3.5MB); one correction to my own read
+
+⚠⚠ **POELTL IS NOT OUT — HE STARTS ALONGSIDE CMB, AND I TOLD THE USER OTHERWISE.** Earlier
+tonight I repeated an NBC line that CMB was starting centre *"with Poeltl sidelined by an
+oblique injury."* I flagged it unverified, which was right — it is a **last-season** article the
+search surfaced. Lloyd settles it: CMB **"he's starting next to Yaka Purle and he is demolishing
+opponent teams."** They share the floor, and Poeltl went 20 and 9 with 4 assists, a block and 11
+attempts in the same game. **So CMB's run rests on Barnes and Kawhi only, not on a vacancy at
+centre — which makes the role MORE durable than I said.** Lloyd's forward worry is ours, with a
+number attached: *"I will be frustrated if he goes back and plays 22 minutes when Barnes returns.
+They got to find a way to get Barnes Purle and Murray Boils playing together... And I think they
+can."* Ranks he gave are discarded per rule 3.
+- **Process note:** a stale search hit about an injury reads identically to a current one. Check
+  the ESPN injury feed for the player's **name** before repeating a beat line — Poeltl was not
+  on it tonight, and I noted that and repeated the line anyway.
+
+**DEJOUNTE — GILLESPIE SPRAINED HIS ANKLE TWICE IN THIS GAME.** This is the thing a box score
+cannot show and it is the single most useful item in the transcript. Lloyd: *"he sprained his
+ankle in the first minute, he came back quickly, but then hurt it again"* (17 min, 11 pts), and
+*"given the fact that Colum Gillespie twice hurt his foot and ankle in this game, I'm good with
+holding on to Mo."* On the depth chart: *"they clearly want DeJonte to be the guy. He may not be
+but they want that."* He reached our hold independently: *"how long do you just keep persisting
+with Dejonte and I think you got to do it for a while because he's not trash."*
+- ⚠ **AND HIS DISCOUNT IS RIGHT, SO APPLY IT:** *"Will he be this good against a team that was
+  missing so many players? Like I doubt it."* **Golden State played without Curry, Draymond,
+  Horford and Melton.** The 52.0 is against a gutted opponent and is not the new level. The
+  block count is still 0-for-10.
+
+**DAME — Lloyd reads questionable as cleared, but HEDGES IT and flags a prior false start.**
+*"I would guess that now listing him as questionable suggests that he's been cleared and he's
+ready to go and maybe this is a conditioning thing. It sounds like he'll be back this week."*
+The hedge matters: he says **"I would guess"**, and in the same breath *"we did get one false
+start on this last week and then the Sharms news dropped."* Tier-2 inference, not a panel ruling.
+- **What it changes:** a conditioning ramp rather than a medical bar makes the ESPN fantasy flag
+  likelier to move off `OUT` within days — the trigger that kills his IR slot. **Portland play
+  only twice in five nights (29 Dec, 2 Jan)**, so the squeeze lands tomorrow or not until 2 Jan.
+
+**FEARS — Lloyd does not see a minutes problem and I do; the split is LEVEL vs TREND.**
+*"Sasha Fierce played 29 minutes... And while the minutes are there and the production's all
+right, he does need to be rostered."* He is judging 29 minutes as an absolute level for a roster
+hold and at that level he is right. My read is the sequence **39 → 32 → 29**. Keep both: the level
+is still rosterable, the direction is the watch item. Trigger unchanged — two more under 28.
+
+**ZION's frozen usage was a matchup, and the man who caused it is on my roster.** *"And then Zion
+got just CMBB. He got CMBB. Like Murray Boils just completely stopped anything he could do...
+Terrible matchup. Got cooked."* So the whole published-vs-ours usage argument on that game was
+about one night of being guarded by Collin Murray-Boyles. Porter Jr. gets the same read —
+*"Shot well, didn't shoot. Just absolutely cooked."*
+
+**RULE 24 CALIBRATION, 28 Dec — the gap scales with steals exactly as predicted.**
+Lloyd priced **Dejounte at 41, ours 52.0** (+27%, and he had 3 steals). Where there are no
+defensive stats the two agree: **Harden 38 vs our 38**, Derik Queen 25 vs our 24. Peyton Watson
+25 vs our 33.
+
+**SCHEDULE — 29 Dec to 2 Jan, counted off the scoreboard, not off Lloyd.**
+**THREE games:** SAS (Wemby), MIL (Giannis), BOS (George), HOU (Amen), CHA (Miller), CHI
+(Buzelis/LaVine/White), LAC (Gordon), PHX (Dejounte), NOP (Fears).
+**TWO:** WAS (Davis), POR (Lillard), TOR (Murray-Boyles).
+**ONE: MEMPHIS — ZACH EDEY, 29 Dec only.**
+Lloyd's one-game list agrees on every name that matters: *"Cleveland, Denver, Golden State,
+Memphis, Minnesota, and Portland."*
+- **Why it matters for the squeeze:** if the IR slot dies and a drop is forced, it costs least
+  from a one- or two-game team. Top three are all on three games.
+
+**Jarrett Allen (not mine, YHT) —** *"there is a chance he hovers in the 26-minute zone for a
+while."* 27 minutes, 10 and 6. Their 36.0 projection is exposed if that holds.
+
 ## 2026-12-28 — 4-game slate logged (SP70), board rebuilt, usage re-cut
 
 **THE IR SLOT IS THE WHOLE STORY. Dame was upgraded to QUESTIONABLE for Tue 29 Dec vs
