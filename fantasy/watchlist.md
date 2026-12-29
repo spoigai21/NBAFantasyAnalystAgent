@@ -1,3 +1,83 @@
+## 2026-12-28 — 4-game slate logged (SP70), board rebuilt, usage re-cut
+
+**THE IR SLOT IS THE WHOLE STORY. Dame was upgraded to QUESTIONABLE for Tue 29 Dec vs
+Brooklyn** — his first non-OUT listing since 25 Nov (14 missed Portland games). ESPN's
+**fantasy** flag still reads `OUT` as of 29 Dec 01:24Z, and that flag is the only thing
+holding his IR slot. Coby White is `OUT` through 31 Dec (groin, ruled out Tuesday), so
+**tomorrow's crunch trigger is Dame, not White** — the reverse of what we expected.
+- **Trigger:** the instant ESPN flips Dame to `DAY_TO_DAY`, the roster is 14 bodies in 13
+  spots and a drop is forced before lineup lock. Check the flag, not the news.
+- ⚠ **He is NOT confirmed cleared by the Fitness-to-Play panel.** No source says the panel
+  ruled; one aggregator claims it asked for more imaging. Questionable means Portland put
+  him on the report, not that the panel is finished. Do not report a return as settled.
+
+**Wembanyama: left ankle sprain, questionable Tuesday at Memphis.** Rolled it Christmas Day
+on Karl-Anthony Towns' foot, played through it for 41 pts, then missed Sunday vs Atlanta.
+**One game missed is not an absence** — the window stays readable, and it reads clean: 66.8
+fpts over 6 games, 32.7 mpg, 38.1% usage. Nothing in the role moved. Watch for a second
+missed game, which is when the form screen voids him.
+
+**DEJOUNTE — the attempts half of the hold is now done four times over.** 52.0 fpts tonight
+(30 min, 10-18 FG, 23 pts, 6 ast, **3 steals**, W 110-107 over Golden State) — his best
+Phoenix game by 20 points, his Phoenix attempts high, and his 4th game at 11+ attempts
+(15 / 17 / 11 / 18). Steals are back. **Blocks are 0-for-10 in Phoenix.**
+- **Trigger unchanged and now narrowed to one thing:** a single block. The attempts
+  condition is satisfied; the block condition has ten straight games of evidence against it.
+  Playoffs is still the user's deadline.
+
+**AMEN THOMPSON is the new problem and it is ATTEMPTS, not minutes.** 14-day window: 5
+games, 29.2 mpg, **27.0 fpts against a 38.0 projection (−11.0)**, usage 17.5%, touches 0.87.
+Attempts over the last four: **6, 12, 6, 11**. Minutes are steady at 30-32 and two of the
+five were blowout wins (131-104, 124-97), so the minutes figure is partly scoreboard — the
+attempts are not. He fouled out of the 27 Dec game on 6 attempts. Rotowire independently:
+he *"still hesitates to take open looks"* while shooting 41.2% from three.
+- **Trigger:** two more games under 8 attempts at 28+ minutes and 38.0 is wrong by a lot.
+
+**CMB — the override gap is +26.0 and the mechanism is now confirmed, sixth flag.** 14-day
+window 56.0 fpts over 5 games (70 / 75 / 40 / 49 / 46), 29.6 mpg, usage 22.2% (+4.0),
+touches 1.45. Current value 34.2 (#80) against a manual projection of 30.0 (#117).
+**Cause: Scottie Barnes out (knee, re-evaluated ~5 Jan) and Kawhi out to at least 26 Feb.**
+So the role compresses in 1-2 weeks, but not back to 30.
+- **Trigger:** Barnes's first two games back. If CMB holds 25+ minutes beside him, 30.0 has
+  to move; if he drops under 20, 30.0 was right and early.
+
+**FEARS — ⚠ I GOT THIS BACKWARDS TONIGHT AND THE USER CORRECTED IT.** I filed 30.2% usage
+as a spike and said New Orleans was funnelling to him. Both halves wrong.
+- **A quarter of that usage is turnovers.** Shot equivalents = 12 FGA + 0.44x5 FTA + **5 TOV**
+  = 19.2, so **26% of his possession-enders were giveaways**, against 6% on 26 Dec. Turnovers
+  count as usage in the formula, so a 5-turnover night manufactures the number without
+  manufacturing touches.
+- **I built the Nov/Dec split on `game-log.csv`, which is MISSING his 16/18/20/21/23 Dec
+  games** — he was unrostered in this league 15-25 Dec. Rule 27's mid-season pickup hole, and
+  I walked into it. I wrote "six straight games with zero steals"; the complete public log has
+  **1 steal on 16 Dec, SIX on 21 Dec, 1 on 23 Dec**. Claim withdrawn.
+- **What the complete log says (athlete 5144091, 34 games).** Last five: minutes
+  **37 / 36 / 39 / 32 / 29**, attempts 16 / 16 / 13 / 11 / 12, stocks 0 / 7 / 1 / 0 / 1.
+  **Minutes are the signal** — three straight down, in a 95-108 loss that is not a blowout.
+  **Attempts follow the minutes, not a hierarchy change:** per 36 his attempt rate went
+  15.6 / 16.0 / 12.0 / 12.4 / **14.9**, i.e. tonight's rate is UP on the prior two. That is the
+  **opposite** diagnosis from Amen Thompson, where minutes held and attempts fell.
+- **Steals are the real loss:** 1.67/g in November (15g) to **0.77/g in December** (13g) =
+  **−3.6 fpts/g** at +4; stocks 2.00 to 1.38.
+- **Conversion was the one fine thing tonight:** 5-12 is 41.7%, above his 40.7% season mark,
+  and he is at 50.0% over the last three. The damage was volume plus a joint-worst 5 turnovers.
+- **Cause:** CBS has his starting role secure but says the **Jalen Green and Michael Porter Jr.**
+  additions cap his offensive usage, and that he played fewer minutes than Green after Green
+  arrived. Tonight he still led NOP guards at 29 (Green 27, Porter 25, Zion 30).
+- **Trigger:** two more games under 28 minutes. Projection stays 32.0 — December is 28.3/g and
+  the last five are 31.6/g, so it is defensible, but the minutes trend is what breaks it.
+- ⚠ **PROCESS FIX: before any Nov-vs-Dec style split on a recently added player, pull the
+  PUBLIC gamelog first.** `game-log.csv` and `game_grades` both start at the add date.
+
+**EDEY — first 9-attempt game of the season**, 27 Dec: 23 min, 9 FGA, 12 pts, 11 reb, 3 blk,
+48.0 fpts. That is **1 of the 3** the trigger asks for; every other game all season is 8 or
+fewer. 14-day usage 17.2% and **flat (−0.0)**. Minutes lifting, touches not.
+
+**AARON GORDON — fed and not converting.** Touches 1.29, usage 27.6%, the highest on the
+roster — and 22.8 fpts on 26.8 mpg. The Clippers are giving him the ball. The Garland
+experiment is still untestable: Garland has played one of Gordon's four Clippers games
+(23 Dec, 8 minutes) and is day-to-day with an ankle.
+
 # 28 DEC (follow-up 2) — Rollins 34, the AD stocks thesis inverts, and the trade deadline is the argument that survives
 
 Applied: **Ryan Rollins NEW at 34.0** (#89). User said 35 then "actually only increase

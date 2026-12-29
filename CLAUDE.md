@@ -419,6 +419,32 @@ assistant. Read `README.md` for the full league and roster picture before non-tr
    column cannot be reproduced from box-score totals at all — solving backwards needs a
    team denominator of 103.2 for Davis but 98.2 for Sarr, so public columns are built on
    **on-court possessions**. Ours lands within ~1.4 points. Do not claim an exact match.
+   ⚠ **RE-MEASURED 28 Dec 2026 ON ONE GAME — the band is wider than 1.4 and signed BOTH WAYS,
+   so call it ±2. But the MECHANISM is unresolved, and my first write-up of this asserted one
+   it had not earned.** NOP at TOR, published column against ours: **Fears 29.2 vs our 30.20
+   (+1.0), Zion 20.4 vs 18.55 (−1.9), Michael Porter Jr. 12.3 vs 12.77 (+0.5).**
+   **OUR SIDE IS VERIFIED THREE WAYS and is not in question:** every input ties to the team line
+   (FGA 75, FTA 21, TOV 21, minutes 240), the formula is Basketball Reference's
+   `100*(SE * TmMP/5)/(MP * TmSE)` with team SE 105.24, and **the minutes-weighted mean across
+   all 14 Pelicans comes out at exactly 20.00**, which it must by construction. That last check
+   is the cheap one to re-run whenever a usage figure is doubted.
+   ⚠⚠ **WHAT I GOT WRONG: I back-solved the implied team denominator (108.8 Fears / 95.7 Zion /
+   109.3 Porter), observed that no single value fits all three, and called that "positive proof"
+   the published column uses per-player on-court possessions. It is not proof, because a simpler
+   mechanism explains two of the three outright.** Holding the team denominator FIXED and solving
+   for minutes instead: Fears implies **29.99** against a reported 29 and Porter implies **25.96**
+   against a reported 25 — i.e. **plain whole-minute rounding accounts for both, with no on-court
+   adjustment at all**, which is the limit this very rule already documents ("the fantasy API
+   rounds minutes to whole numbers"). And **Zion fits NEITHER story**: he needs 27.3 minutes
+   against a reported 30, the wrong direction and far too big for rounding. The closest single fit
+   for him is a **differing turnover attribution** — 5 TOV instead of 4 gives 20.07 against the
+   published 20.4. **Two competing explanations and one residual, from n=3 in one game: state the
+   gap, do not name its cause.**
+   **What survives:** quote ours as a box-score share and say so, never reconcile it toward a
+   published figure, and treat a 1-2 point disagreement as noise until it moves a label.
+   **It has not moved one yet** — Zion reads FROZEN against a 28.0 projected usage at either
+   18.5 or 20.4 (ratio 0.66 vs 0.73), and Porter is a severe collapse at either 12.3 or 12.8 for
+   a 25-minute wing. **Check that a gap would change the call before spending any time on it.**
    What the axis buys:
    a player **missing shots he is still being given** regresses (true BUY LOW); a player
    who has quietly **stopped being given them** does not (`FADE (usage)`). Those two look
