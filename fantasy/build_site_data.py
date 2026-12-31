@@ -79,6 +79,18 @@ def main():
     for r in rows:
         r["dunne"] = R.DUNNE.get(r["name"])
 
+    # Grading coverage per player — see the "coverage" field below.
+    import sqlite3
+    _db = sqlite3.connect(os.path.join(HERE, "league.db"))
+    _graded = dict(_db.execute(
+        "SELECT player, COUNT(*) FROM game_grades WHERE fpts IS NOT NULL GROUP BY player"))
+    _db.close()
+    cover = {}
+    for r in rows:
+        gp = r.get("gp") or 0
+        if gp:
+            cover[r["name"]] = round(min(1.0, _graded.get(r["name"], 0) / gp), 2)
+
     players = []
     for r in rows:
         if not r.get("enough"):
@@ -115,6 +127,15 @@ def main():
             "form": (form7.get(r["name"]) or {}).get("avg"),
             "formGames": (form7.get(r["name"]) or {}).get("games") or 0,
             "dunne": r.get("dunne"),
+            # ⚠ What fraction of his real games the form windows can actually see.
+            # grade.py only grades games played while a player sat on a roster in THIS
+            # league (CLAUDE.md rule 27's mid-season-pickup hole), so a player added
+            # late has a window built on a SUBSET of the games he played. Fears, 31 Dec
+            # 2026: the card read "22.0 over 3" for the last 14 days when he had played
+            # SEVEN in that window, and the four it could not see included a 6-steal,
+            # 52-point night. Shipping the number without this was presenting a sample
+            # as a fact. 1.0 means every game is graded.
+            "coverage": cover.get(r["name"]),
         })
 
     payload = {

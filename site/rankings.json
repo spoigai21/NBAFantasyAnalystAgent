@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-30",
- "generated": "2026-12-30T23:48:05",
+ "asof": "2026-12-31",
+ "generated": "2026-12-31T00:19:28",
  "league": "LeFantasy",
  "myTeam": "The Freaky Alien",
  "minGp": 5,
  "kProj": 0.905,
  "wPrior": 6,
- "manualCount": 70,
+ "manualCount": 71,
  "formWindows": [
   7,
   14
@@ -21,9 +21,9 @@
    "mpg": 30.6,
    "injury": "OUT",
    "current": 32.6,
-   "currentRank": 98,
+   "currentRank": 97,
    "projected": 32.2,
-   "projectedRank": 103,
+   "projectedRank": 102,
    "manual": false,
    "age": 19,
    "missed": 0,
@@ -58,7 +58,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 78
+   "dunne": 78,
+   "coverage": 0.93
   },
   {
    "id": 4432165,
@@ -69,7 +70,7 @@
    "mpg": 29.2,
    "injury": "ACTIVE",
    "current": 31.3,
-   "currentRank": 105,
+   "currentRank": 104,
    "projected": 33.0,
    "projectedRank": 96,
    "manual": true,
@@ -106,7 +107,8 @@
    "signal": "HOLD",
    "form": 23.7,
    "formGames": 3,
-   "dunne": 112
+   "dunne": 112,
+   "coverage": 0.88
   },
   {
    "id": 4222252,
@@ -119,7 +121,7 @@
    "current": 35.4,
    "currentRank": 70,
    "projected": 30.0,
-   "projectedRank": 116,
+   "projectedRank": 115,
    "manual": true,
    "age": 28,
    "missed": 0,
@@ -154,7 +156,8 @@
    "signal": "RIDE",
    "form": 44.0,
    "formGames": 2,
-   "dunne": 102
+   "dunne": 102,
+   "coverage": 0.73
   },
   {
    "id": 3945274,
@@ -202,7 +205,8 @@
    "signal": "RIDE",
    "form": null,
    "formGames": 1,
-   "dunne": 3
+   "dunne": 3,
+   "coverage": 1.0
   },
   {
    "id": 3202,
@@ -250,7 +254,8 @@
    "signal": "HOLD",
    "form": 29.0,
    "formGames": 2,
-   "dunne": 21
+   "dunne": 21,
+   "coverage": 1.0
   },
   {
    "id": 3917376,
@@ -298,7 +303,8 @@
    "signal": "HOLD",
    "form": 37.0,
    "formGames": 3,
-   "dunne": 31
+   "dunne": 31,
+   "coverage": 1.0
   },
   {
    "id": 4433621,
@@ -309,7 +315,7 @@
    "mpg": 17.8,
    "injury": "ACTIVE",
    "current": 32.2,
-   "currentRank": 99,
+   "currentRank": 98,
    "projected": 39.7,
    "projectedRank": 39,
    "manual": false,
@@ -346,7 +352,8 @@
    "signal": "THIN DATA (void)",
    "form": null,
    "formGames": 1,
-   "dunne": 36
+   "dunne": 36,
+   "coverage": 1.0
   },
   {
    "id": 3064514,
@@ -394,7 +401,8 @@
    "signal": "HOLD",
    "form": 43.0,
    "formGames": 3,
-   "dunne": 35
+   "dunne": 35,
+   "coverage": 1.0
   },
   {
    "id": 4278039,
@@ -442,7 +450,8 @@
    "signal": "HOLD",
    "form": 26.0,
    "formGames": 3,
-   "dunne": 32
+   "dunne": 32,
+   "coverage": 1.0
   },
   {
    "id": 4566434,
@@ -490,7 +499,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 34
+   "dunne": 34,
+   "coverage": 1.0
   },
   {
    "id": 3059318,
@@ -538,7 +548,8 @@
    "signal": "HOLD",
    "form": 33.0,
    "formGames": 2,
-   "dunne": 63
+   "dunne": 63,
+   "coverage": 1.0
   },
   {
    "id": 5124612,
@@ -586,7 +597,8 @@
    "signal": "HOLD",
    "form": 42.0,
    "formGames": 4,
-   "dunne": 104
+   "dunne": 104,
+   "coverage": 1.0
   },
   {
    "id": 5037871,
@@ -634,7 +646,8 @@
    "signal": "HOLD",
    "form": 40.7,
    "formGames": 3,
-   "dunne": 55
+   "dunne": 55,
+   "coverage": 1.0
   },
   {
    "id": 3032976,
@@ -682,7 +695,8 @@
    "signal": "HOLD",
    "form": 42.0,
    "formGames": 3,
-   "dunne": 101
+   "dunne": 101,
+   "coverage": 1.0
   },
   {
    "id": 3078576,
@@ -730,7 +744,8 @@
    "signal": "HOLD",
    "form": 28.3,
    "formGames": 3,
-   "dunne": 83
+   "dunne": 83,
+   "coverage": 1.0
   },
   {
    "id": 4683778,
@@ -778,7 +793,8 @@
    "signal": "HOLD",
    "form": 39.3,
    "formGames": 3,
-   "dunne": 145
+   "dunne": 145,
+   "coverage": 0.24
   },
   {
    "id": 3995,
@@ -789,9 +805,9 @@
    "mpg": 28.7,
    "injury": "ACTIVE",
    "current": 32.9,
-   "currentRank": 95,
+   "currentRank": 94,
    "projected": 32.1,
-   "projectedRank": 104,
+   "projectedRank": 103,
    "manual": false,
    "age": 36,
    "missed": 0,
@@ -826,7 +842,8 @@
    "signal": "HOLD",
    "form": 37.7,
    "formGames": 3,
-   "dunne": 116
+   "dunne": 116,
+   "coverage": 0.75
   },
   {
    "id": 3112335,
@@ -874,7 +891,8 @@
    "signal": "HOLD",
    "form": 66.7,
    "formGames": 3,
-   "dunne": 1
+   "dunne": 1,
+   "coverage": 1.0
   },
   {
    "id": 6450,
@@ -922,7 +940,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 52
+   "dunne": 52,
+   "coverage": 1.0
   },
   {
    "id": 4432158,
@@ -970,7 +989,8 @@
    "signal": "HOLD",
    "form": 44.0,
    "formGames": 2,
-   "dunne": 26
+   "dunne": 26,
+   "coverage": 1.0
   },
   {
    "id": 5041935,
@@ -994,7 +1014,7 @@
    "form7": {
     "avg": 13.3,
     "games": 3,
-    "rank": 104,
+    "rank": 103,
     "vsProj": -25.2,
     "mpg": 24.0,
     "usg": 20.9,
@@ -1018,7 +1038,8 @@
    "signal": "FADE (minutes)",
    "form": 13.3,
    "formGames": 3,
-   "dunne": 25
+   "dunne": 25,
+   "coverage": 1.0
   },
   {
    "id": 4395725,
@@ -1066,7 +1087,8 @@
    "signal": "HOLD",
    "form": 29.5,
    "formGames": 2,
-   "dunne": 48
+   "dunne": 48,
+   "coverage": 1.0
   },
   {
    "id": 3062679,
@@ -1077,9 +1099,9 @@
    "mpg": 32.1,
    "injury": "ACTIVE",
    "current": 30.6,
-   "currentRank": 109,
+   "currentRank": 108,
    "projected": 31.1,
-   "projectedRank": 111,
+   "projectedRank": 110,
    "manual": false,
    "age": 31,
    "missed": 0,
@@ -1114,7 +1136,8 @@
    "signal": "HOLD",
    "form": 39.3,
    "formGames": 3,
-   "dunne": 135
+   "dunne": 135,
+   "coverage": 1.0
   },
   {
    "id": 4431680,
@@ -1162,7 +1185,8 @@
    "signal": "HOLD",
    "form": 38.0,
    "formGames": 3,
-   "dunne": 61
+   "dunne": 61,
+   "coverage": 1.0
   },
   {
    "id": 4591725,
@@ -1173,7 +1197,7 @@
    "mpg": 26.2,
    "injury": "OUT",
    "current": 28.6,
-   "currentRank": 117,
+   "currentRank": 116,
    "projected": 34.0,
    "projectedRank": 90,
    "manual": true,
@@ -1210,7 +1234,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 1,
-   "dunne": 70
+   "dunne": 70,
+   "coverage": 0.77
   },
   {
    "id": 4395625,
@@ -1258,7 +1283,8 @@
    "signal": "HOLD",
    "form": 43.0,
    "formGames": 3,
-   "dunne": 82
+   "dunne": 82,
+   "coverage": 1.0
   },
   {
    "id": 6440,
@@ -1269,7 +1295,7 @@
    "mpg": 23.0,
    "injury": "ACTIVE",
    "current": 28.2,
-   "currentRank": 120,
+   "currentRank": 119,
    "projected": 28.9,
    "projectedRank": 123,
    "manual": false,
@@ -1306,7 +1332,8 @@
    "signal": "HOLD",
    "form": 30.0,
    "formGames": 3,
-   "dunne": null
+   "dunne": null,
+   "coverage": 1.0
   },
   {
    "id": 4712849,
@@ -1319,7 +1346,7 @@
    "current": 34.2,
    "currentRank": 81,
    "projected": 32.0,
-   "projectedRank": 105,
+   "projectedRank": 104,
    "manual": true,
    "age": 22,
    "missed": 0,
@@ -1354,7 +1381,8 @@
    "signal": "RIDE",
    "form": 32.3,
    "formGames": 3,
-   "dunne": 107
+   "dunne": 107,
+   "coverage": 0.93
   },
   {
    "id": 6442,
@@ -1402,7 +1430,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 72
+   "dunne": 72,
+   "coverage": 1.0
   },
   {
    "id": 4278073,
@@ -1450,7 +1479,8 @@
    "signal": "HOLD",
    "form": 84.5,
    "formGames": 2,
-   "dunne": 5
+   "dunne": 5,
+   "coverage": 1.0
   },
   {
    "id": 4433134,
@@ -1498,7 +1528,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 11
+   "dunne": 11,
+   "coverage": 1.0
   },
   {
    "id": 5041939,
@@ -1546,7 +1577,8 @@
    "signal": "RIDE",
    "form": 95.0,
    "formGames": 2,
-   "dunne": 8
+   "dunne": 8,
+   "coverage": 1.0
   },
   {
    "id": 4871144,
@@ -1594,7 +1626,8 @@
    "signal": "HOLD",
    "form": 54.7,
    "formGames": 3,
-   "dunne": 14
+   "dunne": 14,
+   "coverage": 1.0
   },
   {
    "id": 4433136,
@@ -1642,7 +1675,8 @@
    "signal": "HOLD",
    "form": 45.3,
    "formGames": 3,
-   "dunne": 22
+   "dunne": 22,
+   "coverage": 1.0
   },
   {
    "id": 4433255,
@@ -1690,7 +1724,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 122
+   "dunne": 122,
+   "coverage": 1.0
   },
   {
    "id": 4397688,
@@ -1738,7 +1773,8 @@
    "signal": "HOLD",
    "form": 29.7,
    "formGames": 3,
-   "dunne": 58
+   "dunne": 58,
+   "coverage": 1.0
   },
   {
    "id": 4017837,
@@ -1749,7 +1785,7 @@
    "mpg": 26.2,
    "injury": "ACTIVE",
    "current": 32.6,
-   "currentRank": 97,
+   "currentRank": 96,
    "projected": 33.5,
    "projectedRank": 92,
    "manual": true,
@@ -1786,7 +1822,8 @@
    "signal": "HOLD",
    "form": 30.7,
    "formGames": 3,
-   "dunne": 73
+   "dunne": 73,
+   "coverage": 1.0
   },
   {
    "id": 4395724,
@@ -1834,7 +1871,8 @@
    "signal": "RIDE",
    "form": 44.5,
    "formGames": 2,
-   "dunne": 59
+   "dunne": 59,
+   "coverage": 1.0
   },
   {
    "id": 3934719,
@@ -1882,7 +1920,8 @@
    "signal": "HOLD",
    "form": 36.7,
    "formGames": 3,
-   "dunne": 88
+   "dunne": 88,
+   "coverage": 1.0
   },
   {
    "id": 4431671,
@@ -1930,7 +1969,8 @@
    "signal": "HOLD",
    "form": 37.0,
    "formGames": 3,
-   "dunne": 80
+   "dunne": 80,
+   "coverage": 1.0
   },
   {
    "id": 4395712,
@@ -1941,9 +1981,9 @@
    "mpg": 32.2,
    "injury": "ACTIVE",
    "current": 30.4,
-   "currentRank": 111,
+   "currentRank": 110,
    "projected": 29.9,
-   "projectedRank": 118,
+   "projectedRank": 117,
    "manual": false,
    "age": 26,
    "missed": 0,
@@ -1954,7 +1994,7 @@
    "form7": {
     "avg": 18.3,
     "games": 3,
-    "rank": 102,
+    "rank": 101,
     "vsProj": -11.6,
     "mpg": 30.0,
     "usg": 22.1,
@@ -1978,7 +2018,8 @@
    "signal": "HOLD",
    "form": 18.3,
    "formGames": 3,
-   "dunne": 89
+   "dunne": 89,
+   "coverage": 0.97
   },
   {
    "id": 4278053,
@@ -1991,7 +2032,7 @@
    "current": 39.6,
    "currentRank": 41,
    "projected": 32.0,
-   "projectedRank": 106,
+   "projectedRank": 105,
    "manual": true,
    "age": 28,
    "missed": 0,
@@ -2026,7 +2067,8 @@
    "signal": "RIDE",
    "form": 23.7,
    "formGames": 3,
-   "dunne": 79
+   "dunne": 79,
+   "coverage": 0.91
   },
   {
    "id": 4594268,
@@ -2074,7 +2116,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 64
+   "dunne": 64,
+   "coverage": 1.0
   },
   {
    "id": 3934672,
@@ -2122,7 +2165,8 @@
    "signal": "HOLD",
    "form": 37.7,
    "formGames": 3,
-   "dunne": 17
+   "dunne": 17,
+   "coverage": 1.0
   },
   {
    "id": 3149673,
@@ -2170,7 +2214,8 @@
    "signal": "HOLD",
    "form": 42.0,
    "formGames": 2,
-   "dunne": 19
+   "dunne": 19,
+   "coverage": 1.0
   },
   {
    "id": 4066261,
@@ -2218,7 +2263,8 @@
    "signal": "HOLD",
    "form": 35.3,
    "formGames": 3,
-   "dunne": 27
+   "dunne": 27,
+   "coverage": 1.0
   },
   {
    "id": 1966,
@@ -2266,7 +2312,8 @@
    "signal": "SELL HIGH",
    "form": 60.5,
    "formGames": 2,
-   "dunne": 62
+   "dunne": 62,
+   "coverage": 1.0
   },
   {
    "id": 4278104,
@@ -2314,7 +2361,8 @@
    "signal": "HOLD",
    "form": 24.5,
    "formGames": 2,
-   "dunne": 37
+   "dunne": 37,
+   "coverage": 1.0
   },
   {
    "id": 4066328,
@@ -2362,7 +2410,8 @@
    "signal": "HOLD",
    "form": 36.0,
    "formGames": 2,
-   "dunne": 51
+   "dunne": 51,
+   "coverage": 1.0
   },
   {
    "id": 2595516,
@@ -2373,9 +2422,9 @@
    "mpg": 29.2,
    "injury": "ACTIVE",
    "current": 29.8,
-   "currentRank": 112,
+   "currentRank": 111,
    "projected": 30.7,
-   "projectedRank": 112,
+   "projectedRank": 111,
    "manual": false,
    "age": 33,
    "missed": 0,
@@ -2410,7 +2459,8 @@
    "signal": "HOLD",
    "form": 26.0,
    "formGames": 3,
-   "dunne": 81
+   "dunne": 81,
+   "coverage": 1.0
   },
   {
    "id": 4066383,
@@ -2458,7 +2508,8 @@
    "signal": "RIDE",
    "form": 48.7,
    "formGames": 3,
-   "dunne": 66
+   "dunne": 66,
+   "coverage": 1.0
   },
   {
    "id": 4395651,
@@ -2469,7 +2520,7 @@
    "mpg": 25.5,
    "injury": "OUT",
    "current": 29.5,
-   "currentRank": 113,
+   "currentRank": 112,
    "projected": 35.0,
    "projectedRank": 81,
    "manual": true,
@@ -2506,7 +2557,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 76
+   "dunne": 76,
+   "coverage": 0.9
   },
   {
    "id": 2490149,
@@ -2517,9 +2569,9 @@
    "mpg": 25.8,
    "injury": "ACTIVE",
    "current": 28.7,
-   "currentRank": 116,
+   "currentRank": 115,
    "projected": 29.5,
-   "projectedRank": 120,
+   "projectedRank": 119,
    "manual": false,
    "age": 35,
    "missed": 0,
@@ -2554,7 +2606,8 @@
    "signal": "HOLD",
    "form": null,
    "formGames": 1,
-   "dunne": 120
+   "dunne": 120,
+   "coverage": 1.0
   },
   {
    "id": 4397002,
@@ -2602,7 +2655,8 @@
    "signal": "HOLD",
    "form": 37.0,
    "formGames": 3,
-   "dunne": 117
+   "dunne": 117,
+   "coverage": 1.0
   },
   {
    "id": 4433249,
@@ -2650,7 +2704,8 @@
    "signal": "HOLD",
    "form": null,
    "formGames": 1,
-   "dunne": 93
+   "dunne": 93,
+   "coverage": 0.92
   },
   {
    "id": 4701230,
@@ -2698,7 +2753,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 10
+   "dunne": 10,
+   "coverage": 1.0
   },
   {
    "id": 4431678,
@@ -2746,7 +2802,8 @@
    "signal": "HOLD",
    "form": 64.0,
    "formGames": 4,
-   "dunne": 6
+   "dunne": 6,
+   "coverage": 1.0
   },
   {
    "id": 3936299,
@@ -2794,7 +2851,8 @@
    "signal": "HOLD",
    "form": 55.3,
    "formGames": 3,
-   "dunne": 18
+   "dunne": 18,
+   "coverage": 1.0
   },
   {
    "id": 3975,
@@ -2842,7 +2900,8 @@
    "signal": "MISSING GAMES (void)",
    "form": 38.5,
    "formGames": 2,
-   "dunne": 40
+   "dunne": 40,
+   "coverage": 1.0
   },
   {
    "id": 4066320,
@@ -2890,7 +2949,8 @@
    "signal": "HOLD",
    "form": 28.7,
    "formGames": 3,
-   "dunne": 75
+   "dunne": 75,
+   "coverage": 1.0
   },
   {
    "id": 4869342,
@@ -2938,7 +2998,8 @@
    "signal": "RIDE",
    "form": 62.3,
    "formGames": 3,
-   "dunne": 44
+   "dunne": 44,
+   "coverage": 1.0
   },
   {
    "id": 4395628,
@@ -2986,7 +3047,8 @@
    "signal": "HOLD",
    "form": 26.0,
    "formGames": 3,
-   "dunne": 29
+   "dunne": 29,
+   "coverage": 1.0
   },
   {
    "id": 5105565,
@@ -3034,7 +3096,8 @@
    "signal": "RIDE",
    "form": 52.3,
    "formGames": 3,
-   "dunne": 49
+   "dunne": 49,
+   "coverage": 1.0
   },
   {
    "id": 5095151,
@@ -3045,7 +3108,7 @@
    "mpg": 28.5,
    "injury": "ACTIVE",
    "current": 30.5,
-   "currentRank": 110,
+   "currentRank": 109,
    "projected": 35.0,
    "projectedRank": 82,
    "manual": true,
@@ -3058,12 +3121,12 @@
    "form7": {
     "avg": 12.7,
     "games": 3,
-    "rank": 105,
+    "rank": 104,
     "vsProj": -22.3,
     "mpg": 21.0,
     "usg": 24.7,
-    "signal": "FADE (minutes)",
-    "sigWhy": null,
+    "signal": "THIN DATA (void)",
+    "sigWhy": "Three games back from hand surgery on a minutes cap \u2014 21 a game against 33 before. Touches are UP (usage 24.7). A cap is not a demotion; no role to read yet.",
     "thin": false
    },
    "form14": {
@@ -3073,16 +3136,66 @@
     "vsProj": -22.3,
     "mpg": 21.0,
     "usg": 24.7,
-    "signal": "FADE (minutes)",
+    "signal": "THIN DATA (void)",
+    "sigWhy": "Three games back from hand surgery on a minutes cap \u2014 21 a game against 33 before. Touches are UP (usage 24.7). A cap is not a demotion; no role to read yet.",
+    "thin": false
+   },
+   "sigWhy": "Three games back from hand surgery on a minutes cap \u2014 21 a game against 33 before. Touches are UP (usage 24.7). A cap is not a demotion; no role to read yet.",
+   "signalThin": false,
+   "signal": "THIN DATA (void)",
+   "form": 12.7,
+   "formGames": 3,
+   "dunne": 42,
+   "coverage": 1.0
+  },
+  {
+   "id": 4066354,
+   "name": "Payton Pritchard",
+   "team": "Top G",
+   "mine": false,
+   "gp": 24,
+   "mpg": 28.3,
+   "injury": "ACTIVE",
+   "current": 28.0,
+   "currentRank": 121,
+   "projected": 29.0,
+   "projectedRank": 122,
+   "manual": true,
+   "age": 28,
+   "missed": 0,
+   "prone": null,
+   "rested": null,
+   "smallSample": false,
+   "noProj": false,
+   "form7": {
+    "avg": null,
+    "games": 0,
+    "rank": null,
+    "vsProj": null,
+    "mpg": null,
+    "usg": null,
+    "signal": "HOLD",
+    "sigWhy": null,
+    "thin": true
+   },
+   "form14": {
+    "avg": 26.0,
+    "games": 3,
+    "rank": 103,
+    "vsProj": -3.0,
+    "mpg": 30.7,
+    "usg": 21.2,
+    "signal": "THIN DATA (void)",
     "sigWhy": null,
     "thin": false
    },
    "sigWhy": null,
-   "signalThin": false,
-   "signal": "FADE (minutes)",
-   "form": 12.7,
-   "formGames": 3,
-   "dunne": 42
+   "signalThin": true,
+   "signal": "HOLD",
+   "form": null,
+   "formGames": 0,
+   "dunne": 99,
+   "coverage": 0.96
   },
   {
    "id": 5105623,
@@ -3093,7 +3206,7 @@
    "mpg": 24.0,
    "injury": "ACTIVE",
    "current": 32.9,
-   "currentRank": 92,
+   "currentRank": 91,
    "projected": 33.7,
    "projectedRank": 91,
    "manual": false,
@@ -3130,7 +3243,8 @@
    "signal": "HOLD",
    "form": 33.5,
    "formGames": 2,
-   "dunne": 110
+   "dunne": 110,
+   "coverage": 0.59
   },
   {
    "id": 3064290,
@@ -3165,7 +3279,7 @@
    "form14": {
     "avg": 25.8,
     "games": 5,
-    "rank": 103,
+    "rank": 104,
     "vsProj": -0.7,
     "mpg": 27.2,
     "usg": 27.8,
@@ -3178,7 +3292,8 @@
    "signal": "HOLD",
    "form": 27.7,
    "formGames": 3,
-   "dunne": 133
+   "dunne": 133,
+   "coverage": 0.46
   },
   {
    "id": 3147657,
@@ -3189,7 +3304,7 @@
    "mpg": 30.7,
    "injury": "ACTIVE",
    "current": 28.3,
-   "currentRank": 119,
+   "currentRank": 118,
    "projected": 28.9,
    "projectedRank": 124,
    "manual": false,
@@ -3226,7 +3341,8 @@
    "signal": "HOLD",
    "form": 25.7,
    "formGames": 3,
-   "dunne": 124
+   "dunne": 124,
+   "coverage": 1.0
   },
   {
    "id": 5104157,
@@ -3274,7 +3390,8 @@
    "signal": "HOLD",
    "form": 65.0,
    "formGames": 2,
-   "dunne": 2
+   "dunne": 2,
+   "coverage": 1.0
   },
   {
    "id": 4684740,
@@ -3322,7 +3439,8 @@
    "signal": "HOLD",
    "form": 38.3,
    "formGames": 3,
-   "dunne": 16
+   "dunne": 16,
+   "coverage": 1.0
   },
   {
    "id": 6583,
@@ -3370,7 +3488,8 @@
    "signal": "RIDE",
    "form": null,
    "formGames": 1,
-   "dunne": 28
+   "dunne": 28,
+   "coverage": 1.0
   },
   {
    "id": 3907497,
@@ -3388,7 +3507,7 @@
    "age": 30,
    "missed": 0,
    "prone": "Averaged 41 games a season (2023-24 78, 2024-25 31, 2025-26 14).",
-   "rested": "Requested a trade \u2014 out until he finds a new team.",
+   "rested": null,
    "smallSample": false,
    "noProj": false,
    "form7": {
@@ -3418,7 +3537,8 @@
    "signal": "FADE (minutes)",
    "form": 26.7,
    "formGames": 3,
-   "dunne": 33
+   "dunne": 33,
+   "coverage": 1.0
   },
   {
    "id": 4433287,
@@ -3466,7 +3586,8 @@
    "signal": "BUY LOW",
    "form": 41.7,
    "formGames": 3,
-   "dunne": 13
+   "dunne": 13,
+   "coverage": 1.0
   },
   {
    "id": 4251,
@@ -3514,7 +3635,8 @@
    "signal": "HOLD",
    "form": 41.7,
    "formGames": 3,
-   "dunne": 84
+   "dunne": 84,
+   "coverage": 1.0
   },
   {
    "id": 4711294,
@@ -3525,9 +3647,9 @@
    "mpg": 28.2,
    "injury": "ACTIVE",
    "current": 29.3,
-   "currentRank": 114,
+   "currentRank": 113,
    "projected": 32.0,
-   "projectedRank": 107,
+   "projectedRank": 106,
    "manual": true,
    "age": 22,
    "missed": 0,
@@ -3542,8 +3664,8 @@
     "vsProj": -0.7,
     "mpg": 29.3,
     "usg": 22.5,
-    "signal": "FADE (usage)",
-    "sigWhy": "Lowering role.",
+    "signal": "HOLD",
+    "sigWhy": null,
     "thin": false
    },
    "form14": {
@@ -3553,16 +3675,17 @@
     "vsProj": -2.1,
     "mpg": 27.3,
     "usg": 22.8,
-    "signal": "FADE (usage)",
-    "sigWhy": "Lowering role.",
+    "signal": "HOLD",
+    "sigWhy": null,
     "thin": false
    },
-   "sigWhy": "Lowering role.",
+   "sigWhy": null,
    "signalThin": false,
-   "signal": "FADE (usage)",
+   "signal": "HOLD",
    "form": 31.3,
    "formGames": 3,
-   "dunne": 111
+   "dunne": 111,
+   "coverage": 1.0
   },
   {
    "id": 4903027,
@@ -3610,7 +3733,8 @@
    "signal": "RIDE",
    "form": 28.7,
    "formGames": 3,
-   "dunne": 57
+   "dunne": 57,
+   "coverage": 1.0
   },
   {
    "id": 4600663,
@@ -3658,7 +3782,8 @@
    "signal": "FADE (minutes)",
    "form": 31.3,
    "formGames": 3,
-   "dunne": 106
+   "dunne": 106,
+   "coverage": 1.0
   },
   {
    "id": 3032977,
@@ -3706,7 +3831,8 @@
    "signal": "HOLD",
    "form": 35.7,
    "formGames": 3,
-   "dunne": 4
+   "dunne": 4,
+   "coverage": 1.0
   },
   {
    "id": 3064440,
@@ -3717,7 +3843,7 @@
    "mpg": 31.5,
    "injury": "ACTIVE",
    "current": 32.9,
-   "currentRank": 93,
+   "currentRank": 92,
    "projected": 33.5,
    "projectedRank": 94,
    "manual": true,
@@ -3754,7 +3880,8 @@
    "signal": "HOLD",
    "form": 21.0,
    "formGames": 2,
-   "dunne": 97
+   "dunne": 97,
+   "coverage": 1.0
   },
   {
    "id": 5093267,
@@ -3767,7 +3894,7 @@
    "current": 34.3,
    "currentRank": 80,
    "projected": 30.0,
-   "projectedRank": 117,
+   "projectedRank": 116,
    "manual": true,
    "age": 21,
    "missed": 0,
@@ -3802,7 +3929,8 @@
    "signal": "RIDE",
    "form": 43.3,
    "formGames": 3,
-   "dunne": 139
+   "dunne": 139,
+   "coverage": 0.96
   },
   {
    "id": 4065648,
@@ -3850,7 +3978,8 @@
    "signal": "HOLD",
    "form": 52.3,
    "formGames": 3,
-   "dunne": 7
+   "dunne": 7,
+   "coverage": 1.0
   },
   {
    "id": 3908809,
@@ -3898,7 +4027,8 @@
    "signal": "HOLD",
    "form": 50.0,
    "formGames": 2,
-   "dunne": 24
+   "dunne": 24,
+   "coverage": 1.0
   },
   {
    "id": 3992,
@@ -3946,7 +4076,8 @@
    "signal": "RIDE",
    "form": 47.0,
    "formGames": 2,
-   "dunne": 65
+   "dunne": 65,
+   "coverage": 1.0
   },
   {
    "id": 4683021,
@@ -3994,7 +4125,8 @@
    "signal": "HOLD",
    "form": 34.7,
    "formGames": 3,
-   "dunne": 53
+   "dunne": 53,
+   "coverage": 1.0
   },
   {
    "id": 5061575,
@@ -4007,7 +4139,7 @@
    "current": -1.0,
    "currentRank": 133,
    "projected": 29.5,
-   "projectedRank": 121,
+   "projectedRank": 120,
    "manual": false,
    "age": 21,
    "missed": 12,
@@ -4042,7 +4174,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 69
+   "dunne": 69,
+   "coverage": 1.0
   },
   {
    "id": 4432573,
@@ -4090,7 +4223,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 46
+   "dunne": 46,
+   "coverage": 1.0
   },
   {
    "id": 3913176,
@@ -4103,7 +4237,7 @@
    "current": 27.5,
    "currentRank": 122,
    "projected": 30.2,
-   "projectedRank": 115,
+   "projectedRank": 114,
    "manual": false,
    "age": 29,
    "missed": 0,
@@ -4138,7 +4272,8 @@
    "signal": "HOLD",
    "form": 25.0,
    "formGames": 2,
-   "dunne": 115
+   "dunne": 115,
+   "coverage": 1.0
   },
   {
    "id": 5142718,
@@ -4149,9 +4284,9 @@
    "mpg": 34.3,
    "injury": "ACTIVE",
    "current": 32.2,
-   "currentRank": 100,
+   "currentRank": 99,
    "projected": 32.3,
-   "projectedRank": 102,
+   "projectedRank": 101,
    "manual": false,
    "age": 19,
    "missed": 0,
@@ -4186,7 +4321,8 @@
    "signal": "HOLD",
    "form": 28.3,
    "formGames": 3,
-   "dunne": 118
+   "dunne": 118,
+   "coverage": 1.0
   },
   {
    "id": 4279888,
@@ -4234,7 +4370,8 @@
    "signal": "HOLD",
    "form": 38.0,
    "formGames": 3,
-   "dunne": 147
+   "dunne": 147,
+   "coverage": 1.0
   },
   {
    "id": 4684742,
@@ -4282,7 +4419,8 @@
    "signal": "RIDE",
    "form": 45.0,
    "formGames": 3,
-   "dunne": 94
+   "dunne": 94,
+   "coverage": 1.0
   },
   {
    "id": 4432639,
@@ -4330,7 +4468,8 @@
    "signal": "HOLD",
    "form": 34.7,
    "formGames": 3,
-   "dunne": 85
+   "dunne": 85,
+   "coverage": 1.0
   },
   {
    "id": 5175737,
@@ -4378,7 +4517,8 @@
    "signal": "HOLD",
    "form": 41.2,
    "formGames": 4,
-   "dunne": 43
+   "dunne": 43,
+   "coverage": 1.0
   },
   {
    "id": 4277847,
@@ -4389,9 +4529,9 @@
    "mpg": 31.5,
    "injury": "ACTIVE",
    "current": 31.9,
-   "currentRank": 102,
+   "currentRank": 101,
    "projected": 30.7,
-   "projectedRank": 113,
+   "projectedRank": 112,
    "manual": false,
    "age": 27,
    "missed": 0,
@@ -4426,7 +4566,8 @@
    "signal": "HOLD",
    "form": 33.3,
    "formGames": 3,
-   "dunne": 92
+   "dunne": 92,
+   "coverage": 0.81
   },
   {
    "id": 4432166,
@@ -4474,7 +4615,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 9
+   "dunne": 9,
+   "coverage": 1.0
   },
   {
    "id": 3155942,
@@ -4522,7 +4664,8 @@
    "signal": "HOLD",
    "form": 43.5,
    "formGames": 2,
-   "dunne": 12
+   "dunne": 12,
+   "coverage": 1.0
   },
   {
    "id": 4277905,
@@ -4570,7 +4713,8 @@
    "signal": "HOLD",
    "form": 47.7,
    "formGames": 3,
-   "dunne": 20
+   "dunne": 20,
+   "coverage": 1.0
   },
   {
    "id": 4066457,
@@ -4618,7 +4762,8 @@
    "signal": "HOLD",
    "form": 44.3,
    "formGames": 3,
-   "dunne": 23
+   "dunne": 23,
+   "coverage": 1.0
   },
   {
    "id": 4845367,
@@ -4666,7 +4811,8 @@
    "signal": "HOLD",
    "form": 35.0,
    "formGames": 3,
-   "dunne": 71
+   "dunne": 71,
+   "coverage": 1.0
   },
   {
    "id": 4396971,
@@ -4714,7 +4860,8 @@
    "signal": "HOLD",
    "form": 62.5,
    "formGames": 2,
-   "dunne": 45
+   "dunne": 45,
+   "coverage": 1.0
   },
   {
    "id": 4433627,
@@ -4762,7 +4909,8 @@
    "signal": "HOLD",
    "form": 37.3,
    "formGames": 3,
-   "dunne": 54
+   "dunne": 54,
+   "coverage": 1.0
   },
   {
    "id": 4065733,
@@ -4810,7 +4958,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 56
+   "dunne": 56,
+   "coverage": 1.0
   },
   {
    "id": 5160992,
@@ -4821,7 +4970,7 @@
    "mpg": 27.0,
    "injury": "ACTIVE",
    "current": 31.1,
-   "currentRank": 106,
+   "currentRank": 105,
    "projected": 34.5,
    "projectedRank": 86,
    "manual": true,
@@ -4858,7 +5007,8 @@
    "signal": "HOLD",
    "form": 47.3,
    "formGames": 3,
-   "dunne": 100
+   "dunne": 100,
+   "coverage": 1.0
   },
   {
    "id": 4709138,
@@ -4906,7 +5056,8 @@
    "signal": "HOLD",
    "form": 35.0,
    "formGames": 4,
-   "dunne": 95
+   "dunne": 95,
+   "coverage": 1.0
   },
   {
    "id": 4869780,
@@ -4917,9 +5068,9 @@
    "mpg": 21.5,
    "injury": "ACTIVE",
    "current": 28.9,
-   "currentRank": 115,
+   "currentRank": 114,
    "projected": 29.2,
-   "projectedRank": 122,
+   "projectedRank": 121,
    "manual": false,
    "age": 21,
    "missed": 0,
@@ -4941,7 +5092,7 @@
    "form14": {
     "avg": 25.1,
     "games": 7,
-    "rank": 104,
+    "rank": 105,
     "vsProj": -4.0,
     "mpg": 19.6,
     "usg": 20.3,
@@ -4954,7 +5105,8 @@
    "signal": "HOLD",
    "form": 29.0,
    "formGames": 3,
-   "dunne": 90
+   "dunne": 90,
+   "coverage": 1.0
   },
   {
    "id": 5174563,
@@ -5002,7 +5154,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 130
+   "dunne": 130,
+   "coverage": 0.84
   },
   {
    "id": 4576087,
@@ -5050,7 +5203,8 @@
    "signal": "HOLD",
    "form": 24.5,
    "formGames": 2,
-   "dunne": 121
+   "dunne": 121,
+   "coverage": 0.86
   },
   {
    "id": 4432816,
@@ -5098,7 +5252,8 @@
    "signal": "HOLD",
    "form": 30.7,
    "formGames": 3,
-   "dunne": 50
+   "dunne": 50,
+   "coverage": 1.0
   },
   {
    "id": 3136193,
@@ -5146,7 +5301,8 @@
    "signal": "HOLD",
    "form": 51.0,
    "formGames": 3,
-   "dunne": 39
+   "dunne": 39,
+   "coverage": 1.0
   },
   {
    "id": 4396907,
@@ -5194,7 +5350,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 74
+   "dunne": 74,
+   "coverage": 1.0
   },
   {
    "id": 6606,
@@ -5242,7 +5399,8 @@
    "signal": "FADE (washed)",
    "form": null,
    "formGames": 1,
-   "dunne": 77
+   "dunne": 77,
+   "coverage": 1.0
   },
   {
    "id": 4277961,
@@ -5290,7 +5448,8 @@
    "signal": "FADE (minutes)",
    "form": 22.7,
    "formGames": 3,
-   "dunne": 150
+   "dunne": 150,
+   "coverage": 1.0
   },
   {
    "id": 2991230,
@@ -5301,7 +5460,7 @@
    "mpg": 29.6,
    "injury": "DAY_TO_DAY",
    "current": 32.9,
-   "currentRank": 94,
+   "currentRank": 93,
    "projected": 34.5,
    "projectedRank": 87,
    "manual": true,
@@ -5314,7 +5473,7 @@
    "form7": {
     "avg": 18.0,
     "games": 2,
-    "rank": 103,
+    "rank": 102,
     "vsProj": -16.5,
     "mpg": 30.5,
     "usg": 15.1,
@@ -5338,7 +5497,8 @@
    "signal": "HOLD",
    "form": 18.0,
    "formGames": 2,
-   "dunne": 123
+   "dunne": 123,
+   "coverage": 1.0
   },
   {
    "id": 6430,
@@ -5386,7 +5546,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 200
+   "dunne": 200,
+   "coverage": null
   },
   {
    "id": 5142620,
@@ -5434,7 +5595,8 @@
    "signal": "HOLD",
    "form": 35.0,
    "formGames": 2,
-   "dunne": 41
+   "dunne": 41,
+   "coverage": 1.0
   },
   {
    "id": 4396993,
@@ -5482,7 +5644,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 68
+   "dunne": 68,
+   "coverage": 1.0
   },
   {
    "id": 4066336,
@@ -5530,7 +5693,8 @@
    "signal": "HOLD",
    "form": 45.0,
    "formGames": 3,
-   "dunne": 30
+   "dunne": 30,
+   "coverage": 1.0
   },
   {
    "id": 3136195,
@@ -5578,7 +5742,8 @@
    "signal": "HOLD",
    "form": 53.3,
    "formGames": 3,
-   "dunne": 15
+   "dunne": 15,
+   "coverage": 1.0
   },
   {
    "id": 4871145,
@@ -5626,7 +5791,8 @@
    "signal": "HOLD",
    "form": 34.0,
    "formGames": 3,
-   "dunne": 47
+   "dunne": 47,
+   "coverage": 1.0
   },
   {
    "id": 4873138,
@@ -5637,9 +5803,9 @@
    "mpg": 30.8,
    "injury": "ACTIVE",
    "current": 32.6,
-   "currentRank": 96,
+   "currentRank": 95,
    "projected": 31.7,
-   "projectedRank": 109,
+   "projectedRank": 108,
    "manual": false,
    "age": 20,
    "missed": 0,
@@ -5674,7 +5840,8 @@
    "signal": "HOLD",
    "form": 33.7,
    "formGames": 3,
-   "dunne": 128
+   "dunne": 128,
+   "coverage": 0.82
   },
   {
    "id": 4431767,
@@ -5685,9 +5852,9 @@
    "mpg": 31.6,
    "injury": "ACTIVE",
    "current": 30.7,
-   "currentRank": 108,
+   "currentRank": 107,
    "projected": 29.5,
-   "projectedRank": 119,
+   "projectedRank": 118,
    "manual": false,
    "age": 25,
    "missed": 0,
@@ -5722,7 +5889,8 @@
    "signal": "HOLD",
    "form": 34.0,
    "formGames": 3,
-   "dunne": 127
+   "dunne": 127,
+   "coverage": 0.77
   },
   {
    "id": 5144091,
@@ -5733,9 +5901,9 @@
    "mpg": 31.1,
    "injury": "ACTIVE",
    "current": 31.8,
-   "currentRank": 103,
+   "currentRank": 102,
    "projected": 32.0,
-   "projectedRank": 108,
+   "projectedRank": 107,
    "manual": true,
    "age": 20,
    "missed": 0,
@@ -5770,55 +5938,8 @@
    "signal": "HOLD",
    "form": 22.0,
    "formGames": 3,
-   "dunne": 108
-  },
-  {
-   "id": 4278049,
-   "name": "Daniel Gafford",
-   "team": "Top G",
-   "mine": false,
-   "gp": 31,
-   "mpg": 25.2,
-   "injury": "ACTIVE",
-   "current": 33.1,
-   "currentRank": 91,
-   "projected": 32.6,
-   "projectedRank": 99,
-   "manual": false,
-   "age": null,
-   "missed": 0,
-   "prone": null,
-   "rested": null,
-   "smallSample": false,
-   "noProj": false,
-   "form7": {
-    "avg": 20.5,
-    "games": 2,
-    "rank": 101,
-    "vsProj": -12.1,
-    "mpg": 33.0,
-    "usg": 14.1,
-    "signal": "HOLD",
-    "sigWhy": null,
-    "thin": false
-   },
-   "form14": {
-    "avg": 24.8,
-    "games": 5,
-    "rank": 105,
-    "vsProj": -7.8,
-    "mpg": 29.4,
-    "usg": 15.2,
-    "signal": "HOLD",
-    "sigWhy": null,
-    "thin": false
-   },
-   "sigWhy": null,
-   "signalThin": false,
-   "signal": "HOLD",
-   "form": 20.5,
-   "formGames": 2,
-   "dunne": 131
+   "dunne": 108,
+   "coverage": 0.63
   },
   {
    "id": 5107199,
@@ -5829,9 +5950,9 @@
    "mpg": 31.5,
    "injury": "ACTIVE",
    "current": 31.5,
-   "currentRank": 104,
+   "currentRank": 103,
    "projected": 31.5,
-   "projectedRank": 110,
+   "projectedRank": 109,
    "manual": false,
    "age": 25,
    "missed": 0,
@@ -5866,7 +5987,8 @@
    "signal": "HOLD",
    "form": 30.7,
    "formGames": 3,
-   "dunne": 188
+   "dunne": 188,
+   "coverage": 0.58
   },
   {
    "id": 4397189,
@@ -5879,7 +6001,7 @@
    "current": 34.5,
    "currentRank": 79,
    "projected": 32.3,
-   "projectedRank": 100,
+   "projectedRank": 99,
    "manual": false,
    "age": 26,
    "missed": 0,
@@ -5914,7 +6036,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 172
+   "dunne": 172,
+   "coverage": 0.62
   },
   {
    "id": 3134908,
@@ -5925,9 +6048,9 @@
    "mpg": 26.1,
    "injury": "ACTIVE",
    "current": 32.2,
-   "currentRank": 101,
+   "currentRank": 100,
    "projected": 32.3,
-   "projectedRank": 101,
+   "projectedRank": 100,
    "manual": false,
    "age": null,
    "missed": 0,
@@ -5962,7 +6085,8 @@
    "signal": "HOLD",
    "form": null,
    "formGames": 1,
-   "dunne": 160
+   "dunne": 160,
+   "coverage": 0.39
   },
   {
    "id": 4432194,
@@ -6010,7 +6134,8 @@
    "signal": "HOLD",
    "form": 35.0,
    "formGames": 3,
-   "dunne": 109
+   "dunne": 109,
+   "coverage": 0.66
   },
   {
    "id": 4433083,
@@ -6058,7 +6183,8 @@
    "signal": "HOLD",
    "form": 41.3,
    "formGames": 3,
-   "dunne": null
+   "dunne": null,
+   "coverage": 0.54
   },
   {
    "id": 5174983,
@@ -6106,7 +6232,8 @@
    "signal": "HOLD",
    "form": 38.3,
    "formGames": 3,
-   "dunne": null
+   "dunne": null,
+   "coverage": 0.39
   },
   {
    "id": 4395630,
@@ -6117,9 +6244,9 @@
    "mpg": 31.5,
    "injury": "ACTIVE",
    "current": 31.1,
-   "currentRank": 107,
+   "currentRank": 106,
    "projected": 30.3,
-   "projectedRank": 114,
+   "projectedRank": 113,
    "manual": false,
    "age": null,
    "missed": 0,
@@ -6154,7 +6281,8 @@
    "signal": "HOLD",
    "form": 31.0,
    "formGames": 3,
-   "dunne": 126
+   "dunne": 126,
+   "coverage": 0.41
   },
   {
    "id": 4066648,
@@ -6165,7 +6293,7 @@
    "mpg": 29.5,
    "injury": "OUT",
    "current": 28.1,
-   "currentRank": 121,
+   "currentRank": 120,
    "projected": 27.2,
    "projectedRank": 127,
    "manual": false,
@@ -6202,7 +6330,8 @@
    "signal": "INJURED (void)",
    "form": null,
    "formGames": 0,
-   "dunne": 113
+   "dunne": 113,
+   "coverage": 0.16
   },
   {
    "id": 4870562,
@@ -6250,7 +6379,8 @@
    "signal": "HOLD",
    "form": 30.0,
    "formGames": 4,
-   "dunne": null
+   "dunne": null,
+   "coverage": 0.69
   },
   {
    "id": 5101761,
@@ -6298,7 +6428,8 @@
    "signal": "HOLD",
    "form": 23.7,
    "formGames": 3,
-   "dunne": null
+   "dunne": null,
+   "coverage": 0.32
   },
   {
    "id": 5149077,
@@ -6346,7 +6477,8 @@
    "signal": "HOLD",
    "form": 38.3,
    "formGames": 3,
-   "dunne": null
+   "dunne": null,
+   "coverage": 0.29
   },
   {
    "id": 3934673,
@@ -6357,7 +6489,7 @@
    "mpg": 22.5,
    "injury": "ACTIVE",
    "current": 28.5,
-   "currentRank": 118,
+   "currentRank": 117,
    "projected": 24.4,
    "projectedRank": 133,
    "manual": false,
@@ -6394,7 +6526,8 @@
    "signal": "THIN DATA (void)",
    "form": null,
    "formGames": 1,
-   "dunne": null
+   "dunne": null,
+   "coverage": 0.5
   }
  ]
 }

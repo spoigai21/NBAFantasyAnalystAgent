@@ -93,9 +93,15 @@ INJURY_PRONE = {
 #     as he missed back to backs."
 #   Dejounte Murray — user, 15 Nov 2026: "for dejounte hes not injured say like requested
 #     a trade and out until finds a new team in description."
+#   ⚠ Dejounte Murray's entry — "Requested a trade — out until he finds a new team" —
+#     was REMOVED 31 Dec 2026 at the user's request. It was true when he wrote it on
+#     15 Nov; he has since been traded to Phoenix and has played every Phoenix game, so
+#     the card was showing a resolved situation as a live one. His injury-prone line is
+#     computed from games missed and is unaffected, which is why only the trade sentence
+#     went. **An entry here is a snapshot of a situation, not a standing fact — re-read
+#     this dict whenever a player changes teams.**
 NOT_INJURED = {
     "Joel Embiid": "Missing back-to-backs by design, not injured.",
-    "Dejounte Murray": "Requested a trade — out until he finds a new team.",
 }
 
 # Backwards-compatible alias; the old name said REST and the list is broader than that.
@@ -111,9 +117,33 @@ REST_NOT_INJURED = NOT_INJURED
 #     is actually being taken away from him.
 #   Matas Buzelis — user, 15 Nov 2026: "for matas update his projection to 34 and say
 #     its a lowering role and mark as Fade."
+#   ⚠ Matas Buzelis — ENTRY REMOVED 31 Dec 2026, and the removal is the lesson.
+#     The 15 Nov pin said "Lowering role" and FADE (usage). It was true then. It stopped
+#     being true and THE PIN DID NOT NOTICE, because a pinned label does not re-measure.
+#     User, 31 Dec 2026: "matas usage has been up in the last 14. he has been 22.8 percent
+#     which is pretty good." He is right — 14-day usage 22.8 at a ratio of 1.02, i.e. he is
+#     getting exactly the share he was projected to get, which is the OPPOSITE of the gate
+#     FADE (usage) fires on (below 0.90). This is the failure the Anthony Davis note below
+#     predicted in the other direction: "A pinned RIDE would survive a real decline." A
+#     pinned FADE survived a real recovery. **Prefer removing an override to re-pinning a
+#     new one — the computed label moves on its own, a pin never does.**
+#     What the user flags INSTEAD is forward-looking and not a signal at all: Caleb Wilson
+#     taking the role back once he is healthy. That belongs in the watchlist, not here.
+#   ⚠ Caleb Wilson — user, 31 Dec 2026: "caleb wilson came back from injury right so
+#     minutes are low so dont put fade the label is not accurate. his usage is strong
+#     after all." Correct, and this is rule 32's managed-return hole for the THIRD time
+#     (Edey, Dejounte, now Wilson). He computed FADE (minutes) off a minutes ratio of
+#     0.65 — but he has played THREE games since returning from hand surgery (22, 19, 22
+#     minutes) and his USAGE IS UP, 24.7 at a ratio of 1.08. Lloyd, 30 Dec: "for a guy
+#     that was getting 33 minutes every single night that hand surgery means he can only
+#     play 20." Low minutes with rising touches on a post-surgery return is a cap, not a
+#     demotion, and there is no role to read yet — so this is a void, not a verdict.
 SIGNAL_OVERRIDE = {
     "Luka Doncic": ("RIDE", "Minutes are not actually down — the projected mpg was high."),
-    "Matas Buzelis": ("FADE (usage)", "Lowering role."),
+    "Caleb Wilson": ("THIN DATA (void)", "Three games back from hand surgery on a minutes "
+                                         "cap — 21 a game against 33 before. Touches are "
+                                         "UP (usage 24.7). A cap is not a demotion; no "
+                                         "role to read yet."),
     # user, 15 Nov 2026: "put brandon miller as a buy low saying he is shooting terribly
     # low shooting percentages hes in a slump". Backed by the log: 34.5% FG and 26.0%
     # from three over his last 10, on 19.4 attempts a game — the volume is intact and the

@@ -315,9 +315,28 @@ function showPlayer(p) {
   // The line flips to whichever window is NOT the one being ranked on, so both are always
   // visible and switching the toggle never makes a number disappear.
   el("d-other-win-label").textContent = w14on ? "Season" : "Last 14 days";
+  // ⚠ "22.0 over 3" read as a fraction or a ratio -- user, 31 Dec 2026: "what is last 14
+  // days 22 over 3 what does that even mena ?" It meant 22.0 fantasy points per game
+  // across 3 games. Say the unit instead of implying it.
+  // AND THE COUNT ITSELF CAN BE WRONG, which is the worse half: grade.py only grades
+  // games played while a player sat on a roster in THIS league, so a mid-season pickup's
+  // window is built on a SUBSET of the games he played. Fears showed "3" on a fortnight
+  // in which he played SEVEN, and the four missing ones included a 6-steal, 52-point
+  // night -- the card read 22.0 where the true figure was 28.6. `coverage` is graded
+  // games over his real season GP, so anything under ~0.85 gets a visible warning
+  // rather than a confident wrong number. Remove this once grade.py backfills
+  // pre-roster games (the open defect in CLAUDE.md rule 27).
+  const thinCover = p.coverage !== null && p.coverage !== undefined && p.coverage < 0.85;
   el("d-form14").textContent = w14on
-    ? `${fmt1(p.current)} over ${p.gp}`
-    : (pf14.avg !== null && pf14.avg !== undefined ? `${fmt1(pf14.avg)} over ${pf14.games}` : "—");
+    ? `${fmt1(p.current)} fpts · ${p.gp} games`
+    : (pf14.avg !== null && pf14.avg !== undefined
+        ? `${fmt1(pf14.avg)} fpts · ${pf14.games} games${thinCover ? " ⚠" : ""}`
+        : "—");
+  el("d-form14").title = thinCover
+    ? `⚠ Only ${Math.round(p.coverage * 100)}% of his games are graded — he was not on a `
+      + `roster in this league for the rest, so this window is built on a subset and `
+      + `reads low. Check the public game log before trusting it.`
+    : "Fantasy points per game, and the number of games behind it.";
   // ⚠ USAGE IS ALWAYS THE 14-DAY LEVEL, on both windows, and that is deliberate.
   // Asked for 28 Dec 2026. There is no season-long usage figure stored -- `usg` is
   // averaged out of game_grades over the form window -- so the season view shows the
