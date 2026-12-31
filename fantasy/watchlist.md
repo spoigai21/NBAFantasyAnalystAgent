@@ -1,3 +1,77 @@
+## 30 Dec 2026 — 29+30 Dec slates logged, board rebuilt, 6 projection flags
+
+**⚠⚠ LILLARD — THE IR SQUEEZE IS NO LONGER A TRIGGER, IT IS HAPPENING. DEADLINE 2 JAN.**
+ESPN tab, 30 Dec: Lillard carries **no injury badge at all** (Coby White still has the red
+`O`). He played 29 Dec and scored **45.0 fantasy points** — 26 min, 24 pts on 8-16 / 3-11
+from three / 5-5 from the line, 3 ast, 2 reb, 1 blk, 1 stl — **and it counted for nothing,
+because he was sitting on IR.** ESPN's note: *"cleared to return Tuesday from a 14-game
+absence due to a calf issue... operating under a minutes restriction, and he'll likely be
+eased into a more substantial workload."* So the 26 minutes are the floor, not the level.
+15 bodies, 13 active spots, one legitimate IR (White — groin, re-evaluated in two weeks).
+**Portland's next game is 2 Jan**, so nothing is lost before then, but a drop is forced by
+it. Adds budget reads **0/3** — no constraint there. *Trigger: decide before 2 Jan.*
+
+**DEJOUNTE — 35.0 IS THE WORST NUMBER ON MY BOARD. −12.9 OVER 14 DAYS.**
+7 games, 25.7 mpg, **22.1 fpts/g against a 35.0 projection**. Minutes ratio 0.79. 30 Dec:
+21 min, 9 FGA, 9 pts, **zero steals, zero blocks**, 14.0 fpts. **Blocks in December: none,
+in any game.** The Gillespie ankle that was protecting his minutes is gone — Gillespie went
+19/2/4 with three threes the same night, and Lloyd: *"he does belong on rosters as this mess
+just continues."* On Murray: *"I cannot believe how much this man has just forgotten how to
+play"*, *"Am I dropping him? No. But it's not looking good like at all."* He is 20+ games
+past the return, so the managed-return exception no longer voids the minutes axis — this is
+a plain fade. *Trigger: user's call on cutting 35.0 toward the low 20s.*
+
+**CMB — THE OVERRIDE IS NOW 22.5 POINTS LOW, AND IT IS POINTING THE WRONG WAY.**
+6 games, 29.8 mpg, **52.5 fpts/g against the 30.0 override**. Minutes ratio 1.30, usage 1.45.
+The projected list has him **#117 while the current list has him #80** — the forward number
+sits 37 spots *below* what he is already doing. 30 Dec: 31 min, 16/7/5 with a block, through
+early foul trouble. Lloyd gives the mechanism and the risk in one breath: *"this is being
+fueled by Barnes's absence. But how much of it? That's what I don't know"* and *"Does Murray
+Boils play 28 minutes as a bench player... Does CMBB go to a 23minute role?"* Barnes DNP
+again 30 Dec; re-evaluation was ~5 Jan. **This has now been flagged eight times.**
+*Trigger: Barnes's first two games back — 25+ min beside him raises it, under 20 vindicates 30.0.*
+
+**AMEN — 38 MINUTES AND 9 ATTEMPTS. RULE 31'S THIRD ROW, NOT A MINUTES STORY.**
+14-day: 33.3 mpg (ratio 0.91 — **fine**), **9.5 FGA/g**, usage **16.6** against a 20.0 league
+average, 31.5 fpts/g vs a 38.0 projection = −6.5. 30 Dec at GSW: **38 minutes, 9 attempts.**
+The +4 categories have emptied: last eight games **0/1/0/0/0/1/1/1 steals** and
+**1/0/1/0/1/0/0/0 blocks** — about 3.5 fantasy points a game from the two things this league
+pays most for. Lloyd, unprompted and the same night: *"The defensive stats have just
+completely gone"*, he *"continues to just somehow get worse."* Minutes are not the problem
+and no blowout explains it. *Trigger: two more games at 30+ minutes under 10 attempts.*
+
+**AD — TRADED TO GOLDEN STATE. 49.5 WAS EARNED IN WASHINGTON.**
+ESPN already lists him **GS** with a DTD badge. News column: *"the earliest Davis will make
+his Warriors' debut would be Saturday at home versus Brooklyn, as Washington and Golden State
+are still working on finalizing the blockbuster deal."* Golden State play **once** in the next
+four days — 2 Jan — so that is both his earliest debut and his only near-term game. He was
+Washington's first option at 54.5 current; on Golden State he shares a floor with Curry.
+Lloyd: *"The whole makeup, the whole lineup, the whole rotation of this team is going to be
+different the next time we see them on Saturday."* *Trigger: his first two Warriors games.*
+
+**EDEY — THE ATTEMPTS TRIGGER FIRED. THE MINUTES DID NOT.**
+The standing trigger was two more 9+ attempt games: **9 FGA on 27 Dec, 12 FGA on 29 Dec** —
+two in three games, against **one** such game in the whole season before 27 Dec. But 14-day
+minutes are **20.3** (ratio 0.77) and he is at 29.1 fpts/g against a 36.0 projection = −6.9.
+**This is the exact reverse of the 15 Dec measurement**, where the minutes cap lifted and the
+attempts stayed pinned at 6-8. Two caps, two clocks, and they have now each moved once while
+the other held. Memphis play **once** in the next four days (3 Jan). *Trigger: does a 9+
+attempt night ever arrive with 26+ minutes attached?*
+
+**PAUL GEORGE — LLOYD CALLS A DROP-OFF; THE ROLE SAYS OTHERWISE.**
+14-day: 31.7 mpg, 42.0 fpts/g vs a 39.0 projection, **minutes ratio 0.95 and usage 0.97, both
+intact**. Last three: **30 / 66 / 48** on 22 / 16 / 15 attempts. Lloyd: *"There is going to be
+a drop off absolutely from this level."* That is a regression call on a hot stretch, not a role
+call, and our 25 Dec note already showed his minutes track the **game margin** on a 21-8 Boston
+team. 39.0 looks right. No change.
+
+**Logged:** 29 Dec (9 games, 66 rows) and 30 Dec (6 games, 40 rows) — game-log 1838 → 1944.
+`grade.py --final`: **3499/3499 lines, team context for 180 players, nothing skipped.**
+`rankings.py`: 133 rows, asof 2026-12-30. ⚠ `fantasy/logday.py` had vanished from the
+scratchpad a second time and **now lives in the repo**.
+
+---
+
 ## 2026-12-28 — Lloyd Monday recap indexed (46 files, 3.5MB); one correction to my own read
 
 ⚠⚠ **POELTL IS NOT OUT — HE STARTS ALONGSIDE CMB, AND I TOLD THE USER OTHERWISE.** Earlier

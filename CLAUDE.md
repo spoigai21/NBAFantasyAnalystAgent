@@ -626,6 +626,27 @@ assistant. Read `README.md` for the full league and roster picture before non-tr
    The three-axis grader stays as a *screen* — it is still how we spot a player whose
    touches moved before the box score did. But the screen is a pointer to go look, never
    the finding itself, and the finding gets reported in points.
+   ⚠⚠ **BUT "REPORT IN POINTS" IS NOT "REPORT MINUTES AND DROP USAGE" — I DID THAT AND IT
+   COST TWO OF SIX READS. User, 30 Dec 2026: *"i think u should look at usage for these guys
+   as well thats the mistake you seem ot be making undervaluing usage."*** He is right, and
+   rule 32's own measured table is the proof: **usage persists at 90% and minutes at 65%**, so
+   usage is the STRONGER axis — and the projection-flag table I published that night had a
+   **minutes column and no usage column**. Adding it overturned two reads on the spot:
+   - **Dejounte** read as a role collapse on minutes (ratio 0.79). His **usage is 26.0, above
+     the 20.0 league average, ratio 0.95, and UP +0.3** against the prior 14 days while minutes
+     rose +5.5. The touches never left. The loss is conversion (44.7% NO -> 40.7% PHX) and the
+     +4 categories (1.71/0.71 -> 1.00/**0.00 blocks in all 11 Phoenix games**) — one of which
+     reverts. **Wrong cause, and the user caught it before I did.**
+   - **Amen** read as a collapse off a 14-day average. **His last four games are 37.5 against a
+     38.0 projection**; the window was dragged by one 5.0 game. The real finding is the usage
+     LEVEL — **16.6, bottom 15 of 106 players** — not a current freefall.
+   **So print BOTH FACES OF USAGE in any multi-player table, as plain numbers (rule 30 bans the
+   ratio decimals in prose, not the share itself):** the LEVEL against 20.0 ("a fifth of his
+   team" / "bottom of the league") and whether it MOVED. The level is what says Dejounte still
+   has his role and Amen does not; the ratio alone says neither.
+   ⚠ **And check the last 3-4 games before quoting a 14-day average at the user.** A single
+   blowout or ejection-shaped game inside a 6-game window moves the mean by 5+ points, and a
+   window that disagrees with the recent run is reporting the outlier, not the trend.
 
 31. **A BAD SHOOTING NIGHT AND A MINUTES LOSS ARE NOT THE SAME EVENT. Triage every poor
    line through minutes FIRST, and throw the shooting away.**
