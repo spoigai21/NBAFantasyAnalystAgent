@@ -1,3 +1,37 @@
+## 31 Dec 2026 — slate logged, board rebuilt, usage screen run on all 15
+
+**ONE genuine usage-drop flag on the whole roster: AMEN THOMPSON.** Usage **16.6**, down 2.1
+on the previous fortnight, touches well under what he was projected — **while his minutes
+ROSE 1.5 to 33.3**. 31.5 a game against the 38.0 = **−6.5**. He is the only one of my 15 in
+usage_watch's GOT WRONG band, the signal rule 32 measured at **90% persistence**. Every other
+drop is explained: AD (−5.9) is Washington-era with a trade pending, Coby White (−3.1) sits on
+a usage level of 28.0 and is out injured, George (−1.8) and Wemby (−1.5) are both at or above
+projection on big usage. *Trigger: two more 30+ minute games under 10 attempts.*
+
+**FEARS — 62.0, AND IT IS NOT THE USAGE GAME IT LOOKS LIKE.** Zion (lower back) and Porter
+(illness) were both out — **both listed to return 2 Jan, New Orleans' next game.** But his
+**usage was 26.4 against his own 25.5 baseline**, and *lower* than the 30.2 he posted on
+28 Dec with both available. The absences bought **minutes: 39, against 32/29/30 before.**
+Decomposed: **five steals are +20 of the 62 — 32% of the night — against a December average
+of 0.79.** Minutes from an absence revert and a five-steal night reverts. **Do not raise 32.0
+on this.** *Trigger: what he does on 2 Jan with Zion and Porter back.*
+
+**MILLER — −6.3 ON THE 40.0 OVERRIDE, AND IT IS NOT USAGE.** Usage 26.9 (down 1.4), minutes
+32.5 and flat, attempts 13–22 every night. The gap is underneath: **zero steals in 7 of his
+last 9 games, one block in the same span.** For a wing in a +4 league that is the whole −6.3.
+Not a conversion slump — an absent counting-stat floor. *Trigger: the question is whether
+40.0 was ever the right band, not whether his role moved.*
+
+**DEJOUNTE — tonight's DNP was ILLNESS, return 2 Jan.** Not a benching; triage stops at the
+injury row. Nothing changes: usage still 26.0, minutes up 5.5 on the fortnight, gap still
+**−12.9**, the largest on the roster, and still conversion + vanished steals/blocks.
+
+**Tonight:** Wemby **73** (28 min, 31/13/3, 4 blk) · Fears **62** · Giannis **50** · LaVine
+**49** (36 min, 29 pts) · Miller **17** · Gordon **17**. Board asof 2026-12-31, 133 players.
+`grade.py --final`: **3561/3561 lines, 180 players, nothing skipped.**
+
+---
+
 ## 30 Dec 2026 — 29+30 Dec slates logged, board rebuilt, 6 projection flags
 
 **⚠⚠ LILLARD — THE IR SQUEEZE IS NO LONGER A TRIGGER, IT IS HAPPENING. DEADLINE 2 JAN.**
