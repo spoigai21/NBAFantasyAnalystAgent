@@ -631,7 +631,15 @@ MANUAL_PROJ = {
     # ⚠ 25 Dec 2026 -- 42.0 -> 40.0. User: "brandon miller drop to 40".
     # Returns him to the 14 Nov figure (the #35 midpoint of the then #30-#40 band) after
     # the 19 Nov raise to 42. Still above his season current.
-    "Brandon Miller": 40.0,
+    # ⚠ 40.0 -> 38.0, user, 1 Jan 2027: "brandon miller downgrade to 38 fantasy points".
+    # The 14 Nov override read a t30-t40 band off that day's list and took the midpoint.
+    # Re-read 31 Dec: the #30-#40 band STILL runs 42.0 down to 39.5, so the NUMBER had not
+    # drifted -- what changed is the evidence for the premise. 31 games in, he is #98 on the
+    # current list against #36 projected, a 62-spot divergence, the largest on my roster.
+    # Cause is not role: minutes 31.9 and attempts 13-22 a night are both intact. It is the
+    # +4 floor -- ZERO STEALS IN 7 OF HIS LAST 9 GAMES and one block in that span -- which
+    # Lloyd flagged as "no defense" on two consecutive nights (30 and 31 Dec).
+    "Brandon Miller": 38.0,
     "Dyson Daniels": 43.5,
     # ⚠ 28 Dec 2026 -- 41.0 -> 39.0. User: "lower lamelo to 39".
     # Direction check per rule 32: this is a CORRECTION toward the observed level, not a
@@ -803,7 +811,17 @@ MANUAL_PROJ = {
     # offensive game from Isaiah Hartenstein, who'd been missing every shot possible"
     # (11 Nov, LLOYD dict) -- i.e. the reverting half, per rule 31.
     # Dunne has him #102, BELOW our #92, so 30.0 moves TOWARD the outside source.
-    "Isaiah Hartenstein": 30.0,
+    # ⚠ 30.0 -> 32.0, user, 1 Jan 2027: "hartenstein u can upgrade to 32."
+    # Largest miss on anyone's board when swept: 40.9 a game over 18-31 Dec against a 30.0
+    # projection, 30.9 mpg, projected #114 against current #73 — 41 spots. Usage LEVEL is
+    # only 12.7, but that is a Kessler-shaped profile: rule 17 pays REB +1 / OREB +1 and
+    # BLK +4, none of which need the ball. His one bad game was 31 Dec and Lloyd waved it
+    # off unprompted — "I chock this one up, this lack of offense, just to a bit of
+    # randomness and nothing that indicates anything as we move forward."
+    # ⚠ I proposed ~35 and the user set 32.0. His number is the conservative end and mine
+    # was the midpoint of a 14-day window — the same window-vs-recent-run error rule 30 now
+    # warns about. 32.0 still moves him roughly 20 spots without pricing in the whole run.
+    "Isaiah Hartenstein": 32.0,
     # 18 Nov 2026, same instruction as Markkanen above. Computed blend was 32.0 (#100);
     # 33.5 lands ~#92. No prior override.
     # ⚠ This one runs AGAINST our own form screen, which has him FADE (minutes) -- 12%
@@ -923,7 +941,14 @@ MANUAL_PROJ = {
     "Tyrese Haliburton": 47.0,
     # 15 Nov 2026, third batch -- "Zach edey put him at 36 gobert move him to 33 fears
     # mvoe him also to 32. payton pritchard is 29"
-    "Zach Edey": 36.0,
+    # ⚠ 36.0 -> 30.0, user, 1 Jan 2027: "downgrade edey to 30 fantasy points".
+    # 36.0 assumed a minutes recovery that has not arrived in 29 games: 20.6 mpg all season
+    # and only 2 of 22 logged games above 26 minutes. The two caps have now each moved ONCE,
+    # a fortnight apart, and NEITHER produced points -- 15 Dec the minutes lifted while
+    # attempts stayed pinned at 6-8; 31 Dec the attempts lifted (9 then 12) while minutes
+    # stayed at 20. Projected #69 against current #124 was a 55-spot divergence on the
+    # largest sample of any overvalued player on the roster.
+    "Zach Edey": 30.0,
     "Rudy Gobert": 33.0,
     "Jeremiah Fears": 32.0,
     "Payton Pritchard": 29.0,
