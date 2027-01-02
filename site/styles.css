@@ -61,6 +61,7 @@
   --shadow: var(--lift);
   --up: #3ee8f7;
   --down: #fb7185;
+  --good: #34d399;   /* green for a night well over the player's own average */
 }
 
 *,
@@ -1309,16 +1310,90 @@ tbody tr.is-selected {
 /* ---- Update button -------------------------------------------------------------
    Hidden until /api/update says it is configured, so a deployment without the
    GitHub token never shows a button that cannot work. */
-.updater { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; margin: 0 0 1rem; }
+.updater { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin: 0 0 1rem; }
 .updater button {
   font: inherit; font-weight: 600; cursor: pointer;
   padding: .45rem .9rem; border-radius: 7px;
-  border: 1px solid var(--line, #2b3a4a);
-  background: var(--card, #16202b); color: var(--fg, #e8eef5);
+  border: 1px solid var(--line-strong); background: rgba(0, 0, 0, .4);
+  color: var(--bone);
 }
-.updater button:hover:not(:disabled) { border-color: #4b6b8a; }
+.updater button:hover:not(:disabled) {
+  background: var(--cyan-soft); border-color: var(--cyan); color: var(--cyan);
+}
+/* open state gets the same holo pill the control bar uses, so the two read as one system */
+.updater button[aria-pressed="true"] {
+  background: var(--holo); border-color: transparent; color: #04070c;
+  box-shadow: 0 0 24px var(--cyan-glow);
+}
 .updater button:disabled { opacity: .55; cursor: progress; }
 .updater-msg { font-size: .85rem; color: var(--muted, #90a4b8); }
 .updater-msg a { color: inherit; }
 .updater-msg.is-err { color: #e0786e; }
 .updater-msg.is-ok { color: #6fbf8e; }
+
+
+/* ---- Ranking changes view -------------------------------------------------------
+   Its own VIEW, not a strip under the board: "Ranking changes" in the control bar swaps
+   to it and the back button swaps home. Colours come from the page's own tokens
+   (--cyan / --up / --down) so it reads as the same object, not a bolted-on table.
+
+   PERFORMANCE COLOUR IS AGAINST THE PLAYER'S OWN AVERAGE, not a league number — 30 is a
+   great night for Murray-Boyles and a poor one for Giannis. Bands asked for by the user,
+   2 Jan 2027: 5+ over = good, within 5 = neutral, 5+ under = bad. */
+.movement-wrap { margin: 0 0 2.5rem; }
+.movement-head { margin: 0 0 1rem; }
+.movement-head h2 {
+  font-size: 1.35rem; margin: 0 0 .25rem; letter-spacing: -0.01em; color: var(--bone);
+}
+.mv-back {
+  appearance: none; cursor: pointer; margin: 0 0 .9rem;
+  padding: .45rem .95rem; border-radius: var(--radius-sm);
+  border: 1px solid var(--line-strong); background: rgba(0,0,0,.4);
+  color: var(--cyan); font: inherit; font-size: .6875rem; font-weight: 600;
+  letter-spacing: .16em; text-transform: uppercase;
+}
+.mv-back:hover { background: var(--cyan-soft); box-shadow: 0 0 22px var(--cyan-glow); }
+.movement-sub { font-size: .85rem; color: var(--bone-dim); margin: 0 0 .85rem; }
+.movement-ctl { display: flex; gap: 1.25rem; flex-wrap: wrap; align-items: center; }
+.mv-key { font-size: .72rem; color: var(--bone-dim); display: inline-flex; gap: .5rem; align-items: center; }
+.mv-dot { width: .6rem; height: .6rem; border-radius: 50%; display: inline-block; margin-left: .55rem; }
+.mv-dot-good { background: var(--good); box-shadow: 0 0 10px var(--good); }
+.mv-dot-mid  { background: var(--cyan); box-shadow: 0 0 10px var(--cyan-glow); }
+.mv-dot-bad  { background: var(--down); box-shadow: 0 0 10px rgba(251,113,133,.5); }
+
+.movement-scroll {
+  overflow-x: auto; border: 1px solid var(--line);
+  border-radius: var(--radius-sm); background: var(--glass); box-shadow: var(--lift);
+}
+.movement-table { width: 100%; border-collapse: collapse; font-size: .85rem; white-space: nowrap; }
+.movement-table th, .movement-table td { padding: .5rem .7rem; text-align: right; }
+.movement-table th:first-child, .movement-table td:first-child { text-align: left; }
+.movement-table thead th {
+  position: sticky; top: 0; z-index: 1; background: rgba(6,14,22,.96);
+  border-bottom: 1px solid var(--line-strong);
+  font-size: .625rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--bone-dim);
+}
+.movement-table tbody tr { border-bottom: 1px solid rgba(62,232,247,.07); }
+.movement-table tbody tr:hover { background: var(--glass-hi); }
+.movement-table tbody td { color: var(--bone); font-variant-numeric: tabular-nums; }
+.movement-table tbody tr.is-mine td:first-child {
+  font-weight: 700; color: var(--cyan); text-shadow: 0 0 16px var(--cyan-glow);
+}
+
+/* the night measured against his own average */
+.mv-fpts { font-weight: 700; }
+.mv-good .mv-fpts { color: var(--good); text-shadow: 0 0 16px rgba(52,211,153,.4); }
+.mv-mid  .mv-fpts { color: var(--cyan);  text-shadow: 0 0 16px var(--cyan-glow); }
+.mv-bad  .mv-fpts { color: var(--down);  text-shadow: 0 0 16px rgba(251,113,133,.4); }
+.mv-good td:first-child { box-shadow: inset 3px 0 0 var(--good); }
+.mv-mid  td:first-child { box-shadow: inset 3px 0 0 var(--cyan); }
+.mv-bad  td:first-child { box-shadow: inset 3px 0 0 var(--down); }
+.mv-avg { color: var(--bone-dim); }
+
+.mv-up { color: var(--up); font-weight: 700; }
+.mv-down { color: var(--down); font-weight: 700; }
+.mv-flat { color: var(--bone-dim); }
+.mv-rank { color: var(--bone-dim); }
+.movement-note { font-size: .78rem; color: var(--bone-dim); margin: .8rem 0 0; max-width: 64ch; }
+@media (max-width: 620px) { .movement-table { font-size: .78rem; } .mv-key { display: none; } }

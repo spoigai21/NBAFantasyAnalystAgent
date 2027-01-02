@@ -55,22 +55,48 @@ if [[ "$TODAY" > "$SEASON_END" ]]; then
   exit 0
 fi
 
+# ---- date helpers -------------------------------------------------------------------
+# ⚠⚠ THIS COST A CORRUPTED LOG ON THE FIRST CI RUN, 2 Jan 2027. The original used BSD
+# `date -v-1d`, which is macOS-only. On ubuntu-latest (GNU date) `-v` is invalid, the
+# command produced an EMPTY STRING, ISO became "--", the already-logged check grepped for
+# "^--," and matched nothing, and the job happily re-logged a whole slate under the date
+# "--" — 134 junk rows. It then "succeeded" and committed them.
+# Two fixes, because one was not enough:
+#   (1) shift_day() tries GNU first, then BSD, so the same script works on both.
+#   (2) EVERY date is validated as 8 digits before it is used. A date command that fails
+#       now stops the run instead of silently writing garbage that looks like data.
+shift_day() {           # shift_day YYYYMMDD <+n|-n>  ->  YYYYMMDD
+  local d="$1" n="$2"
+  date -d "${d:0:4}-${d:4:2}-${d:6:2} ${n} day" +%Y%m%d 2>/dev/null \
+    || date -j -v"${n}"d -f %Y%m%d "$d" +%Y%m%d 2>/dev/null
+}
+today_pt() { TZ=America/Los_Angeles date +%Y%m%d; }
+
+valid_date() { [[ "$1" =~ ^[0-9]{8}$ ]]; }
+
 # ---- which dates to process -------------------------------------------------------
 dates=()
 if [ "${1:-}" = "--catchup" ]; then
   last="$(cut -d, -f1 fantasy/game-log.csv | grep -E '^[0-9]{4}-' | sort -u | tail -1)"
   say "catchup: log ends $last"
-  d="$(date -j -v+1d -f %Y-%m-%d "$last" +%Y%m%d 2>/dev/null)"
-  end="$(date -j -v-1d +%Y%m%d)"
+  d="$(shift_day "${last//-/}" +1)"
+  end="$(shift_day "$(today_pt)" -1)"
+  if ! valid_date "$d" || ! valid_date "$end"; then
+    say "⚠⚠ could not compute catchup range (date command failed) — refusing to guess"; exit 6
+  fi
   while [ "$d" -le "$end" ]; do
-    dates+=("$d"); d="$(date -j -v+1d -f %Y%m%d "$d" +%Y%m%d)"
+    dates+=("$d"); d="$(shift_day "$d" +1)"
+    valid_date "$d" || { say "⚠⚠ date arithmetic failed mid-loop"; exit 6; }
   done
 elif [ -n "${1:-}" ]; then
   dates=("$1")
 else
-  dates=("$(TZ=America/Los_Angeles date -v-1d +%Y%m%d)")
+  dates=("$(shift_day "$(today_pt)" -1)")
 fi
 [ ${#dates[@]} -eq 0 ] && { say "nothing to process"; exit 0; }
+for d in "${dates[@]}"; do
+  valid_date "$d" || { say "⚠⚠ REFUSING TO RUN: '$d' is not a YYYYMMDD date."; exit 6; }
+done
 
 # ---- are the cookies alive? -------------------------------------------------------
 # Two ways in, so ONE script serves both the laptop and CI:
@@ -156,6 +182,17 @@ else
 fi
 say "rankings..."; python3 fantasy/rankings.py >> "$RUNLOG" 2>&1 || { say "⚠⚠ rankings failed"; exit 5; }
 say "site data..."; python3 fantasy/build_site_data.py >> "$RUNLOG" 2>&1 || say "⚠ site build failed"
+# The site's "Last slate — who moved" panel. Written next to rankings.json rather than
+# inside it: an older deployment without movement.json just hides the panel instead of
+# failing to render the whole board.
+say "movement panel..."; python3 fantasy/movement.py --json site/movement.json >> "$RUNLOG" 2>&1 \
+  || say "⚠ movement.json not written (panel will show the previous slate)"
 
-say "DONE — $processed slate(s). Working tree (NOT committed):"
+# Who actually moved, and what they did to deserve it. Asked for 2 Jan 2027:
+# "display all the players who shifted after i do update rankings". Printed here so it
+# lands in the run log and in the GitHub step summary, not just on a terminal nobody read.
+say "DONE — $processed slate(s)."
+python3 fantasy/movement.py --mine 2>&1 | tee -a "$RUNLOG"
+say "Working tree (NOT committed):"
 git status --short | sed 's/^/    /' | tee -a "$RUNLOG"
+say "Full board movement: python3 fantasy/movement.py   (--all to include non-movers)"

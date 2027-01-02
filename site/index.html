@@ -14,8 +14,9 @@
   <div class="wrap">
     <p class="eyebrow">LeFantasy &middot; 9-team ESPN points</p>
     <h1>Rankings</h1>
-    <div class="updater" id="updater" hidden>
-      <button type="button" id="update-btn">Update rankings</button>
+    <div class="updater" id="updater">
+      <button type="button" id="update-btn" hidden>Update rankings</button>
+      <button type="button" id="mv-open" hidden aria-pressed="false">Ranking changes</button>
       <span class="updater-msg" id="update-msg"></span>
     </div>
     <p class="lead">
@@ -68,6 +69,42 @@
   </div>
 </div>
 
+<section class="wrap movement-wrap" id="movement" hidden>
+  <div class="movement-head">
+    <button type="button" class="mv-back" id="mv-back">&larr; Back to rankings</button>
+    <h2>Ranking changes</h2>
+    <p class="movement-sub" id="mv-sub"></p>
+    <div class="movement-ctl">
+      <label class="chk"><input type="checkbox" id="mv-mine" /> My team only</label>
+      <label class="chk"><input type="checkbox" id="mv-all" /> Include players who didn&rsquo;t move</label>
+      <span class="mv-key">
+        <i class="mv-dot mv-dot-good"></i> 5+ over his average
+        <i class="mv-dot mv-dot-mid"></i> within 5
+        <i class="mv-dot mv-dot-bad"></i> 5+ under
+      </span>
+    </div>
+  </div>
+  <div class="movement-scroll">
+    <table class="movement-table">
+      <thead>
+        <tr>
+          <th scope="col">Player</th><th scope="col">Min</th><th scope="col">FG</th>
+          <th scope="col">Pts</th><th scope="col">Reb</th><th scope="col">Ast</th>
+          <th scope="col">Stl</th><th scope="col">Blk</th><th scope="col">TO</th>
+          <th scope="col">Fpts</th><th scope="col">Avg</th><th scope="col">Usg</th>
+          <th scope="col">Rank</th><th scope="col">Move</th>
+        </tr>
+      </thead>
+      <tbody id="mv-body"></tbody>
+    </table>
+  </div>
+  <p class="movement-note">
+    A rank move is a fact about the whole night, not a verdict on the player &mdash; someone
+    can score 50 and slip a place because two others scored 60. Read the points and the usage
+    beside it. <strong>Usage is a level: 20.0 is league average by definition.</strong>
+  </p>
+</section>
+
 <section class="trade-wrap wrap" id="trade" hidden>
   <div class="trade-panel">
     <div class="trade-head">
@@ -94,7 +131,7 @@
   </div>
 </section>
 
-<main class="wrap layout">
+<main class="wrap layout" id="board-main">
   <!-- Left rail: the clicked player. Sticky, so it stays put while the table scrolls. -->
   <aside class="detail" id="detail" aria-live="polite">
     <div class="detail-empty" id="detail-empty">

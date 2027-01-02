@@ -609,7 +609,7 @@ el("trade-clear").addEventListener("click", () => {
   const poll = () =>
     fetch(API_UPDATE).then((r) => r.json()).then((d) => {
       if (!d.ok) return;
-      wrap.hidden = false;
+      btn.hidden = false;          // the ROW is always present; only this button is gated
       paint(d.run);
     }).catch(() => {});
 
@@ -667,4 +667,98 @@ el("trade-clear").addEventListener("click", () => {
   }, true);
 
   poll();   // reveals the control only if the endpoint is live
+})();
+
+
+/* ---- Ranking changes -------------------------------------------------------------
+   A separate VIEW, asked for 2 Jan 2027: "a button that allows you to use ranking changes
+   to go and look at that slate and then a back to rankings button."
+
+   The "Ranking changes" button only appears if movement.json loaded AND it actually
+   describes a slate — no button is better than a button onto an empty table, the same
+   rule the Update control follows.
+
+   COLOUR IS AGAINST THE PLAYER'S OWN AVERAGE. 5+ over = good, within 5 = neutral,
+   5+ under = bad. A league-wide threshold would paint every Giannis night green and
+   every bench night red, which says nothing. */
+(function movement() {
+  const view = el("movement"), body = el("mv-body"), sub = el("mv-sub");
+  const mineBox = el("mv-mine"), allBox = el("mv-all");
+  const openBtn = el("mv-open"), backBtn = el("mv-back");
+  if (!view || !body) return;
+  let MV = null;
+
+  const BAND = 5;                       // fantasy points either side of his own average
+  const num = (v) => (v === null || v === undefined ? "—" : v);
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  /* Everything that is NOT the movement view, so switching hides the board, the trade
+     panel and the detail rail together instead of leaving them stacked underneath. */
+  const board = () => el("board-main");          // the table + detail rail
+  const trade = () => el("trade");
+
+  function show(on) {
+    // Remember whether the trade panel was open so going Back restores the page as it
+    // was, rather than silently closing something the user had up.
+    if (on && trade()) view.dataset.tradeWasOpen = trade().hidden ? "0" : "1";
+    view.hidden = !on;
+    if (board()) board().hidden = on;
+    if (trade()) trade().hidden = on ? true : view.dataset.tradeWasOpen !== "1";
+    if (openBtn) openBtn.setAttribute("aria-pressed", String(on));
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function draw() {
+    if (!MV) return;
+    const onlyMine = mineBox && mineBox.checked;
+    const showAll = allBox && allBox.checked;
+    let rows = MV.players;
+    if (onlyMine) rows = rows.filter((r) => (r.team || "").includes("Freaky"));
+    if (!showAll) rows = rows.filter((r) => r.delta);
+
+    sub.textContent = `Slate of ${MV.slate} · ${MV.played} played, ${MV.moved} moved · ` +
+      `board ${MV.from} → ${MV.to}`;
+
+    if (!rows.length) {
+      body.innerHTML = '<tr><td colspan="14" class="mv-flat">Nobody matches — try the ' +
+        "checkboxes above.</td></tr>";
+      return;
+    }
+    body.innerHTML = rows.map((r) => {
+      const v = r.vsAvg;
+      const band = v === null || v === undefined ? "mv-mid"
+        : v >= BAND ? "mv-good" : v <= -BAND ? "mv-bad" : "mv-mid";
+      const mvCls = r.delta > 0 ? "mv-up" : r.delta < 0 ? "mv-down" : "mv-flat";
+      const mv = r.delta ? `${r.delta > 0 ? "▲ +" : "▼ "}${r.delta}` : "—";
+      const rank = r.was ? `${r.was}→${r.rank}` : num(r.rank);
+      const mine = (r.team || "").includes("Freaky") ? " is-mine" : "";
+      const tip = v === null || v === undefined ? ""
+        : ` title="${v >= 0 ? "+" : ""}${v.toFixed(1)} vs his own average"`;
+      return `<tr class="${band}${mine}"${tip}>` +
+        `<td>${esc(r.name)}</td><td>${num(r.min)}</td><td>${esc(r.fg)}</td>` +
+        `<td>${num(r.pts)}</td><td>${num(r.reb)}</td><td>${num(r.ast)}</td>` +
+        `<td>${num(r.stl)}</td><td>${num(r.blk)}</td><td>${num(r.tov)}</td>` +
+        `<td class="mv-fpts">${r.fpts.toFixed(1)}</td>` +
+        `<td class="mv-avg">${r.avg === undefined || r.avg === null ? "—" : r.avg.toFixed(1)}</td>` +
+        `<td>${r.usg === null || r.usg === undefined ? "—" : r.usg.toFixed(1)}</td>` +
+        `<td class="mv-rank">${rank}</td><td class="${mvCls}">${mv}</td></tr>`;
+    }).join("");
+  }
+
+  [mineBox, allBox].forEach((b) => b && b.addEventListener("change", draw));
+  if (openBtn) openBtn.addEventListener("click", () => show(true));
+  if (backBtn) backBtn.addEventListener("click", () => show(false));
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !view.hidden) show(false);
+  });
+
+  fetch("movement.json", { cache: "no-store" })
+    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+    .then((d) => {
+      if (!d || !d.players || !d.players.length) return;
+      MV = d; draw();
+      if (openBtn) openBtn.hidden = false;      // only now is there something to show
+    })
+    .catch(() => { /* no movement.json here — the button stays hidden */ });
 })();

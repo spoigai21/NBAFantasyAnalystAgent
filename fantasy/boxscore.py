@@ -201,6 +201,15 @@ def main():
     ap.add_argument("--usage", action="store_true", help="print USG%% and the 20.00 check")
     a = ap.parse_args()
 
+    # ⚠ An EMPTY or malformed date is the dangerous input, not an obviously wrong one:
+    # `?dates=` with no value makes ESPN return TODAY's scoreboard, so a broken caller
+    # gets real-looking rows under a nonsense date. That is exactly how 134 junk rows
+    # dated "--" reached the committed log on 2 Jan 2027. Fail loudly instead.
+    import re as _re
+    if not _re.fullmatch(r"\d{8}", a.date or ""):
+        print(f"# ⚠ refusing: '{a.date}' is not YYYYMMDD", file=sys.stderr)
+        sys.exit(2)
+
     games = slate(a.date)
     unfinished = [e for e, f in games if not f]
     print(f"# {a.date}: {len(games)} games, {len(games)-len(unfinished)} final",
