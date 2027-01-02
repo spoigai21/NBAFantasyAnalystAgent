@@ -1340,7 +1340,7 @@ tbody tr.is-selected {
    PERFORMANCE COLOUR IS AGAINST THE PLAYER'S OWN AVERAGE, not a league number — 30 is a
    great night for Murray-Boyles and a poor one for Giannis. Bands asked for by the user,
    2 Jan 2027: 5+ over = good, within 5 = neutral, 5+ under = bad. */
-.movement-wrap { margin: 0 0 2.5rem; }
+.movement-wrap { margin: 2.25rem 0 2.5rem; }  /* breathing room under the control bar */
 .movement-head { margin: 0 0 1rem; }
 .movement-head h2 {
   font-size: 1.35rem; margin: 0 0 .25rem; letter-spacing: -0.01em; color: var(--bone);
@@ -1349,18 +1349,25 @@ tbody tr.is-selected {
    entirely — a lone control stacked over a title reads as page chrome, not a way out.
    Inline with the heading it is unmissable and the exit is where the eye already is. */
 .movement-title {
-  display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin: 0 0 .25rem;
+  display: flex; align-items: center; gap: 1.1rem; flex-wrap: wrap; margin: 0 0 .5rem;
 }
 .movement-title h2 { margin: 0; }
 
+/* FILLED, not outlined. The outline version was lost twice — once stacked above the
+   heading, and again beside it — because a thin cyan border on a dark panel reads as
+   decoration. This is the one control that gets the user OUT of the view, so it is the
+   one that should be impossible to miss. */
 .mv-back {
   appearance: none; cursor: pointer; margin: 0;
-  padding: .45rem .95rem; border-radius: var(--radius-sm);
-  border: 1px solid var(--line-strong); background: rgba(0,0,0,.4);
-  color: var(--cyan); font: inherit; font-size: .6875rem; font-weight: 600;
-  letter-spacing: .16em; text-transform: uppercase;
+  padding: .55rem 1.15rem; border-radius: var(--radius-sm);
+  border: 1px solid transparent; background: var(--cyan);
+  color: #04070c; font: inherit; font-size: .75rem; font-weight: 700;
+  letter-spacing: .14em; text-transform: uppercase;
+  box-shadow: 0 0 24px var(--cyan-glow), inset 0 1px 0 rgba(255, 255, 255, .35);
+  transition: transform .12s ease, box-shadow .12s ease;
 }
-.mv-back:hover { background: var(--cyan-soft); box-shadow: 0 0 22px var(--cyan-glow); }
+.mv-back:hover { box-shadow: 0 0 34px var(--cyan-glow); transform: translateY(-1px); }
+.mv-back:active { transform: translateY(0); }
 .movement-sub { font-size: .85rem; color: var(--bone-dim); margin: 0 0 .85rem; }
 .movement-ctl { display: flex; gap: 1.25rem; flex-wrap: wrap; align-items: center; }
 .mv-key-sep { margin-left: 1rem; }
