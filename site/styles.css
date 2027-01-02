@@ -1397,21 +1397,25 @@ tbody tr.is-selected {
    a green Fpts beside a red Usg is a big night on shrinking touches, which is the shape
    that does NOT repeat (CLAUDE.md rule 32 — usage persists at 90%, the strongest thing
    in the file). Colouring the whole row once would erase it. */
-/* Box columns. Softer than the Fpts/Usg treatment on purpose: those two are the headline
-   and these are supporting detail, so they tint rather than glow. Turnovers are inverted
-   in movement.py, so "good" here already means FEWER than usual. */
-.cat-good { color: var(--good); font-weight: 600; }
-.cat-bad  { color: var(--down); font-weight: 600; }
-.cat-mid  { color: var(--bone); }
+/* ⚠ THESE MUST OUT-SPECIFY `.movement-table tbody td`, which sets a flat colour on every
+   cell. Written as bare `.cat-good` they lose (0,1,0 against 0,1,2) and the bands render
+   as bold-but-uncoloured — which is exactly how they shipped first time and what the
+   user caught. Qualify with the table so the comparison is 0,2,2 against 0,1,2.
+   Turnovers are inverted in movement.py, so "good" here already means FEWER than usual. */
+.movement-table tbody td.cat-good { color: var(--good); font-weight: 600; }
+.movement-table tbody td.cat-bad  { color: var(--down); font-weight: 600; }
+.movement-table tbody td.cat-mid  { color: var(--cyan); }
 
-.usg-good { color: var(--good); font-weight: 700; }
-.usg-mid  { color: var(--bone); }
-.usg-bad  { color: var(--down); font-weight: 700; }
+.movement-table tbody td.usg-good { color: var(--good); font-weight: 700; }
+.movement-table tbody td.usg-mid  { color: var(--cyan); }
+.movement-table tbody td.usg-bad  { color: var(--down); font-weight: 700; }
 
-.mv-up { color: var(--up); font-weight: 700; }
+/* Same specificity trap as the category bands — the rank cell sits inside
+   `.movement-table tbody td` and loses to it unqualified. */
+.movement-table tbody td.mv-up { color: var(--up); font-weight: 700; }
+.movement-table tbody td.mv-down { color: var(--down); font-weight: 700; }
+.movement-table tbody td.mv-rank { color: var(--bone-dim); }
 .mv-arrow { opacity: .75; margin: 0 .2rem; font-size: .8em; }
-.mv-down { color: var(--down); font-weight: 700; }
 .mv-flat { color: var(--bone-dim); }
-.mv-rank { color: var(--bone-dim); }
 .movement-note { font-size: .78rem; color: var(--bone-dim); margin: .8rem 0 0; max-width: 64ch; }
 @media (max-width: 620px) { .movement-table { font-size: .78rem; } .mv-key { display: none; } }
