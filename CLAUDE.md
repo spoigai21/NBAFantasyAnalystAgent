@@ -203,6 +203,21 @@ assistant. Read `README.md` for the full league and roster picture before non-tr
    of +2.98 despite FTA −1, because he converts them.
    **How to check this yourself:** `appliedStats` is on every `mRoster` stat line next to
    `appliedTotal`. Use it instead of hand-computing; it is ESPN's own arithmetic, per category.
+   ⚠⚠ **TWO RULES THIS TABLE DOES NOT STATE, AND BOTH COST ME WRONG NUMBERS ON 1 Jan 2027
+   while building the nightly pipeline. Verified against `appliedStats`, ESPN's own
+   per-category breakdown:**
+   **(1) DD / TD / QD ARE CUMULATIVE, NOT A LADDER.** A triple-double scores **TD +5 AND
+   DD +3 = +8**, not +5. LeBron James, 1 Jan: `AST:+22 PTS:+17 FGA:-16 FGM:+12 REB:+11
+   TOV:-10 TD:+5 FTM:+4 FTA:-4 DD:+3 OREB:+1 GP:+1 TW:+1 3PM:+1` -> 48.0. Writing it as
+   `elif` makes **every triple-double 3 points light**.
+   **(2) TW (+1) GOES TO EVERY PLAYER ON THE WINNING TEAM**, every game. Dropping it makes
+   **every winner 1 point light** — which is half the league, every night.
+   ⚠ **And the league scores EJ (−2) and FF (−1), which the PUBLIC box score does not carry
+   at all.** Flagrants are real and not vanishingly rare: **2 of 62 players on 31 Dec**.
+   `id 8` is flagrant fouls; **`id 9` is personal fouls and is NOT scored** — do not confuse
+   them, `id 9` matches the public `fouls` field exactly and is worth nothing.
+   **The authoritative list is `mSettings.scoringSettings.scoringItems` — 19 categories.
+   Read it rather than trusting any table, including this one.**
 18. **Grep `fantasy/transcripts/` before ever saying a Lloyd read is missing.** The raw
    transcripts are on disk — 1.8MB, 22 team previews, recovered 23 Oct 2026 from the
    session log where they had sat unsaved since September. The `~/Desktop/lloyd_*.md` files
@@ -1171,6 +1186,12 @@ assistant. Read `README.md` for the full league and roster picture before non-tr
 | `./fantasy/lloyd.sh "<player>"` | **Full passages**, newest first — the drill-down once a `p.sh` snippet matters. FTS over all 2,995 passages / 349k words; auto-expands caption manglings via `name_aliases` |
 | `fantasy/build_stats.py` → `stat_lines`, `stat_items` | **Cached ESPN stat lines for all 130 rostered players, both seasons, actual + projected.** This is what makes `SPLIT` a DB read instead of an API call. Rebuild after a roster change |
 | `python3 fantasy/verify.py` | **Pre-claim checks.** `quote "..."` proves a quote is real; `score` gives the LIVE matchup score and whether it closed; `slate` says if games are still running |
+| `fantasy/nightly.sh` | **THE AUTOMATED NIGHTLY JOB — built 1 Jan 2027 at the user's request: "can we build a pipeline that updates the rankings automatically every night".** Logs the slate, grades, re-ranks, rebuilds the site. Idempotent, locked, backs up `league.db` first, **refuses a slate that is not final**, and **never commits** (his standing rule; there is deliberately no flag for it). `--catchup` backfills every unlogged date. Scheduled by `fantasy/com.nba-fantasy.nightly.plist` (launchd, 00:05 machine-local, self-retires at `SEASON_END`). Logs in `fantasy/logs/` (gitignored) |
+| `Update Rankings.command` | **DOUBLE-CLICK IN FINDER to update the board.** The manual trigger — user, 1 Jan 2027: *"it does not need to be automatic. i can also just manually run the workflow too but there should be something that allows me to do it."* Wraps `nightly.sh`, prints a plain-English result, explains a cookie expiry instead of dumping an exit code. **Does not commit** |
+| `.github/workflows/update-rankings.yml` | **"Run workflow" button on GitHub** — same pipeline, triggerable from a browser or phone. ⚠ Needs `ESPN_S2`/`ESPN_SWID` as repo secrets, **which the USER sets — never paste credentials anywhere on their behalf**, and the repo is PUBLIC so that is his call to make. ⚠ **This path DOES commit**, narrowly (4 data files, never source), because a runner has nowhere else to persist; pushing `site/rankings.json` is also what makes Vercel redeploy. ⚠ **Untested risk: `grade.py` makes ~500 ESPN calls from a datacenter IP and may be rate-limited.** On failure it stops WITHOUT committing |
+| `fantasy/com.nba-fantasy.nightly.plist` | launchd schedule for an automatic nightly run. **NOT installed** — the user decided manual was enough. Kept for if he changes his mind; install lines are in the file |
+| `fantasy/boxscore.py` | **Stat lines + USG% from ESPN's PUBLIC api — NO COOKIES.** Exists because the fantasy api's cookies expire and used to kill the job. **Measured 197/206 player-games exact (95.6%)** against ESPN's own `appliedTotal`, 29 Dec–1 Jan. The 9 misses are **flagrant fouls (−1) and ejections (−2), which the public feed does not carry**, plus 3 stat corrections where the two ESPN feeds disagree. `--check` reconciles a night, `--usage` prints USG% with the **minutes-weighted-mean-must-equal-20.00** invariant per team |
+| `fantasy/logday.py` | Stat lines from the FANTASY api — exact, uses `appliedTotal`. ⚠ **Vanished from a session scratchpad twice before being committed to the repo.** `scoring_period` is mandatory; the fantasy_team tag keys on **ESPN TEAM ID**, never `abbrev` |
 | `fantasy/refresh_players.py` | **Refresh `players` in place from the API** — averages, projections, rule-8 bonus. Self-contained; UPSERTs, never drops |
 | `fantasy/grade.py` → `game_grades`, `player_form` | **Per-game ELITE/GOOD/NORMAL/POOR/AWFUL vs the player's own level, on three separate axes — rate, minutes, usage — plus a SELL HIGH / BUY LOW / FADE / HOLD / AVOID signal.** Uses ESPN `appliedTotal` |
 | `fantasy/rankings.py` -> `fantasy/rankings.md`, `rankings` | **THE TWO VALUE LISTS — start here for any worth question.** CURRENT (actual fpts/g) and PROJECTED (`(GP*actual + 6*0.905*proj)/(GP+6)`), never mixed. `--trade` adds the injury discount to CURRENT only, `--player` for one man, `--mine`, `--validate` refits the constants. Re-run nightly after `refresh_players.py` |

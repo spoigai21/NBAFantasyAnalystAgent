@@ -570,3 +570,65 @@ el("trade-clear").addEventListener("click", () => {
   sides.a = []; sides.b = [];
   renderTrade();
 });
+
+
+/* ---- "Update rankings" ----------------------------------------------------------
+   The site is static, so this button cannot run the pipeline itself. It asks
+   /api/update (a Vercel function that holds the GitHub token server-side) to dispatch
+   the Actions workflow; that runs the real pipeline, commits site/rankings.json, and
+   Vercel redeploys. The whole round trip is ~12 minutes, nearly all of it grade.py.
+
+   The control stays HIDDEN unless the endpoint reports itself configured — better no
+   button than a button that 503s. */
+(function updater() {
+  // RELATIVE, not "/api/update". Vercel's Root Directory for this project may be the
+  // repo root or site/; a relative path resolves correctly under either, because the
+  // page and the function are siblings in both layouts. An absolute path silently 404s
+  // under one of them and the button would just look broken.
+  const API_UPDATE = "api/update";
+  const wrap = el("updater"), btn = el("update-btn"), msg = el("update-msg");
+  if (!wrap || !btn) return;
+  const say = (t, cls) => { msg.innerHTML = t; msg.className = "updater-msg" + (cls ? " " + cls : ""); };
+  let timer = null;
+
+  const paint = (run) => {
+    if (!run) { say("Never run from here."); btn.disabled = false; return; }
+    const link = `<a href="${run.url}" target="_blank" rel="noopener">view log</a>`;
+    if (run.status === "queued" || run.status === "in_progress") {
+      say(`Running… about 12 minutes. ${link}`); btn.disabled = true;
+      if (!timer) timer = setInterval(poll, 20000);
+      return;
+    }
+    btn.disabled = false;
+    if (timer) { clearInterval(timer); timer = null; }
+    const when = run.startedAt ? new Date(run.startedAt).toLocaleString() : "";
+    if (run.conclusion === "success") say(`Last run succeeded ${when}. Reload to see it. ${link}`, "is-ok");
+    else say(`Last run ${run.conclusion || "ended"} ${when}. ${link}`, "is-err");
+  };
+
+  const poll = () =>
+    fetch(API_UPDATE).then((r) => r.json()).then((d) => {
+      if (!d.ok) return;
+      wrap.hidden = false;
+      paint(d.run);
+    }).catch(() => {});
+
+  btn.addEventListener("click", () => {
+    const pass = window.prompt("Passphrase");
+    if (pass === null) return;
+    btn.disabled = true; say("Starting…");
+    fetch(API_UPDATE, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ passphrase: pass }),
+    })
+      .then((r) => r.json().then((d) => ({ code: r.status, d })))
+      .then(({ code, d }) => {
+        if (code === 202) { say(d.message); setTimeout(poll, 4000); if (!timer) timer = setInterval(poll, 20000); }
+        else { btn.disabled = false; say(d.error || `Failed (${code}).`, "is-err"); }
+      })
+      .catch((e) => { btn.disabled = false; say(String(e.message || e), "is-err"); });
+  });
+
+  poll();   // reveals the control only if the endpoint is live
+})();

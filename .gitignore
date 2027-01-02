@@ -48,3 +48,4 @@ fantasy/transcripts_quarantine.txt
 
 # Derived from the ESPN API by fantasy/refresh_players.py; regenerate, do not ship.
 fantasy/dossier_rows.json
+fantasy/logs/

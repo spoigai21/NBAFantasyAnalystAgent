@@ -1304,3 +1304,21 @@ tbody tr.is-selected {
 .flag-why {
   color: var(--bone-dim);
 }
+
+
+/* ---- Update button -------------------------------------------------------------
+   Hidden until /api/update says it is configured, so a deployment without the
+   GitHub token never shows a button that cannot work. */
+.updater { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; margin: 0 0 1rem; }
+.updater button {
+  font: inherit; font-weight: 600; cursor: pointer;
+  padding: .45rem .9rem; border-radius: 7px;
+  border: 1px solid var(--line, #2b3a4a);
+  background: var(--card, #16202b); color: var(--fg, #e8eef5);
+}
+.updater button:hover:not(:disabled) { border-color: #4b6b8a; }
+.updater button:disabled { opacity: .55; cursor: progress; }
+.updater-msg { font-size: .85rem; color: var(--muted, #90a4b8); }
+.updater-msg a { color: inherit; }
+.updater-msg.is-err { color: #e0786e; }
+.updater-msg.is-ok { color: #6fbf8e; }

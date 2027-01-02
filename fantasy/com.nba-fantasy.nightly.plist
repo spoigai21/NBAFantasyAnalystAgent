@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Nightly board update. Install:
+
+      cp fantasy/com.nba-fantasy.nightly.plist ~/Library/LaunchAgents/
+      launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.nba-fantasy.nightly.plist
+      launchctl enable gui/$(id -u)/com.nba-fantasy.nightly
+
+  Check / run now / stop:
+
+      launchctl list | grep nba-fantasy
+      launchctl kickstart -p gui/$(id -u)/com.nba-fantasy.nightly
+      launchctl bootout gui/$(id -u)/com.nba-fantasy.nightly
+
+  SCHEDULE: 00:05 every day, in the MACHINE'S timezone, which is currently PST.
+  "every night at 12" is read as MIDNIGHT. For noon instead, change Hour to 12 below
+  and re-bootstrap. Either is safe — nightly.sh refuses to log a slate that is not
+  final, so an early run simply leaves the night for the next one.
+
+  If the Mac is asleep at 00:05 launchd runs the job when it next wakes, so a closed
+  lid costs nothing. The job also self-retires after SEASON_END in nightly.sh.
+
+  ⚠ PATH IS SET EXPLICITLY. launchd's default PATH is /usr/bin:/bin:/usr/sbin:/sbin
+  and python3 on this machine is /usr/local/bin/python3, so without this the job dies
+  with "python3: command not found" and nothing would tell you.
+
+  ⚠ ~/Desktop IS TCC-PROTECTED ON MODERN macOS. If the log shows permission errors,
+  grant Full Disk Access to /bin/bash in System Settings > Privacy & Security, or move
+  the repo out of ~/Desktop. Run the kickstart line above once and read the log before
+  trusting the schedule.
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.nba-fantasy.nightly</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/shayan/Desktop/nba-fantasy-analyst-agent/fantasy/nightly.sh</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/shayan/Desktop/nba-fantasy-analyst-agent</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>HOME</key>
+        <string>/Users/shayan</string>
+    </dict>
+
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>0</integer>
+        <key>Minute</key>
+        <integer>5</integer>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/shayan/Desktop/nba-fantasy-analyst-agent/fantasy/logs/launchd.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/shayan/Desktop/nba-fantasy-analyst-agent/fantasy/logs/launchd.err.log</string>
+</dict>
+</plist>

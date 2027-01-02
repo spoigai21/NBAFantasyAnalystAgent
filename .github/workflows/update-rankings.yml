@@ -1,0 +1,119 @@
+# Manual "Run workflow" button: github.com/spoigai21/NBAFantasyAnalystAgent
+#   -> Actions -> Update Rankings -> Run workflow
+#
+# SETUP, ONCE. Set the two secrets YOURSELF — do not paste them into a chat or a file:
+#   Settings > Secrets and variables > Actions > New repository secret
+#     ESPN_S2    the espn_s2 cookie
+#     ESPN_SWID  the SWID cookie, braces included: {XXXXXXXX-....}
+#
+# ⚠⚠ READ THIS BEFORE SETTING THOSE SECRETS. **This repository is PUBLIC.**
+#   - Actions secrets are encrypted and are NOT exposed to forked-PR workflows, and this
+#     workflow is `workflow_dispatch` only, so nobody without write access can trigger it.
+#     That is the normal, accepted setup for a personal repo.
+#   - But espn_s2 + SWID together are FULL ESPN ACCOUNT CREDENTIALS, not a scoped token.
+#     Anyone who can push a workflow file to this repo could print them. Today that is
+#     only you. If you ever add a collaborator, revoke them by signing out of ESPN.
+#   - If you would rather not put account credentials in GitHub at all, that is a
+#     perfectly good answer: use "Update Rankings.command" locally instead and skip this
+#     file entirely. Nothing else depends on it.
+#
+# ⚠ THIS ONE COMMITS, AND IT HAS TO. The standing rule is that Claude does not commit,
+#   but a run on GitHub has nowhere else to put the result — without a commit the work
+#   evaporates when the runner is destroyed. The commit is narrow and mechanical: only
+#   the four data files the pipeline writes, never source. Pushing site/rankings.json is
+#   also what makes Vercel redeploy the site, so the board updates on the web too.
+#
+# ⚠ UNTESTED RISK, STATED UP FRONT: grade.py makes ~500 calls to ESPN from a GitHub
+#   runner's datacenter IP. ESPN may rate-limit or block that where a home IP is fine.
+#   If the grade step fails, the workflow stops WITHOUT committing rather than pushing a
+#   half-built game_grades, and the local path still works. Run it once and find out.
+
+name: Update Rankings
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Slate to log (YYYYMMDD). Blank = yesterday. 'catchup' = every unlogged night."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-rankings          # never two runs writing league.db at once
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45           # grade.py alone is ~10 min
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run the pipeline
+        id: run
+        env:
+          ESPN_S2: ${{ secrets.ESPN_S2 }}
+          ESPN_SWID: ${{ secrets.ESPN_SWID }}
+        run: |
+          set -o pipefail
+          if [ -z "$ESPN_S2" ] || [ -z "$ESPN_SWID" ]; then
+            echo "::error::ESPN_S2 / ESPN_SWID are not set. See the comments at the top of this file."
+            exit 1
+          fi
+          chmod +x fantasy/nightly.sh
+          ARG="${{ github.event.inputs.date }}"
+          if [ "$ARG" = "catchup" ]; then ARG="--catchup"; fi
+          ./fantasy/nightly.sh $ARG | tee run.log
+          echo "code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+
+      - name: Explain a cookie expiry in plain English
+        if: steps.run.outputs.code == '3'
+        run: |
+          echo "::error::ESPN cookies have expired. The slate was still captured from the"
+          echo "::error::public API so no data was lost, but grading and ranking were skipped."
+          echo "::error::Refresh the ESPN_S2 / ESPN_SWID secrets, then re-run with 'catchup'."
+          exit 1
+
+      - name: Commit the updated board
+        if: steps.run.outputs.code == '0'
+        run: |
+          # ONLY the files the pipeline writes. Never source, never the gitignored
+          # transcripts, never fantasy/logs.
+          git add fantasy/game-log.csv fantasy/league.db fantasy/rankings.md site/rankings.json
+          if git diff --cached --quiet; then
+            echo "no changes — nothing to commit"; exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "update rankings $(date -u +%Y-%m-%d)"
+          git push
+
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "### Board update"
+            echo '```'
+            tail -25 run.log 2>/dev/null || echo "no log produced"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pipeline-logs
+          path: |
+            run.log
+            fantasy/logs/
+          retention-days: 14
+          if-no-files-found: ignore

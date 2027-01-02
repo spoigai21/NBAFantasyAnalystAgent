@@ -1,3 +1,41 @@
+## 1 Jan 2027 — slate logged, board rebuilt, two forced roster questions
+
+**⚠⚠ DEJOUNTE IS ON IR AND FULLY ACTIVE — SECOND ILLEGAL IR IN THREE DAYS. PHOENIX PLAY 2 JAN.**
+`mRoster` reads **ACTIVE** and he is absent from the public injury feed — the 31 Dec illness
+cleared on schedule. Identical to the Lillard situation resolved three days ago. Coby White
+holds the other IR legitimately (groin, re-evaluated 7 Jan). 15 bodies, 13 active spots.
+*Trigger: a move is forced before 2 Jan.*
+
+**⚠ PAUL GEORGE LEFT THE GAME (ARM) — the 58 points are not the story.** ESPN: *"George (arm)
+did not return to Friday's 121-107 win over the Jazz."* Now DAY_TO_DAY. Rule 31's top row —
+triage stops at the injury. **But calibrate it honestly: 35 minutes against a 30.8 average in
+a 14-point win, so the exit was late.** Nothing like Miller's 14-minute limp-off on 6 Nov.
+Separately, **Tatum sat this one for rest**, which is the first half of Lloyd's 31 Dec call
+(*"a risk of a rest of Paul George on Saturday"*). So 2 Jan carries both an injury question
+and a rest question on the same player. *Trigger: whether he suits up 2 Jan.*
+
+**CMB — 85.0 FANTASY POINTS ON NINE STEALS. DIVERGENCE NOW 50 SPOTS.** 29 min, 28 pts on
+11-15, 5 reb, 9 stl. His previous season high was **4 steals, four times** — at +4 each that
+one category was 36 of the 85. Board 34.3 → **36.1, #83 → #65**, against the unchanged 30.0
+override: **current #65 vs projected #115.** ⚠ Do NOT re-price on this game; a 9-steal night
+is the most volatile line in the scoring. The case for moving 30.0 rests on the six-week body
+of work. **Barnes's ESPN return date is 5 Jan**; Toronto next play 3 Jan. *Trigger: Barnes's
+first two games back — the user's three scenarios are 23 min, 28 off the bench, or starting
+alongside Barnes and Poeltl.*
+
+**Roster change (user, between sessions): Aaron Gordon dropped, Brayden Burries added,
+Lillard activated.** Burries 29.3 (#115) against Gordon's 25.1 (#129), on 36 games vs 29 —
+and Gordon's grading coverage was the worst on the roster at 0.46. Lloyd: *"These minutes are
+really key for him delivering great numbers. I think he's very clearly a must roster player"*,
+with the caveat *"the frustrating part is when guys come back and he gets limited."*
+
+**Tonight:** CMB **85** · Paul George **58** (left, arm) · Wemby **53** (28 min, 24/10, 2 stl,
+2 blk) · Amen **48** (39 min, 16/8/7 on 8-10 shooting) · Burries **22**. `grade.py --final`:
+**3599/3599 lines, 181 players, nothing skipped.** Board asof 2027-01-01, 133 players,
+70 overrides (down one — Gordon off the roster).
+
+---
+
 ## 31 Dec 2026 — slate logged, board rebuilt, usage screen run on all 15
 
 **ONE genuine usage-drop flag on the whole roster: AMEN THOMPSON.** Usage **16.6**, down 2.1
