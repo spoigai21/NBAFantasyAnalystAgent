@@ -1345,8 +1345,16 @@ tbody tr.is-selected {
 .movement-head h2 {
   font-size: 1.35rem; margin: 0 0 .25rem; letter-spacing: -0.01em; color: var(--bone);
 }
+/* ⚠ The back button used to sit on its own line ABOVE the heading and the user lost it
+   entirely — a lone control stacked over a title reads as page chrome, not a way out.
+   Inline with the heading it is unmissable and the exit is where the eye already is. */
+.movement-title {
+  display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin: 0 0 .25rem;
+}
+.movement-title h2 { margin: 0; }
+
 .mv-back {
-  appearance: none; cursor: pointer; margin: 0 0 .9rem;
+  appearance: none; cursor: pointer; margin: 0;
   padding: .45rem .95rem; border-radius: var(--radius-sm);
   border: 1px solid var(--line-strong); background: rgba(0,0,0,.4);
   color: var(--cyan); font: inherit; font-size: .6875rem; font-weight: 600;
@@ -1410,11 +1418,15 @@ tbody tr.is-selected {
 .movement-table tbody td.usg-mid  { color: var(--cyan); }
 .movement-table tbody td.usg-bad  { color: var(--down); font-weight: 700; }
 
-/* Same specificity trap as the category bands — the rank cell sits inside
-   `.movement-table tbody td` and loses to it unqualified. */
-.movement-table tbody td.mv-up { color: var(--up); font-weight: 700; }
+/* RANK HAS NO WINDOW (user, 2 Jan 2027): green if it went up at all, blue if unchanged,
+   red if it went down. Any movement counts — a 1-spot gain is still a gain.
+   ⚠ Uses --good, NOT --up. `--up` is #3ee8f7, the same cyan as the neutral state, so
+   wiring "moved up" to it made a riser and a non-mover identical on screen.
+   Same specificity trap as the category bands: these must out-qualify
+   `.movement-table tbody td`, which sets a flat colour on every cell. */
+.movement-table tbody td.mv-up { color: var(--good); font-weight: 700; }
 .movement-table tbody td.mv-down { color: var(--down); font-weight: 700; }
-.movement-table tbody td.mv-rank { color: var(--bone-dim); }
+.movement-table tbody td.mv-rank { color: var(--cyan); }
 .mv-arrow { opacity: .75; margin: 0 .2rem; font-size: .8em; }
 .mv-flat { color: var(--bone-dim); }
 .movement-note { font-size: .78rem; color: var(--bone-dim); margin: .8rem 0 0; max-width: 64ch; }
