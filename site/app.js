@@ -613,9 +613,19 @@ el("trade-clear").addEventListener("click", () => {
       paint(d.run);
     }).catch(() => {});
 
-  btn.addEventListener("click", () => {
-    const pass = window.prompt("Passphrase");
-    if (pass === null) return;
+  /* Remember the passphrase PER DEVICE so it is typed once, not once per click.
+     Saved only after the server has ACCEPTED it (202), so a typo is never stored.
+     A 401 means it was changed in Vercel or mis-saved -> forget it and ask again, which
+     makes the thing self-healing instead of permanently broken.
+     ⚠ It sits in localStorage in plaintext, readable by anyone with this browser. That is
+     an acceptable trade for a gate whose only job is to stop drive-by triggering — it must
+     NOT be a passphrase reused anywhere that matters. */
+  const KEY = "rankings.updatePass";
+  const remembered = () => { try { return localStorage.getItem(KEY) || ""; } catch { return ""; } };
+  const remember = (v) => { try { localStorage.setItem(KEY, v); } catch {} };
+  const forget = () => { try { localStorage.removeItem(KEY); } catch {} };
+
+  const send = (pass, saveOnSuccess) => {
     btn.disabled = true; say("Starting…");
     fetch(API_UPDATE, {
       method: "POST",
@@ -624,11 +634,37 @@ el("trade-clear").addEventListener("click", () => {
     })
       .then((r) => r.json().then((d) => ({ code: r.status, d })))
       .then(({ code, d }) => {
-        if (code === 202) { say(d.message); setTimeout(poll, 4000); if (!timer) timer = setInterval(poll, 20000); }
-        else { btn.disabled = false; say(d.error || `Failed (${code}).`, "is-err"); }
+        if (code === 202) {
+          if (saveOnSuccess) remember(pass);
+          say(d.message); setTimeout(poll, 4000);
+          if (!timer) timer = setInterval(poll, 20000);
+          return;
+        }
+        btn.disabled = false;
+        if (code === 401) {
+          forget();
+          say("Passphrase rejected — forgotten. Click again to re-enter it.", "is-err");
+          return;
+        }
+        say(d.error || `Failed (${code}).`, "is-err");
       })
       .catch((e) => { btn.disabled = false; say(String(e.message || e), "is-err"); });
+  };
+
+  btn.addEventListener("click", () => {
+    const saved = remembered();
+    if (saved) { send(saved, false); return; }
+    const pass = window.prompt("Passphrase (this device will remember it)");
+    if (pass === null || pass === "") return;
+    send(pass, true);
   });
+
+  /* Shift-click to forget it on this device — for a shared or borrowed browser. */
+  btn.addEventListener("click", (ev) => {
+    if (!ev.shiftKey) return;
+    ev.stopImmediatePropagation(); forget();
+    say("Passphrase forgotten on this device.");
+  }, true);
 
   poll();   // reveals the control only if the endpoint is live
 })();
