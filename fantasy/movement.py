@@ -69,14 +69,53 @@ def main():
         "SELECT name, current, current_rank FROM rankings WHERE asof=?", (prev,))}
     grades = {r["player"]: r for r in db.execute(
         "SELECT player, min, fpts, usg FROM game_grades WHERE date=?", (date,))}
+    # Season-average USAGE per player, so the usage column can be coloured against HIS
+    # OWN baseline exactly as fantasy points are. A league-wide 20.0 would mark every
+    # high-usage guard green and every Kessler-type red every single night, which says
+    # nothing about whether anything actually changed for him.
+    usg_avg = {r["player"]: r["u"] for r in db.execute(
+        "SELECT player, AVG(usg) u FROM game_grades WHERE usg IS NOT NULL GROUP BY player")}
 
-    lines = {}
+    lines, career = {}, {}
     with open(LOG) as fh:
         for r in csv.DictReader(fh):
             if r["date"] == date:
                 lines[r["player"]] = r
+            # Running season totals per player, for the per-category baselines below.
+            # ⚠ game-log.csv only holds games played while a player was rostered in THIS
+            # league (rule 27's mid-season-pickup hole), so a late add's average rests on
+            # a subset. Fears is 0.63 covered and Aaron Gordon was 0.46. The colour is a
+            # POINTER, not a verdict, so a slightly soft baseline is acceptable — but do
+            # not quote these averages as season figures.
+            acc = career.setdefault(r["player"], {c: 0.0 for c in
+                ("n", "fgm", "fga", "pts", "reb", "ast", "stl", "blk", "tov")})
+            acc["n"] += 1
+            for c in ("fgm", "fga", "pts", "reb", "ast", "stl", "blk", "tov"):
+                try:
+                    acc[c] += float(r[c] or 0)
+                except ValueError:
+                    pass
     if not lines:
         sys.exit(f"no game-log rows for {date}")
+
+    # ⚠ WINDOWS ARE THE USER'S, 2 Jan 2027, and each is measured against the PLAYER'S OWN
+    # average — "if its bad that means 5 percentage points below and within 5 percentage
+    # points is normal". He specified fg/pts/ast/stl/blk/tov; REB he did not, so 2 is my
+    # choice (assists scale) and is flagged as such rather than presented as his.
+    # ⚠⚠ TURNOVERS ARE INVERTED: more than usual is BAD. Every other category reads the
+    # other way, and wiring tov like the rest would paint a sloppy night green.
+    WINDOW = {"fg": 5.0, "pts": 3.0, "reb": 2.0, "ast": 2.0, "stl": 1.0, "blk": 1.0,
+              "tov": 2.0}
+    INVERTED = {"tov"}
+
+    def band(key, actual, avg):
+        if actual is None or avg is None:
+            return "mid"
+        d = actual - avg
+        if key in INVERTED:
+            d = -d
+        w = WINDOW[key]
+        return "good" if d >= w else ("bad" if d <= -w else "mid")
 
     rows = []
     for name, ln in lines.items():
@@ -86,6 +125,19 @@ def main():
         if a.mine and MINE not in (c["fantasy_team"] or ""):
             continue
         g = grades.get(name)
+        # per-category baseline and band for this player
+        tot = career.get(name) or {"n": 0}
+        n = tot.get("n", 0) or 0
+        avgs, bands = {}, {}
+        if n:
+            avgs["fg"] = round(100.0 * tot["fgm"] / tot["fga"], 1) if tot["fga"] else None
+            for cat in ("pts", "reb", "ast", "stl", "blk", "tov"):
+                avgs[cat] = round(tot[cat] / n, 1)
+            fga_now = int(ln["fga"] or 0)
+            now_fg = round(100.0 * int(ln["fgm"] or 0) / fga_now, 1) if fga_now else None
+            bands["fg"] = band("fg", now_fg, avgs["fg"])
+            for cat in ("pts", "reb", "ast", "stl", "blk", "tov"):
+                bands[cat] = band(cat, float(ln[cat] or 0), avgs[cat])
         # Positive = moved UP the board (rank 80 -> 65 is +15).
         delta = (o["current_rank"] - c["current_rank"]) if o and o["current_rank"] else None
         rows.append({
@@ -107,6 +159,11 @@ def main():
             # number the user sees on the board.
             "avg": round(c["current"], 1),
             "vsAvg": round(float(ln["fpts"]) - c["current"], 1),
+            "avgUsg": (round(usg_avg[name], 1) if usg_avg.get(name) is not None else None),
+            "b": bands, "a": avgs,
+            "usgVsAvg": (round(g["usg"] - usg_avg[name], 1)
+                         if g and g["usg"] is not None and usg_avg.get(name) is not None
+                         else None),
         })
 
     rows.sort(key=lambda r: (-(r["delta"] or 0), -r["fpts"]))

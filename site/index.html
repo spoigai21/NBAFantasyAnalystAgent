@@ -78,9 +78,13 @@
       <label class="chk"><input type="checkbox" id="mv-mine" /> My team only</label>
       <label class="chk"><input type="checkbox" id="mv-all" /> Include players who didn&rsquo;t move</label>
       <span class="mv-key">
-        <i class="mv-dot mv-dot-good"></i> 5+ over his average
+        <b>Fpts</b> vs his average:
+        <i class="mv-dot mv-dot-good"></i> 5+ over
         <i class="mv-dot mv-dot-mid"></i> within 5
         <i class="mv-dot mv-dot-bad"></i> 5+ under
+        <b class="mv-key-sep">Usg</b> vs his average:
+        <i class="mv-dot mv-dot-good"></i> 3+ over
+        <i class="mv-dot mv-dot-bad"></i> 3+ under
       </span>
     </div>
   </div>
@@ -92,16 +96,21 @@
           <th scope="col">Pts</th><th scope="col">Reb</th><th scope="col">Ast</th>
           <th scope="col">Stl</th><th scope="col">Blk</th><th scope="col">TO</th>
           <th scope="col">Fpts</th><th scope="col">Avg</th><th scope="col">Usg</th>
-          <th scope="col">Rank</th><th scope="col">Move</th>
+          <th scope="col">Rank</th>
         </tr>
       </thead>
       <tbody id="mv-body"></tbody>
     </table>
   </div>
   <p class="movement-note">
-    A rank move is a fact about the whole night, not a verdict on the player &mdash; someone
-    can score 50 and slip a place because two others scored 60. Read the points and the usage
-    beside it. <strong>Usage is a level: 20.0 is league average by definition.</strong>
+    <strong>Every column is coloured against that player&rsquo;s own average</strong>, not a
+    league number &mdash; 30 points is an elite night for Murray-Boyles and a poor one for
+    Giannis. Windows: FG% 5, fantasy points 5, points 3, rebounds 2, assists 2, steals 1,
+    blocks 1, turnovers 2, usage 3. <strong>Turnovers are inverted</strong> &mdash; green
+    means fewer than usual. Minutes are left uncoloured: they are the coach&rsquo;s decision,
+    not a performance. Hover any number for the average behind it.
+    <br />A rank move is a fact about the whole night, not a verdict &mdash; someone can score
+    50 and slip a place because two others scored 60.
   </p>
 </section>
 

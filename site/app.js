@@ -689,6 +689,7 @@ el("trade-clear").addEventListener("click", () => {
   let MV = null;
 
   const BAND = 5;                       // fantasy points either side of his own average
+  const USG_BAND = 3;                   // percentage points either side of his own usage
   const num = (v) => (v === null || v === undefined ? "—" : v);
   const esc = (t) => String(t).replace(/[&<>"]/g, (c) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -721,7 +722,7 @@ el("trade-clear").addEventListener("click", () => {
       `board ${MV.from} → ${MV.to}`;
 
     if (!rows.length) {
-      body.innerHTML = '<tr><td colspan="14" class="mv-flat">Nobody matches — try the ' +
+      body.innerHTML = '<tr><td colspan="13" class="mv-flat">Nobody matches — try the ' +
         "checkboxes above.</td></tr>";
       return;
     }
@@ -729,20 +730,51 @@ el("trade-clear").addEventListener("click", () => {
       const v = r.vsAvg;
       const band = v === null || v === undefined ? "mv-mid"
         : v >= BAND ? "mv-good" : v <= -BAND ? "mv-bad" : "mv-mid";
-      const mvCls = r.delta > 0 ? "mv-up" : r.delta < 0 ? "mv-down" : "mv-flat";
-      const mv = r.delta ? `${r.delta > 0 ? "▲ +" : "▼ "}${r.delta}` : "—";
-      const rank = r.was ? `${r.was}→${r.rank}` : num(r.rank);
+      // MOVE column dropped at the user's request, 2 Jan 2027 — it duplicated RANK, which
+      // already reads "83→65". The direction it carried is kept by COLOURING the rank
+      // cell and keeping the delta in the tooltip, so nothing is lost but the width.
+      const mvCls = r.delta > 0 ? "mv-up" : r.delta < 0 ? "mv-down" : "mv-rank";
+      const rank = r.was
+        ? `${r.was}<span class="mv-arrow">${r.delta > 0 ? "▲" : r.delta < 0 ? "▼" : "→"}</span>${r.rank}`
+        : num(r.rank);
+      const rankTip = r.delta
+        ? ` title="${r.delta > 0 ? "up" : "down"} ${Math.abs(r.delta)} ${Math.abs(r.delta) === 1 ? "spot" : "spots"}"`
+        : ' title="no change"';
       const mine = (r.team || "").includes("Freaky") ? " is-mine" : "";
       const tip = v === null || v === undefined ? ""
         : ` title="${v >= 0 ? "+" : ""}${v.toFixed(1)} vs his own average"`;
+      // Usage gets its OWN colour on its own cell, independent of the points band —
+      // the two genuinely come apart, and that is the whole point of showing both.
+      // Amen on 1 Jan: 48 fantasy points (green) on 15.5% usage against a 19.1% average
+      // (red). A row coloured once would hide exactly the thing worth seeing.
+      const u = r.usgVsAvg;
+      const usgCls = u === null || u === undefined ? "mv-avg"
+        : u >= USG_BAND ? "usg-good" : u <= -USG_BAND ? "usg-bad" : "usg-mid";
+      const usgTip = u === null || u === undefined ? ""
+        : ` title="${u >= 0 ? "+" : ""}${u.toFixed(1)} usage vs his own average of ${r.avgUsg}"`;
+      /* EVERY box column is coloured against the player's OWN average, on its own window
+         (user, 2 Jan 2027). Windows live in movement.py so the rule has one home; the
+         page just paints what it is told. Minutes are deliberately uncoloured — they are
+         a coach's decision, not a performance. */
+      const B = r.b || {}, A = r.a || {};
+      const cell = (key, val, label, suffix) => {
+        const b2 = B[key];
+        if (!b2) return `<td>${num(val)}</td>`;
+        const avg = A[key];
+        const t = avg === null || avg === undefined ? ""
+          : ` title="${label}: ${val}${suffix || ""} vs his average of ${avg}${suffix || ""}"`;
+        return `<td class="cat-${b2}"${t}>${num(val)}</td>`;
+      };
       return `<tr class="${band}${mine}"${tip}>` +
-        `<td>${esc(r.name)}</td><td>${num(r.min)}</td><td>${esc(r.fg)}</td>` +
-        `<td>${num(r.pts)}</td><td>${num(r.reb)}</td><td>${num(r.ast)}</td>` +
-        `<td>${num(r.stl)}</td><td>${num(r.blk)}</td><td>${num(r.tov)}</td>` +
+        `<td>${esc(r.name)}</td><td>${num(r.min)}</td>` +
+        cell("fg", r.fg, "FG%", "") +
+        cell("pts", r.pts, "Points") + cell("reb", r.reb, "Rebounds") +
+        cell("ast", r.ast, "Assists") + cell("stl", r.stl, "Steals") +
+        cell("blk", r.blk, "Blocks") + cell("tov", r.tov, "Turnovers") +
         `<td class="mv-fpts">${r.fpts.toFixed(1)}</td>` +
         `<td class="mv-avg">${r.avg === undefined || r.avg === null ? "—" : r.avg.toFixed(1)}</td>` +
-        `<td>${r.usg === null || r.usg === undefined ? "—" : r.usg.toFixed(1)}</td>` +
-        `<td class="mv-rank">${rank}</td><td class="${mvCls}">${mv}</td></tr>`;
+        `<td class="${usgCls}"${usgTip}>${r.usg === null || r.usg === undefined ? "—" : r.usg.toFixed(1)}</td>` +
+        `<td class="${mvCls}"${rankTip}>${rank}</td></tr>`;
     }).join("");
   }
 

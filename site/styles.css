@@ -1355,6 +1355,7 @@ tbody tr.is-selected {
 .mv-back:hover { background: var(--cyan-soft); box-shadow: 0 0 22px var(--cyan-glow); }
 .movement-sub { font-size: .85rem; color: var(--bone-dim); margin: 0 0 .85rem; }
 .movement-ctl { display: flex; gap: 1.25rem; flex-wrap: wrap; align-items: center; }
+.mv-key-sep { margin-left: 1rem; }
 .mv-key { font-size: .72rem; color: var(--bone-dim); display: inline-flex; gap: .5rem; align-items: center; }
 .mv-dot { width: .6rem; height: .6rem; border-radius: 50%; display: inline-block; margin-left: .55rem; }
 .mv-dot-good { background: var(--good); box-shadow: 0 0 10px var(--good); }
@@ -1391,7 +1392,24 @@ tbody tr.is-selected {
 .mv-bad  td:first-child { box-shadow: inset 3px 0 0 var(--down); }
 .mv-avg { color: var(--bone-dim); }
 
+/* USAGE IS COLOURED SEPARATELY from the points band, +/-3 percentage points against his
+   own average usage. The two columns disagree often and that disagreement is the signal:
+   a green Fpts beside a red Usg is a big night on shrinking touches, which is the shape
+   that does NOT repeat (CLAUDE.md rule 32 — usage persists at 90%, the strongest thing
+   in the file). Colouring the whole row once would erase it. */
+/* Box columns. Softer than the Fpts/Usg treatment on purpose: those two are the headline
+   and these are supporting detail, so they tint rather than glow. Turnovers are inverted
+   in movement.py, so "good" here already means FEWER than usual. */
+.cat-good { color: var(--good); font-weight: 600; }
+.cat-bad  { color: var(--down); font-weight: 600; }
+.cat-mid  { color: var(--bone); }
+
+.usg-good { color: var(--good); font-weight: 700; }
+.usg-mid  { color: var(--bone); }
+.usg-bad  { color: var(--down); font-weight: 700; }
+
 .mv-up { color: var(--up); font-weight: 700; }
+.mv-arrow { opacity: .75; margin: 0 .2rem; font-size: .8em; }
 .mv-down { color: var(--down); font-weight: 700; }
 .mv-flat { color: var(--bone-dim); }
 .mv-rank { color: var(--bone-dim); }
